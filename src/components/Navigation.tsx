@@ -79,9 +79,7 @@ export const Navbar = () => {
           </button>
         )}
         <Link to="/" className="flex items-center gap-2 md:gap-3 shrink-0">
-          <div className="w-8 h-8 md:w-10 md:h-10 bg-brand-navy rounded-lg flex items-center justify-center border-2 border-brand-gold">
-            <span className="text-brand-gold font-bold text-lg md:text-xl font-sans">H</span>
-          </div>
+          <img src="/home-rescue-mark.png" alt="" width={40} height={40} className="w-8 h-8 md:w-10 md:h-10 object-contain" />
           <div>
             <span className="text-base sm:text-lg md:text-xl font-bold text-brand-navy tracking-tight leading-none uppercase">HOME RESCUE</span>
             <p className="text-[11px] sm:text-[11px] md:text-[11px] text-brand-gold tracking-[0.2em] font-bold mt-0.5 sm:mt-1 uppercase">TECHNICAL SERVICES</p>
