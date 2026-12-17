@@ -2692,7 +2692,7 @@ export const serviceCategories = [
     color: '#0F766E',
     activeColor: '#EEF6FF',
     description: 'Washroom remodeling, kitchen redesign and full villa renovation — one licensed team, one fixed quote, from site visit to handover.',
-    image: '/images/services/subs/villa-painting.jpg',
+    image: '/images/services/renovation-remodeling.webp',
     promoTitle: 'Transform Your Home, Beautifully',
     subs: [
       {name: 'Washroom Remodeling', id: 'washroom-remodeling', icon: 'fa-solid fa-bath', desc: 'Refresh or full washroom rebuild.'},
