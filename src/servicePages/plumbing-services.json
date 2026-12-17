@@ -1,0 +1,1798 @@
+{
+  "sanitary-services": {
+    "title": "Sanitary Ware Installation in Dubai",
+    "seoTitle": "Sanitary Ware Installation in Dubai | Home Rescue",
+    "description": "Sanitary Ware Installation in Dubai. Will a new toilet fit my existing outlet? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Will a new toilet fit my existing outlet? Compare the outlet position, fixing points and available space with the product drawing before ordering the fixture.",
+    "image": "/images/services/subs/sanitary.jpg",
+    "fallback": "/images/services/service-plumbing.jpg",
+    "specs": [
+      "Materials",
+      "Fittings",
+      "Expertise",
+      "Plumbing"
+    ],
+    "detail": {
+      "scopeTitle": "Sanitary Ware Installation · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review fixture model and connection spacing."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Match fittings to existing outlets."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review seals and water flow. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Wash basin and toilet fitting",
+          "text": "For wash basin and toilet fitting, send photos of the area and details of fixture model and connection spacing. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Match fittings to existing outlets. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Tile alterations. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Confirm access to shared risers and who can authorise a water shutdown."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review fixture model and connection spacing.",
+        "Match fittings to existing outlets.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review seals and water flow."
+      ],
+      "handover": "Review seals and water flow. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the sanitary fittings?",
+          "text": "Start with fixture model and connection spacing. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Match fittings to existing outlets. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover tile alterations?",
+          "text": "Only if listed in writing. Ask for a separate line for tile alterations before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Confirm access to shared risers and who can authorise a water shutdown."
+        },
+        {
+          "title": "How do I compare quotes for sanitary ware installation in Dubai?",
+          "text": "Use the same scope for every estimate. List each basin, WC or mixer and its connection points. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review seals and water flow. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Drainage Cleaning",
+          "path": "/services/drainage-cleaning"
+        },
+        {
+          "label": "CCTV Drain Check",
+          "path": "/services/cctv-drain-check"
+        },
+        {
+          "label": "Explore Plumbing →",
+          "path": "/services/plumbing-services"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Inspection",
+        "price": "AED 50",
+        "features": [
+          "On-site assessment",
+          "Written quote"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Basic Fix",
+        "price": "AED 150",
+        "features": [
+          "Mechanism Fix",
+          "Sealant Work"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of sanitary ware installation?",
+    "quote": [
+      {
+        "title": "Sanitary installation",
+        "text": "List each basin, WC or mixer and its connection points. Separate customer-supplied sanitary ware from fittings, seals and old fixture removal."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for sanitary ware installation. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Sanitary Services in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "drainage-cleaning": {
+    "title": "Drain Cleaning Services in Dubai",
+    "seoTitle": "Drain Cleaning Services in Dubai | Home Rescue",
+    "description": "Drain Cleaning Services in Dubai. Why does the sink drain slowly again after cleaning? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Why does the sink drain slowly again after cleaning? Recurring buildup may extend beyond the trap. Note which fixtures are slow and where the nearest cleaning access is located.",
+    "image": "/images/services/subs/drainage.jpg",
+    "fallback": "/images/services/service-plumbing.jpg",
+    "specs": [
+      "Materials",
+      "Fittings",
+      "Expertise",
+      "Plumbing"
+    ],
+    "detail": {
+      "scopeTitle": "Drain Cleaning Services · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review affected fixtures and cleanout access."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Locate buildup and agree the cleaning method."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review drain flow after cleaning. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Kitchen drain cleaning",
+          "text": "For kitchen drain cleaning, send photos of the area and details of affected fixtures and cleanout access. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Locate buildup and agree the cleaning method. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Shared stack repairs. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Confirm access to shared risers and who can authorise a water shutdown."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review affected fixtures and cleanout access.",
+        "Locate buildup and agree the cleaning method.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review drain flow after cleaning."
+      ],
+      "handover": "Review drain flow after cleaning. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the slow drainage?",
+          "text": "Start with affected fixtures and cleanout access. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Locate buildup and agree the cleaning method. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover shared stack repairs?",
+          "text": "Only if listed in writing. Ask for a separate line for shared stack repairs before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Confirm access to shared risers and who can authorise a water shutdown."
+        },
+        {
+          "title": "What does the drain cleaning price cover?",
+          "text": "Compare a single sink clean with a longer drain line service. Ask which access points and cleaning method the quote covers."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review drain flow after cleaning. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Leakage Repair",
+          "path": "/services/leakage-repair"
+        },
+        {
+          "label": "Sanitary Services",
+          "path": "/services/sanitary-services"
+        },
+        {
+          "label": "Explore Plumbing →",
+          "path": "/services/plumbing-services"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Inspection",
+        "price": "AED 50",
+        "features": [
+          "On-site assessment",
+          "Written quote"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Hydro-Jet",
+        "price": "AED 450",
+        "features": [
+          "CCTV Inspection",
+          "Deep Jet Flush"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of drain cleaning services?",
+    "quote": [
+      {
+        "title": "Drain cleaning",
+        "text": "Compare a single sink clean with a longer drain line service. Ask for an itemised estimate for your property, including materials, labour and any access charges."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for drain cleaning services. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Drainage Cleaning in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "leakage-repair": {
+    "title": "Water Leak Detection & Repair in Dubai",
+    "seoTitle": "Water Leak Detection & Repair in Dubai | Home Rescue",
+    "description": "Water Leak Detection & Repair in Dubai. Does a damp wall always need to be opened? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Does a damp wall always need to be opened? Start by tracing the moisture source. Agree on access openings, repair limits and the cost of restoring tiles or plaster before work begins.",
+    "image": "/images/services/subs/leakage-repair.jpg",
+    "fallback": "/images/services/service-plumbing.jpg",
+    "specs": [
+      "Materials",
+      "Fittings",
+      "Expertise",
+      "Plumbing"
+    ],
+    "detail": {
+      "scopeTitle": "Water Leak Detection & Repair · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review damp area and accessible pipework."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Trace the source before agreeing any opening."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review leak test and reinstatement needs. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Concealed pipe leak repair",
+          "text": "For concealed pipe leak repair, send photos of the area and details of damp area and accessible pipework. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Trace the source before agreeing any opening. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Tile or plaster reinstatement. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Confirm access to shared risers and who can authorise a water shutdown."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review damp area and accessible pipework.",
+        "Trace the source before agreeing any opening.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review leak test and reinstatement needs."
+      ],
+      "handover": "Review leak test and reinstatement needs. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the water leak?",
+          "text": "Start with damp area and accessible pipework. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Trace the source before agreeing any opening. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover tile or plaster reinstatement?",
+          "text": "Only if listed in writing. Ask for a separate line for tile or plaster reinstatement before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Confirm access to shared risers and who can authorise a water shutdown."
+        },
+        {
+          "title": "How do I compare quotes for water leak detection & repair in Dubai?",
+          "text": "Use the same scope for every estimate. Ask whether the detection fee includes a written location report. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review leak test and reinstatement needs. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Water Heaters",
+          "path": "/services/water-heaters"
+        },
+        {
+          "label": "Drainage Cleaning",
+          "path": "/services/drainage-cleaning"
+        },
+        {
+          "label": "Explore Plumbing →",
+          "path": "/services/plumbing-services"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Inspection",
+        "price": "AED 50",
+        "features": [
+          "On-site assessment",
+          "Written quote"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Standard",
+        "price": "From AED 350",
+        "features": [
+          "Sonar Detection",
+          "Precision Fix"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of water leak detection & repair?",
+    "quote": [
+      {
+        "title": "Water leak detection",
+        "text": "Ask whether the detection fee includes a written location report. Quote the pipe repair, wall opening and tile replacement separately."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for water leak detection & repair. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Leakage Repair in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "water-heaters": {
+    "title": "Water Heater Repair in Dubai",
+    "seoTitle": "Water Heater Repair in Dubai | Home Rescue",
+    "description": "Water Heater Repair in Dubai. Should I repair or replace a leaking water heater? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Should I repair or replace a leaking water heater? A leaking connection and a damaged tank involve different work. Share the capacity, model and installation location for a repair assessment.",
+    "image": "/images/services/subs/water-heaters.jpg",
+    "fallback": "/images/services/service-plumbing.jpg",
+    "specs": [
+      "Materials",
+      "Fittings",
+      "Expertise",
+      "Plumbing"
+    ],
+    "detail": {
+      "scopeTitle": "Water Heater Repair · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review capacity label and installation space."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Compare component repair with tank replacement."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review hot water delivery and connections. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Water heater replacement",
+          "text": "For water heater replacement, send photos of the area and details of capacity label and installation space. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Compare component repair with tank replacement. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Replacement tank. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Confirm access to shared risers and who can authorise a water shutdown."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review capacity label and installation space.",
+        "Compare component repair with tank replacement.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review hot water delivery and connections."
+      ],
+      "handover": "Review hot water delivery and connections. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the water heater?",
+          "text": "Start with capacity label and installation space. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Compare component repair with tank replacement. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover replacement tank?",
+          "text": "Only if listed in writing. Ask for a separate line for replacement tank before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Confirm access to shared risers and who can authorise a water shutdown."
+        },
+        {
+          "title": "What will the new heater cost to install?",
+          "text": "Compare the repair estimate against the installed cost of a compatible heater. Include tank capacity, ceiling access and disposal of the old unit."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review hot water delivery and connections. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Bathroom Plumbing",
+          "path": "/services/bathroom-plumbing"
+        },
+        {
+          "label": "Leakage Repair",
+          "path": "/services/leakage-repair"
+        },
+        {
+          "label": "Explore Plumbing →",
+          "path": "/services/plumbing-services"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Inspection",
+        "price": "AED 50",
+        "features": [
+          "On-site assessment",
+          "Written quote"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Full Install",
+        "price": "AED 650",
+        "features": [
+          "New Heater",
+          "Installation",
+          "Testing"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of water heater repair?",
+    "quote": [
+      {
+        "title": "Water heater installation",
+        "text": "Compare the repair estimate against the installed cost of a compatible heater. Ask for an itemised estimate for your property, including materials, labour and any access charges."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for water heater repair. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Water Heaters in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "bathroom-plumbing": {
+    "title": "Bathroom Plumbing Services in Dubai",
+    "seoTitle": "Bathroom Plumbing Services in Dubai | Home Rescue",
+    "description": "Bathroom Plumbing Services in Dubai. Can a leaking concealed flush tank be repaired through the access panel? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Can a leaking concealed flush tank be repaired through the access panel? It depends on the cistern model and accessible parts. A photo of the flush plate can help identify the system.",
+    "image": "/images/services/subs/bathroom-plumbing.jpg",
+    "fallback": "/images/services/service-plumbing.jpg",
+    "specs": [
+      "Materials",
+      "Fittings",
+      "Expertise",
+      "Plumbing"
+    ],
+    "detail": {
+      "scopeTitle": "Bathroom Plumbing Services · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review basin, toilet or shower connections."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Identify the affected valve, fitting or drain."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review flow, flushing and seals. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Toilet and shower repair",
+          "text": "For toilet and shower repair, send photos of the area and details of basin, toilet or shower connections. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Identify the affected valve, fitting or drain. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Waterproofing. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Confirm access to shared risers and who can authorise a water shutdown."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review basin, toilet or shower connections.",
+        "Identify the affected valve, fitting or drain.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review flow, flushing and seals."
+      ],
+      "handover": "Review flow, flushing and seals. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the bathroom fixtures?",
+          "text": "Start with basin, toilet or shower connections. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Identify the affected valve, fitting or drain. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover waterproofing?",
+          "text": "Only if listed in writing. Ask for a separate line for waterproofing before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Confirm access to shared risers and who can authorise a water shutdown."
+        },
+        {
+          "title": "How do I compare quotes for bathroom plumbing services in Dubai?",
+          "text": "Use the same scope for every estimate. For a running toilet, ask whether the price covers the flush mechanism, inlet valve or both. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review flow, flushing and seals. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Kitchen Plumbing",
+          "path": "/services/kitchen-plumbing"
+        },
+        {
+          "label": "Water Heaters",
+          "path": "/services/water-heaters"
+        },
+        {
+          "label": "Explore Plumbing →",
+          "path": "/services/plumbing-services"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Inspection",
+        "price": "AED 50",
+        "features": [
+          "On-site assessment",
+          "Written quote"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Renovation",
+        "price": "AED 2500+",
+        "features": [
+          "Full Re-piping",
+          "New Fixtures"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of bathroom plumbing services?",
+    "quote": [
+      {
+        "title": "Toilet repair",
+        "text": "For a running toilet, ask whether the price covers the flush mechanism, inlet valve or both. Concealed cistern access can affect labour."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for bathroom plumbing services. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Bathroom Plumbing in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "kitchen-plumbing": {
+    "title": "Kitchen Plumbing Services in Dubai",
+    "seoTitle": "Kitchen Plumbing Services in Dubai | Home Rescue",
+    "description": "Kitchen Plumbing Services in Dubai. Why does water collect under my kitchen sink? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Why does water collect under my kitchen sink? Note whether it appears during draining, while an appliance runs or throughout the day. This helps distinguish waste and supply issues.",
+    "image": "/images/services/subs/kitchen-plumbing.jpg",
+    "fallback": "/images/services/service-plumbing.jpg",
+    "specs": [
+      "Materials",
+      "Fittings",
+      "Expertise",
+      "Plumbing"
+    ],
+    "detail": {
+      "scopeTitle": "Kitchen Plumbing Services · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review cabinet access and appliance models."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Match traps and supply connections."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review drainage and joints. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Kitchen sink leak repair",
+          "text": "For kitchen sink leak repair, send photos of the area and details of cabinet access and appliance models. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Match traps and supply connections. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Cabinet repairs. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Confirm access to shared risers and who can authorise a water shutdown."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review cabinet access and appliance models.",
+        "Match traps and supply connections.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review drainage and joints."
+      ],
+      "handover": "Review drainage and joints. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the sink and appliance plumbing?",
+          "text": "Start with cabinet access and appliance models. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Match traps and supply connections. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover cabinet repairs?",
+          "text": "Only if listed in writing. Ask for a separate line for cabinet repairs before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Confirm access to shared risers and who can authorise a water shutdown."
+        },
+        {
+          "title": "How do I compare quotes for kitchen plumbing services in Dubai?",
+          "text": "Use the same scope for every estimate. A kitchen sink leak may involve the waste trap, mixer or dishwasher connection. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review drainage and joints. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Pipe Installation",
+          "path": "/services/pipe-installation"
+        },
+        {
+          "label": "Bathroom Plumbing",
+          "path": "/services/bathroom-plumbing"
+        },
+        {
+          "label": "Explore Plumbing →",
+          "path": "/services/plumbing-services"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Inspection",
+        "price": "AED 50",
+        "features": [
+          "On-site assessment",
+          "Written quote"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Mixer Install",
+        "price": "AED 150",
+        "features": [
+          "Mixer Fix",
+          "Drain Connect"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of kitchen plumbing services?",
+    "quote": [
+      {
+        "title": "Sink repair",
+        "text": "A kitchen sink leak may involve the waste trap, mixer or dishwasher connection. A photo inside the cabinet helps identify which items to quote."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for kitchen plumbing services. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Kitchen Plumbing in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "pipe-installation": {
+    "title": "Water Pipe Installation in Dubai",
+    "seoTitle": "Water Pipe Installation in Dubai | Home Rescue",
+    "description": "Water Pipe Installation in Dubai. Can only the damaged pipe section be replaced? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Can only the damaged pipe section be replaced? The answer depends on joint access and the condition of adjoining pipework. Ask for testing and surface restoration to be priced separately.",
+    "image": "/images/services/subs/pipe-installation.jpg",
+    "fallback": "/images/services/service-plumbing.jpg",
+    "specs": [
+      "Materials",
+      "Fittings",
+      "Expertise",
+      "Plumbing"
+    ],
+    "detail": {
+      "scopeTitle": "Water Pipe Installation · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review route length and accessible joints."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Agree pipe material and connections."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review test results for the new run. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Pipe replacement",
+          "text": "For a short damaged run, ask whether matching fittings are available. For a longer run, compare replacement with repeated patch repairs."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Agree pipe material and connections. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Surface reinstatement. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Confirm access to shared risers and who can authorise a water shutdown."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review route length and accessible joints.",
+        "Agree pipe material and connections.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review test results for the new run."
+      ],
+      "handover": "Review test results for the new run. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the pipe run?",
+          "text": "Start with route length and accessible joints. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Agree pipe material and connections. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover surface reinstatement?",
+          "text": "Only if listed in writing. Ask for a separate line for surface reinstatement before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Confirm access to shared risers and who can authorise a water shutdown."
+        },
+        {
+          "title": "Does the estimate cover the full supply line?",
+          "text": "Compare like-for-like pipe lengths and materials. Note the number of joints and whether the run is exposed or concealed behind finishes."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review test results for the new run. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Emergency Plumbing",
+          "path": "/services/emergency-plumbing"
+        },
+        {
+          "label": "Kitchen Plumbing",
+          "path": "/services/kitchen-plumbing"
+        },
+        {
+          "label": "Explore Plumbing →",
+          "path": "/services/plumbing-services"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Inspection",
+        "price": "AED 50",
+        "features": [
+          "On-site assessment",
+          "Written quote"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Standard",
+        "price": "AED 800+",
+        "features": [
+          "Full Installation",
+          "Pressure Testing"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of water pipe installation?",
+    "quote": [
+      {
+        "title": "Pipe repair",
+        "text": "Compare like-for-like pipe lengths and materials. Ask for an itemised estimate for your property, including materials, labour and any access charges."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for water pipe installation. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Pipe Installation in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "emergency-plumbing": {
+    "title": "Emergency Plumber in Dubai",
+    "seoTitle": "Emergency Plumber in Dubai | Home Rescue",
+    "description": "Emergency Plumber in Dubai. What information helps with an urgent plumbing call? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "What information helps with an urgent plumbing call? Give the building name, affected fixtures and whether water is spreading. Confirm attendance availability and the call-out fee before booking.",
+    "image": "/images/services/subs/emergency-plumbing.jpg",
+    "fallback": "/images/services/service-plumbing.jpg",
+    "specs": [
+      "Materials",
+      "Fittings",
+      "Expertise",
+      "Plumbing"
+    ],
+    "detail": {
+      "scopeTitle": "Emergency Plumber · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review affected rooms and building access."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Separate immediate containment from permanent repair."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review remaining work and follow-up needs. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Urgent plumbing repair",
+          "text": "For urgent plumbing repair, send photos of the area and details of affected rooms and building access. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Separate immediate containment from permanent repair. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Damage restoration. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Confirm access to shared risers and who can authorise a water shutdown."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review affected rooms and building access.",
+        "Separate immediate containment from permanent repair.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review remaining work and follow-up needs."
+      ],
+      "handover": "Review remaining work and follow-up needs. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the urgent plumbing fault?",
+          "text": "Start with affected rooms and building access. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Separate immediate containment from permanent repair. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover damage restoration?",
+          "text": "Only if listed in writing. Ask for a separate line for damage restoration before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Confirm access to shared risers and who can authorise a water shutdown."
+        },
+        {
+          "title": "How do I compare quotes for emergency plumber in Dubai?",
+          "text": "Use the same scope for every estimate. Ask whether the call-out covers finding the fault, stopping the immediate leak or completing a repair. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review remaining work and follow-up needs. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Drain Unblocking",
+          "path": "/services/drain-unblock"
+        },
+        {
+          "label": "Pipe Installation",
+          "path": "/services/pipe-installation"
+        },
+        {
+          "label": "Explore Plumbing →",
+          "path": "/services/plumbing-services"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Inspection",
+        "price": "AED 50",
+        "features": [
+          "On-site assessment",
+          "Written quote"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Emergency Call",
+        "price": "AED 200",
+        "features": [
+          "Confirm availability",
+          "Agree call-out scope"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of emergency plumber?",
+    "quote": [
+      {
+        "title": "Emergency plumbing services",
+        "text": "Ask whether the call-out covers finding the fault, stopping the immediate leak or completing a repair. Confirm any return visit fee separately."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for emergency plumber. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Emergency Plumbing in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "drain-unblock": {
+    "title": "Blocked Drain Services in Dubai",
+    "seoTitle": "Blocked Drain Services in Dubai | Home Rescue",
+    "description": "Blocked Drain Services in Dubai. Is the blockage in my sink or the shared drain? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Is the blockage in my sink or the shared drain? One affected fixture can point to a local restriction. Several slow outlets may require a wider drainage assessment.",
+    "image": "https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?w=800&h=800&fit=crop",
+    "fallback": "/images/services/service-plumbing.jpg",
+    "specs": [
+      "Materials",
+      "Fittings",
+      "Expertise",
+      "Plumbing"
+    ],
+    "detail": {
+      "scopeTitle": "Blocked Drain Services · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review affected outlet and cleanout location."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Establish whether the restriction is local or shared."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review flow and recurrence risk. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Blocked sink plumber",
+          "text": "For blocked sink plumber, send photos of the area and details of affected outlet and cleanout location. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Establish whether the restriction is local or shared. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Pipe replacement. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Confirm access to shared risers and who can authorise a water shutdown."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review affected outlet and cleanout location.",
+        "Establish whether the restriction is local or shared.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review flow and recurrence risk."
+      ],
+      "handover": "Review flow and recurrence risk. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the blocked drain?",
+          "text": "Start with affected outlet and cleanout location. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Establish whether the restriction is local or shared. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover pipe replacement?",
+          "text": "Only if listed in writing. Ask for a separate line for pipe replacement before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Confirm access to shared risers and who can authorise a water shutdown."
+        },
+        {
+          "title": "How far does the blockage extend?",
+          "text": "Confirm whether the fee covers one fixture or the connecting branch. Ask how additional access or a return visit will be charged."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review flow and recurrence risk. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "CCTV Drain Check",
+          "path": "/services/cctv-drain"
+        },
+        {
+          "label": "Emergency Plumbing",
+          "path": "/services/emergency-plumbing"
+        },
+        {
+          "label": "Explore Plumbing →",
+          "path": "/services/plumbing-services"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Access & symptoms",
+          "Access requirements"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Project quote",
+        "price": "On request",
+        "features": [
+          "Parts & labour",
+          "Itemised AED estimate"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": true,
+    "quoteTitle": "What affects the cost of blocked drain services?",
+    "quote": [
+      {
+        "title": "Blocked drain",
+        "text": "Confirm whether the fee covers one fixture or the connecting branch. Ask for an itemised estimate for your property, including materials, labour and any access charges."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for blocked drain services. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Drain Unblocking in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "cctv-drain": {
+    "title": "CCTV Drain Survey in Dubai",
+    "seoTitle": "CCTV Drain Survey in Dubai | Home Rescue",
+    "description": "CCTV Drain Survey in Dubai. Can a camera survey locate a recurring drain problem? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Can a camera survey locate a recurring drain problem? Accessible pipework can be inspected for visible defects. Ask which sections can be reached and whether recorded footage is included.",
+    "image": "/images/services/service-plumbing.jpg",
+    "fallback": "/images/services/service-plumbing.jpg",
+    "specs": [
+      "Materials",
+      "Fittings",
+      "Expertise",
+      "Plumbing"
+    ],
+    "detail": {
+      "scopeTitle": "CCTV Drain Survey · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review accessible entry point and pipe route."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Agree survey length and recording format."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review footage and identified limitations. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Drain camera survey",
+          "text": "Ask for footage labelled by access point and direction so that future inspections can compare the same pipe sections."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Agree survey length and recording format. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Blockage removal. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Confirm access to shared risers and who can authorise a water shutdown."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review accessible entry point and pipe route.",
+        "Agree survey length and recording format.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review footage and identified limitations."
+      ],
+      "handover": "Review footage and identified limitations. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the drain camera survey?",
+          "text": "Start with accessible entry point and pipe route. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Agree survey length and recording format. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover blockage removal?",
+          "text": "Only if listed in writing. Ask for a separate line for blockage removal before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Confirm access to shared risers and who can authorise a water shutdown."
+        },
+        {
+          "title": "How do I compare quotes for CCTV drain survey in Dubai?",
+          "text": "Use the same scope for every estimate. Ask about the accessible survey length, video recording and written findings. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review footage and identified limitations. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Drain Unblocking",
+          "path": "/services/drain-unblocking"
+        },
+        {
+          "label": "Drain Unblocking",
+          "path": "/services/drain-unblock"
+        },
+        {
+          "label": "Explore Plumbing →",
+          "path": "/services/plumbing-services"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Access & symptoms",
+          "Access requirements"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Project quote",
+        "price": "On request",
+        "features": [
+          "Parts & labour",
+          "Itemised AED estimate"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": true,
+    "quoteTitle": "What affects the cost of CCTV drain survey?",
+    "quote": [
+      {
+        "title": "Drain survey footage",
+        "text": "Ask about the accessible survey length, video recording and written findings. Line clearing before a survey is a separate decision."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for CCTV drain survey. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for CCTV Drain Check in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "drain-unblocking": {
+    "title": "Drain Unblocking in Dubai",
+    "seoTitle": "Drain Unblocking in Dubai | Home Rescue",
+    "description": "Drain Unblocking in Dubai. Why do several drains back up together? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Why do several drains back up together? The restriction may be farther along a shared line. List affected fixtures and previous clearing dates to help plan the inspection.",
+    "image": "https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?w=800&h=800&fit=crop",
+    "fallback": "/images/services/service-plumbing.jpg",
+    "specs": [
+      "Materials",
+      "Fittings",
+      "Expertise",
+      "Plumbing"
+    ],
+    "detail": {
+      "scopeTitle": "Drain Unblocking · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review outlets affected and past clearing history."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Identify when a camera survey is appropriate."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review flow and further investigation needs. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Recurring drain blockage",
+          "text": "For recurring drain blockage, send photos of the area and details of outlets affected and past clearing history. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Identify when a camera survey is appropriate. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Excavation. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Confirm access to shared risers and who can authorise a water shutdown."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review outlets affected and past clearing history.",
+        "Identify when a camera survey is appropriate.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review flow and further investigation needs."
+      ],
+      "handover": "Review flow and further investigation needs. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the recurring blockage?",
+          "text": "Start with outlets affected and past clearing history. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Identify when a camera survey is appropriate. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover excavation?",
+          "text": "Only if listed in writing. Ask for a separate line for excavation before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Confirm access to shared risers and who can authorise a water shutdown."
+        },
+        {
+          "title": "How do I compare quotes for drain unblocking in Dubai?",
+          "text": "Use the same scope for every estimate. For repeat blockages, ask how much of the line will be cleared and what follow-up tests are included. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review flow and further investigation needs. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "CCTV Drain Check",
+          "path": "/services/cctv-drain-check"
+        },
+        {
+          "label": "CCTV Drain Check",
+          "path": "/services/cctv-drain"
+        },
+        {
+          "label": "Explore Plumbing →",
+          "path": "/services/plumbing-services"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Access & symptoms",
+          "Access requirements"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Project quote",
+        "price": "On request",
+        "features": [
+          "Parts & labour",
+          "Itemised AED estimate"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": true,
+    "quoteTitle": "What affects the cost of drain unblocking?",
+    "quote": [
+      {
+        "title": "Drain blockage removal",
+        "text": "For repeat blockages, ask how much of the line will be cleared and what follow-up tests are included. Agree before adding a camera survey."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for drain unblocking. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Drain Unblocking in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "cctv-drain-check": {
+    "title": "CCTV Drain Inspection in Dubai",
+    "seoTitle": "CCTV Drain Inspection in Dubai | Home Rescue",
+    "description": "CCTV Drain Inspection in Dubai. What should a drain inspection report contain? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "What should a drain inspection report contain? Agree on footage, entry points, approximate defect locations and inaccessible sections. Repairs should be quoted separately after review.",
+    "image": "/images/services/service-plumbing.jpg",
+    "fallback": "/images/services/service-plumbing.jpg",
+    "specs": [
+      "Materials",
+      "Fittings",
+      "Expertise",
+      "Plumbing"
+    ],
+    "detail": {
+      "scopeTitle": "CCTV Drain Inspection · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review inspection access and suspected trouble area."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Agree coverage and any reporting requirements."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review recording and defect locations. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Drain inspection report",
+          "text": "If a blockage prevents the camera from advancing, ask how the team will document the limit and quote a return visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Agree coverage and any reporting requirements. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Repair work. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Confirm access to shared risers and who can authorise a water shutdown."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review inspection access and suspected trouble area.",
+        "Agree coverage and any reporting requirements.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review recording and defect locations."
+      ],
+      "handover": "Review recording and defect locations. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the CCTV pipe inspection?",
+          "text": "Start with inspection access and suspected trouble area. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Agree coverage and any reporting requirements. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover repair work?",
+          "text": "Only if listed in writing. Ask for a separate line for repair work before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Confirm access to shared risers and who can authorise a water shutdown."
+        },
+        {
+          "title": "Which parts of the line will the report cover?",
+          "text": "Compare a video-only visit with a survey that documents distances, observations and areas the camera could not reach."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review recording and defect locations. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Sanitary Services",
+          "path": "/services/sanitary-services"
+        },
+        {
+          "label": "Drain Unblocking",
+          "path": "/services/drain-unblocking"
+        },
+        {
+          "label": "Explore Plumbing →",
+          "path": "/services/plumbing-services"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Access & symptoms",
+          "Access requirements"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Project quote",
+        "price": "On request",
+        "features": [
+          "Parts & labour",
+          "Itemised AED estimate"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": true,
+    "quoteTitle": "What affects the cost of CCTV drain inspection?",
+    "quote": [
+      {
+        "title": "Drain inspection video",
+        "text": "Compare a video-only visit with a survey that documents distances, observations and areas the camera could not reach.. Ask for an itemised estimate for your property, including materials, labour and any access charges."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for CCTV drain inspection. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for CCTV Drain Check in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "plumbing-services": {
+    "title": "Plumbing Services in Dubai",
+    "seoTitle": "Plumber in Dubai | Plumbing Services | Home Rescue",
+    "description": "Plumbing Services in Dubai. When should you call a plumber in Dubai? Compare 12 services, check scope and request an AED estimate.",
+    "intro": "For a spreading leak, ask about emergency attendance. For recurring dampness, start with leak detection. If several fixtures drain slowly, mention shared pipework before booking.",
+    "image": "/images/services/service-plumbing.jpg",
+    "fallback": "/images/services/service-plumbing.jpg",
+    "specs": [
+      "Services",
+      "12 options",
+      "Category",
+      "Plumbing"
+    ],
+    "directory": {
+      "title": "When should you call a plumber in Dubai?",
+      "question": "Can I combine two plumbing repairs?",
+      "answer": "List both faults and any replacement fittings in one request. Ask whether one visit can cover both and how additional labour is billed.",
+      "items": [
+        {
+          "label": "Sanitary Ware Installation →",
+          "path": "/services/sanitary-services",
+          "image": "/images/services/subs/sanitary.jpg"
+        },
+        {
+          "label": "Drain Cleaning Services →",
+          "path": "/services/drainage-cleaning",
+          "image": "/images/services/subs/drainage.jpg"
+        },
+        {
+          "label": "Water Leak Detection & Repair →",
+          "path": "/services/leakage-repair",
+          "image": "/images/services/subs/leakage-repair.jpg"
+        },
+        {
+          "label": "Water Heater Repair →",
+          "path": "/services/water-heaters",
+          "image": "/images/services/subs/water-heaters.jpg"
+        },
+        {
+          "label": "Bathroom Plumbing Services →",
+          "path": "/services/bathroom-plumbing",
+          "image": "/images/services/subs/bathroom-plumbing.jpg"
+        },
+        {
+          "label": "Kitchen Plumbing Services →",
+          "path": "/services/kitchen-plumbing",
+          "image": "/images/services/subs/kitchen-plumbing.jpg"
+        },
+        {
+          "label": "Water Pipe Installation →",
+          "path": "/services/pipe-installation",
+          "image": "/images/services/subs/pipe-installation.jpg"
+        },
+        {
+          "label": "Emergency Plumber →",
+          "path": "/services/emergency-plumbing",
+          "image": "/images/services/subs/emergency-plumbing.jpg"
+        },
+        {
+          "label": "Blocked Drain Services →",
+          "path": "/services/drain-unblock",
+          "image": "https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?w=800&h=800&fit=crop"
+        },
+        {
+          "label": "CCTV Drain Survey →",
+          "path": "/services/cctv-drain",
+          "image": "/images/services/service-plumbing.jpg"
+        },
+        {
+          "label": "Drain Unblocking →",
+          "path": "/services/drain-unblocking",
+          "image": "https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?w=800&h=800&fit=crop"
+        },
+        {
+          "label": "CCTV Drain Inspection →",
+          "path": "/services/cctv-drain-check",
+          "image": "/images/services/service-plumbing.jpg"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Inspection",
+        "price": "AED 50",
+        "features": [
+          "On-site assessment",
+          "Written quote"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Standard Service",
+        "price": "From AED 150",
+        "features": [
+          "Agree work in writing",
+          "Scope confirmation"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of plumbing services?",
+    "quote": [
+      {
+        "title": "Choosing a plumbing company",
+        "text": "Access to valves and concealed pipes can change the price. Confirm the inspection fee and who restores disturbed finishes."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for plumbing services. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please confirm the price, scope, availability and VAT for Plumbing Services in Dubai.\nArea: \nProperty type: "
+  }
+}

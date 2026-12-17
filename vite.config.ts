@@ -18,6 +18,12 @@ export default defineConfig((env) => {
     ssgOptions: {
       script: 'async',
       formatting: 'none',
+      onPageRendered(route: string, html: string) {
+        // Only the service template has its approved description in addition to the shell default.
+        if (!html.includes('id="customer-reviews"') || !/^\/?(?:services\/|wooden-work(?:\/|$))/.test(route)) return html;
+        const descriptions = html.match(/<meta name="description"[^>]*>/g);
+        return descriptions?.length === 2 ? html.replace(descriptions[0], '') : html;
+      },
       includedRoutes(paths) {
         const filteredPaths = paths.filter(p => !p.includes(':'));
         const mappedPaths = filteredPaths.map(p => p === '*' ? '/404' : p);

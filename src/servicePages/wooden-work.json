@@ -1,0 +1,1392 @@
+{
+  "kitchen-carpentry": {
+    "title": "Kitchen Cabinet Repair in Dubai",
+    "seoTitle": "Kitchen Cabinet Repair in Dubai | Home Rescue",
+    "description": "Kitchen Cabinet Repair in Dubai. Can I keep my kitchen cabinets and replace just the doors? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Can I keep my kitchen cabinets and replace just the doors? If the frames are sound, new fronts and compatible hinges may be enough. Compare the finish with exposed end panels before ordering.",
+    "image": "/images/wooden-work/kitchen-carpentry.webp",
+    "fallback": "/images/wooden-work/wooden-work-overview.webp",
+    "specs": [
+      "Materials",
+      "Finish & hardware",
+      "Expertise",
+      "Wooden Work"
+    ],
+    "detail": {
+      "scopeTitle": "Kitchen Cabinet Repair · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review door sizes, frame condition and hinge type."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Compare repairs with new fronts and matching panels."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review door alignment and drawer travel. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Kitchen carpentry",
+          "text": "For kitchen carpentry, send photos of the area and details of door sizes, frame condition and hinge type. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Compare repairs with new fronts and matching panels. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Full kitchen redesign. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Measure lift and doorway clearance for delivery. Check permission for built-in joinery."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review door sizes, frame condition and hinge type.",
+        "Compare repairs with new fronts and matching panels.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review door alignment and drawer travel."
+      ],
+      "handover": "Review door alignment and drawer travel. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the existing kitchen cabinets?",
+          "text": "Start with door sizes, frame condition and hinge type. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Compare repairs with new fronts and matching panels. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover full kitchen redesign?",
+          "text": "Only if listed in writing. Ask for a separate line for full kitchen redesign before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Measure lift and doorway clearance for delivery. Check permission for built-in joinery."
+        },
+        {
+          "title": "How do I compare quotes for kitchen cabinet repair in Dubai?",
+          "text": "Use the same scope for every estimate. For kitchen cabinet repair, count damaged doors and hinges. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review door alignment and drawer travel. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Bespoke Kitchen",
+          "path": "/wooden-work/bespoke-kitchen"
+        },
+        {
+          "label": "Outdoor Furniture",
+          "path": "/wooden-work/outdoor-furniture"
+        },
+        {
+          "label": "Explore Wooden Work →",
+          "path": "/services/wooden-work"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Kitchen Survey & Measurement",
+        "price": "Free Initial Survey",
+        "features": [
+          "Clearance & dimension check",
+          "Hardware & storage advice",
+          "Detailed layout estimate"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Kitchen Carpentry Package",
+        "price": "Custom Quotation",
+        "features": [
+          "Fitted cabinet woodwork",
+          "Soft-close hardware included",
+          "Moisture-resistant materials",
+          "Complete installation & cleanup"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of kitchen cabinet repair?",
+    "quote": [
+      {
+        "title": "Kitchen carpenter",
+        "text": "For kitchen cabinet repair, count damaged doors and hinges. Compare adjusting the frames, replacing fronts and building new cabinets."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for kitchen cabinet repair. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Kitchen Carpentry in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "bespoke-kitchen": {
+    "title": "Bespoke Kitchens in Dubai",
+    "seoTitle": "Bespoke Kitchens in Dubai | Home Rescue",
+    "description": "Bespoke Kitchens in Dubai. What makes a kitchen made to measure? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "What makes a kitchen made to measure? Cabinets are planned around the actual walls, appliances and storage needs. Approve elevation drawings and hardware before fabrication.",
+    "image": "/images/wooden-work/bespoke-kitchen.webp",
+    "fallback": "/images/wooden-work/wooden-work-overview.webp",
+    "specs": [
+      "Materials",
+      "Finish & hardware",
+      "Expertise",
+      "Wooden Work"
+    ],
+    "detail": {
+      "scopeTitle": "Bespoke Kitchens · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review site dimensions and appliance schedule."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Approve cabinet layout, finishes and hardware before fabrication."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review cabinet alignment and appliance clearances. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Custom kitchen cabinets",
+          "text": "For custom kitchen cabinets, send photos of the area and details of site dimensions and appliance schedule. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Approve cabinet layout, finishes and hardware before fabrication. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Utility changes. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Measure lift and doorway clearance for delivery. Check permission for built-in joinery."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review site dimensions and appliance schedule.",
+        "Approve cabinet layout, finishes and hardware before fabrication.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review cabinet alignment and appliance clearances."
+      ],
+      "handover": "Review cabinet alignment and appliance clearances. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the bespoke kitchen?",
+          "text": "Start with site dimensions and appliance schedule. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Approve cabinet layout, finishes and hardware before fabrication. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover utility changes?",
+          "text": "Only if listed in writing. Ask for a separate line for utility changes before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Measure lift and doorway clearance for delivery. Check permission for built-in joinery."
+        },
+        {
+          "title": "How do I compare quotes for bespoke kitchens in Dubai?",
+          "text": "Use the same scope for every estimate. Compare custom kitchen cabinets by internal fittings, board specification and hardware. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review cabinet alignment and appliance clearances. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Wardrobes & Cupboards",
+          "path": "/wooden-work/wardrobes-cupboards"
+        },
+        {
+          "label": "Kitchen Carpentry",
+          "path": "/wooden-work/kitchen-carpentry"
+        },
+        {
+          "label": "Explore Wooden Work →",
+          "path": "/services/wooden-work"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Design Consultation & BOQ",
+        "price": "Free Initial Survey",
+        "features": [
+          "Space walkthrough & ergonomics review",
+          "Material & finish curation",
+          "Preliminary layout design"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Bespoke Kitchen Joinery",
+        "price": "Custom Quotation",
+        "features": [
+          "Complete bespoke cabinetry",
+          "Coordinated island & tall units",
+          "Concealed LED channels & joinery",
+          "Full installation & trade coordination"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of bespoke kitchens?",
+    "quote": [
+      {
+        "title": "Fitted kitchens",
+        "text": "Compare custom kitchen cabinets by internal fittings, board specification and hardware. Ask whether an island and tall units are included."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for bespoke kitchens. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Bespoke Kitchen in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "wardrobes-cupboards": {
+    "title": "Custom Wardrobes in Dubai",
+    "seoTitle": "Custom Wardrobes in Dubai | Home Rescue",
+    "description": "Custom Wardrobes in Dubai. Are sliding or hinged doors better for a small bedroom? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Are sliding or hinged doors better for a small bedroom? Measure the gap between the bed and wardrobe. Sliding doors reduce swing space while hinged doors can offer wider access.",
+    "image": "/images/wooden-work/wardrobes-cupboards.webp",
+    "fallback": "/images/wooden-work/wooden-work-overview.webp",
+    "specs": [
+      "Materials",
+      "Finish & hardware",
+      "Expertise",
+      "Wooden Work"
+    ],
+    "detail": {
+      "scopeTitle": "Custom Wardrobes · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review niche dimensions and storage needs."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Compare sliding and hinged doors with internal drawers."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review shelf spacing and door movement. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Built-in wardrobes",
+          "text": "For built-in wardrobes, send photos of the area and details of niche dimensions and storage needs. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Compare sliding and hinged doors with internal drawers. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Wall alterations. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Measure lift and doorway clearance for delivery. Check permission for built-in joinery."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review niche dimensions and storage needs.",
+        "Compare sliding and hinged doors with internal drawers.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review shelf spacing and door movement."
+      ],
+      "handover": "Review shelf spacing and door movement. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the fitted wardrobes?",
+          "text": "Start with niche dimensions and storage needs. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Compare sliding and hinged doors with internal drawers. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover wall alterations?",
+          "text": "Only if listed in writing. Ask for a separate line for wall alterations before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Measure lift and doorway clearance for delivery. Check permission for built-in joinery."
+        },
+        {
+          "title": "How do I compare quotes for custom wardrobes in Dubai?",
+          "text": "Use the same scope for every estimate. Compare the same width, door style, drawer count and internal finish. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review shelf spacing and door movement. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Walk-in Closets",
+          "path": "/wooden-work/walk-in-closets"
+        },
+        {
+          "label": "Bespoke Kitchen",
+          "path": "/wooden-work/bespoke-kitchen"
+        },
+        {
+          "label": "Explore Wooden Work →",
+          "path": "/services/wooden-work"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Storage Assessment & Survey",
+        "price": "Free Initial Survey",
+        "features": [
+          "Room dimension & clearance check",
+          "Internal layout recommendations",
+          "Material & finish sample review"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Fitted Wardrobe Project",
+        "price": "Custom Quotation",
+        "features": [
+          "Made-to-measure wardrobe structure",
+          "Hinged or sliding doors",
+          "Custom internal drawers & rails",
+          "Complete fitting & alignment"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of custom wardrobes?",
+    "quote": [
+      {
+        "title": "Built-in wardrobes",
+        "text": "Compare the same width, door style, drawer count and internal finish. Ask about fillers, soft-close hardware and installation."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for custom wardrobes. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Wardrobes & Cupboards in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "walk-in-closets": {
+    "title": "Walk-in Closets in Dubai",
+    "seoTitle": "Walk-in Closets in Dubai | Home Rescue",
+    "description": "Walk-in Closets in Dubai. How much space do I need between facing wardrobes? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "How much space do I need between facing wardrobes? Check the aisle with drawers extended and doors open. A single-sided layout may work better in a narrow room.",
+    "image": "/images/wooden-work/walk-in-closets.webp",
+    "fallback": "/images/wooden-work/wooden-work-overview.webp",
+    "specs": [
+      "Materials",
+      "Finish & hardware",
+      "Expertise",
+      "Wooden Work"
+    ],
+    "detail": {
+      "scopeTitle": "Walk-in Closets · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review available aisle width and storage inventory."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Plan hanging zones and drawer clearances."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review walkway and door movement. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Walk-in wardrobe design",
+          "text": "For walk-in wardrobe design, send photos of the area and details of available aisle width and storage inventory. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Plan hanging zones and drawer clearances. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Lighting circuits. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Measure lift and doorway clearance for delivery. Check permission for built-in joinery."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review available aisle width and storage inventory.",
+        "Plan hanging zones and drawer clearances.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review walkway and door movement."
+      ],
+      "handover": "Review walkway and door movement. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the walk-in closet?",
+          "text": "Start with available aisle width and storage inventory. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Plan hanging zones and drawer clearances. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover lighting circuits?",
+          "text": "Only if listed in writing. Ask for a separate line for lighting circuits before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Measure lift and doorway clearance for delivery. Check permission for built-in joinery."
+        },
+        {
+          "title": "Can drawers open with someone in the aisle?",
+          "text": "Measure the storage runs and specify drawer units, hanging rails and lighting channels. Include clearance for an island if requested."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review walkway and door movement. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Dressing Rooms",
+          "path": "/wooden-work/dressing-rooms"
+        },
+        {
+          "label": "Wardrobes & Cupboards",
+          "path": "/wooden-work/wardrobes-cupboards"
+        },
+        {
+          "label": "Explore Wooden Work →",
+          "path": "/services/wooden-work"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Walk-in Closet Consultation",
+        "price": "Free Initial Survey",
+        "features": [
+          "Room walkthrough & circulation plan",
+          "Storage volume analysis",
+          "Lighting & finish recommendations"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Complete Walk-in Closet",
+        "price": "Custom Quotation",
+        "features": [
+          "Floor-to-ceiling joinery",
+          "Integrated LED channels & shelving",
+          "Central island or vanity option",
+          "Master installation & detailing"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of walk-in closets?",
+    "quote": [
+      {
+        "title": "Walk-in closet shelving",
+        "text": "Measure the storage runs and specify drawer units, hanging rails and lighting channels. Ask for an itemised estimate for your property, including materials, labour and any access charges."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for walk-in closets. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Walk-in Closets in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "dressing-rooms": {
+    "title": "Dressing Room Design in Dubai",
+    "seoTitle": "Dressing Room Design in Dubai | Home Rescue",
+    "description": "Dressing Room Design in Dubai. Can I fit a dressing table inside a wardrobe layout? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Can I fit a dressing table inside a wardrobe layout? Allow space for seating, mirror height and drawer travel. Confirm nearby sockets and lighting before signing off the joinery.",
+    "image": "/images/wooden-work/dressing-rooms.webp",
+    "fallback": "/images/wooden-work/wooden-work-overview.webp",
+    "specs": [
+      "Materials",
+      "Finish & hardware",
+      "Expertise",
+      "Wooden Work"
+    ],
+    "detail": {
+      "scopeTitle": "Dressing Room Design · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review vanity position and mirror dimensions."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Coordinate seating, storage and light points."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review mirror position and drawer clearance. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Custom vanity units",
+          "text": "For custom vanity units, send photos of the area and details of vanity position and mirror dimensions. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Coordinate seating, storage and light points. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Electrical changes. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Measure lift and doorway clearance for delivery. Check permission for built-in joinery."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review vanity position and mirror dimensions.",
+        "Coordinate seating, storage and light points.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review mirror position and drawer clearance."
+      ],
+      "handover": "Review mirror position and drawer clearance. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the dressing room?",
+          "text": "Start with vanity position and mirror dimensions. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Coordinate seating, storage and light points. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover electrical changes?",
+          "text": "Only if listed in writing. Ask for a separate line for electrical changes before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Measure lift and doorway clearance for delivery. Check permission for built-in joinery."
+        },
+        {
+          "title": "How do I compare quotes for dressing room design in Dubai?",
+          "text": "Use the same scope for every estimate. Compare the fitted vanity, mirrors and wardrobe sections separately. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review mirror position and drawer clearance. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Custom Furniture",
+          "path": "/wooden-work/custom-furniture"
+        },
+        {
+          "label": "Walk-in Closets",
+          "path": "/wooden-work/walk-in-closets"
+        },
+        {
+          "label": "Explore Wooden Work →",
+          "path": "/services/wooden-work"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Dressing Room Survey",
+        "price": "Free Initial Survey",
+        "features": [
+          "In-person room measurement",
+          "Vanity & storage planning",
+          "Material & mirror consultations"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Bespoke Dressing Suite",
+        "price": "Custom Quotation",
+        "features": [
+          "Fitted wardrobes & vanity table",
+          "Mirror & lighting coordination",
+          "Custom velvet-lined drawers",
+          "Complete installation & finish"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of dressing room design?",
+    "quote": [
+      {
+        "title": "Dressing room furniture",
+        "text": "Compare the fitted vanity, mirrors and wardrobe sections separately. Include seating clearance and any lighting coordination."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for dressing room design. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Dressing Rooms in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "custom-furniture": {
+    "title": "Custom Furniture in Dubai",
+    "seoTitle": "Custom Furniture in Dubai | Home Rescue",
+    "description": "Custom Furniture in Dubai. Can a large custom unit fit through my apartment lift? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Can a large custom unit fit through my apartment lift? Measure lift doors, internal depth and corridor turns. A modular build can simplify delivery when access is tight.",
+    "image": "/images/wooden-work/custom-furniture.webp",
+    "fallback": "/images/wooden-work/wooden-work-overview.webp",
+    "specs": [
+      "Materials",
+      "Finish & hardware",
+      "Expertise",
+      "Wooden Work"
+    ],
+    "detail": {
+      "scopeTitle": "Custom Furniture · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review reference sketch and delivery route."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Approve dimensions, materials and finish samples."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review fit and stability. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Made-to-measure furniture",
+          "text": "For made-to-measure furniture, send photos of the area and details of reference sketch and delivery route. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Approve dimensions, materials and finish samples. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Upholstery changes. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Measure lift and doorway clearance for delivery. Check permission for built-in joinery."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review reference sketch and delivery route.",
+        "Approve dimensions, materials and finish samples.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review fit and stability."
+      ],
+      "handover": "Review fit and stability. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the custom furniture?",
+          "text": "Start with reference sketch and delivery route. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Approve dimensions, materials and finish samples. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover upholstery changes?",
+          "text": "Only if listed in writing. Ask for a separate line for upholstery changes before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Measure lift and doorway clearance for delivery. Check permission for built-in joinery."
+        },
+        {
+          "title": "How do I compare quotes for custom furniture in Dubai?",
+          "text": "Use the same scope for every estimate. A made-to-measure quote should specify the material, edge details, finish and delivery method. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review fit and stability. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Bedroom Furniture",
+          "path": "/wooden-work/bedroom-furniture"
+        },
+        {
+          "label": "Dressing Rooms",
+          "path": "/wooden-work/dressing-rooms"
+        },
+        {
+          "label": "Explore Wooden Work →",
+          "path": "/services/wooden-work"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Design Consultation & Sampling",
+        "price": "Free Initial Survey",
+        "features": [
+          "Dimension & proportion review",
+          "Wood species & finish samples",
+          "Concept sketch & quotation"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Commissioned Furniture Piece",
+        "price": "Custom Quotation",
+        "features": [
+          "Handcrafted solid timber or veneer",
+          "Custom dimensions & ergonomics",
+          "Premium protective hard-wax/lacquer",
+          "White-glove delivery & placement"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of custom furniture?",
+    "quote": [
+      {
+        "title": "Customised furniture",
+        "text": "A made-to-measure quote should specify the material, edge details, finish and delivery method. Confirm how design revisions are handled."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for custom furniture. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Custom Furniture in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "bedroom-furniture": {
+    "title": "Custom Bedroom Furniture in Dubai",
+    "seoTitle": "Custom Bedroom Furniture in Dubai | Home Rescue",
+    "description": "Custom Bedroom Furniture in Dubai. Can bedside tables and a headboard be built around existing sockets? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Can bedside tables and a headboard be built around existing sockets? Record mattress height, switch positions and drawer clearance on the same drawing before approving dimensions.",
+    "image": "/images/wooden-work/bedroom-furniture.webp",
+    "fallback": "/images/wooden-work/wooden-work-overview.webp",
+    "specs": [
+      "Materials",
+      "Finish & hardware",
+      "Expertise",
+      "Wooden Work"
+    ],
+    "detail": {
+      "scopeTitle": "Custom Bedroom Furniture · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review mattress size and bedside clearances."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Coordinate headboard, bed base and matching units."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review socket access and circulation. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Bespoke headboards",
+          "text": "For bespoke headboards, send photos of the area and details of mattress size and bedside clearances. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Coordinate headboard, bed base and matching units. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Mattress supply. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Measure lift and doorway clearance for delivery. Check permission for built-in joinery."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review mattress size and bedside clearances.",
+        "Coordinate headboard, bed base and matching units.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review socket access and circulation."
+      ],
+      "handover": "Review socket access and circulation. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the bedroom furniture?",
+          "text": "Start with mattress size and bedside clearances. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Coordinate headboard, bed base and matching units. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover mattress supply?",
+          "text": "Only if listed in writing. Ask for a separate line for mattress supply before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Measure lift and doorway clearance for delivery. Check permission for built-in joinery."
+        },
+        {
+          "title": "How do I compare quotes for custom bedroom furniture in Dubai?",
+          "text": "Use the same scope for every estimate. Compare headboard dimensions, bedside units and storage details. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review socket access and circulation. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "TV Units & Entertainment Units",
+          "path": "/wooden-work/tv-entertainment-units"
+        },
+        {
+          "label": "Custom Furniture",
+          "path": "/wooden-work/custom-furniture"
+        },
+        {
+          "label": "Explore Wooden Work →",
+          "path": "/services/wooden-work"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Bedroom Survey & Sizing",
+        "price": "Free Initial Survey",
+        "features": [
+          "Room dimension check",
+          "Mattress & socket clearance review",
+          "Timber finish sampling"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Custom Bedroom Suite",
+        "price": "Custom Quotation",
+        "features": [
+          "Made-to-measure bed frame & headboard",
+          "Matching bedside units / dresser",
+          "Heavy-duty structural joinery",
+          "Full delivery, assembly & cleanup"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of custom bedroom furniture?",
+    "quote": [
+      {
+        "title": "Bespoke bedroom furniture",
+        "text": "Compare headboard dimensions, bedside units and storage details. Ask whether upholstery and on-site assembly are included."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for custom bedroom furniture. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Bedroom Furniture in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "tv-entertainment-units": {
+    "title": "Custom TV Units in Dubai",
+    "seoTitle": "Custom TV Units in Dubai | Home Rescue",
+    "description": "Custom TV Units in Dubai. How can I hide TV cables without blocking equipment access? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "How can I hide TV cables without blocking equipment access? Plan removable panels, ventilation and cable openings around the actual devices. Confirm whether screen mounting is included.",
+    "image": "/images/wooden-work/tv-entertainment-units.webp",
+    "fallback": "/images/wooden-work/wooden-work-overview.webp",
+    "specs": [
+      "Materials",
+      "Finish & hardware",
+      "Expertise",
+      "Wooden Work"
+    ],
+    "detail": {
+      "scopeTitle": "Custom TV Units · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review screen size and AV equipment dimensions."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Plan ventilation and cable routes around cabinetry."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review device access and storage movement. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Media wall cabinets",
+          "text": "For media wall cabinets, send photos of the area and details of screen size and AV equipment dimensions. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Plan ventilation and cable routes around cabinetry. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "TV mounting. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Measure lift and doorway clearance for delivery. Check permission for built-in joinery."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review screen size and AV equipment dimensions.",
+        "Plan ventilation and cable routes around cabinetry.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review device access and storage movement."
+      ],
+      "handover": "Review device access and storage movement. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the TV unit joinery?",
+          "text": "Start with screen size and AV equipment dimensions. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Plan ventilation and cable routes around cabinetry. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover TV mounting?",
+          "text": "Only if listed in writing. Ask for a separate line for TV mounting before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Measure lift and doorway clearance for delivery. Check permission for built-in joinery."
+        },
+        {
+          "title": "How do I compare quotes for custom TV units in Dubai?",
+          "text": "Use the same scope for every estimate. Confirm the cabinet length, floating supports and ventilation for media equipment. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review device access and storage movement. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Outdoor Furniture",
+          "path": "/wooden-work/outdoor-furniture"
+        },
+        {
+          "label": "Bedroom Furniture",
+          "path": "/wooden-work/bedroom-furniture"
+        },
+        {
+          "label": "Explore Wooden Work →",
+          "path": "/services/wooden-work"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Media Wall Consultation",
+        "price": "Free Initial Survey",
+        "features": [
+          "Wall condition & wiring check",
+          "TV & console dimension survey",
+          "Finish & slat design samples"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Custom Media Unit Package",
+        "price": "Custom Quotation",
+        "features": [
+          "Fitted media wall or floating credenza",
+          "Full cable management & ventilation",
+          "Integrated LED lighting channels",
+          "Heavy-duty wall mounting & setup"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of custom TV units?",
+    "quote": [
+      {
+        "title": "TV wall units",
+        "text": "Confirm the cabinet length, floating supports and ventilation for media equipment. Check whether TV mounting and LED lighting are separate."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for custom TV units. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for TV Units & Entertainment Units in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "outdoor-furniture": {
+    "title": "Custom Outdoor Furniture in Dubai",
+    "seoTitle": "Custom Outdoor Furniture in Dubai | Home Rescue",
+    "description": "Custom Outdoor Furniture in Dubai. Which finishes suit a terrace in direct Dubai sun? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Which finishes suit a terrace in direct Dubai sun? Ask for material specifications covering sun and moisture exposure. Consider removable cushions and a shaded storage option for long periods outdoors.",
+    "image": "/images/wooden-work/outdoor-furniture.webp",
+    "fallback": "/images/wooden-work/wooden-work-overview.webp",
+    "specs": [
+      "Materials",
+      "Finish & hardware",
+      "Expertise",
+      "Wooden Work"
+    ],
+    "detail": {
+      "scopeTitle": "Custom Outdoor Furniture · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review sun exposure, terrace measurements and delivery route."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Compare outdoor finishes and removable cushion options."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review stability and care instructions. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Patio furniture",
+          "text": "For patio furniture, send photos of the area and details of sun exposure, terrace measurements and delivery route. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Compare outdoor finishes and removable cushion options. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Permanent shade structures. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Measure lift and doorway clearance for delivery. Check permission for built-in joinery."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review sun exposure, terrace measurements and delivery route.",
+        "Compare outdoor finishes and removable cushion options.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review stability and care instructions."
+      ],
+      "handover": "Review stability and care instructions. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the outdoor furniture?",
+          "text": "Start with sun exposure, terrace measurements and delivery route. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Compare outdoor finishes and removable cushion options. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover permanent shade structures?",
+          "text": "Only if listed in writing. Ask for a separate line for permanent shade structures before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Measure lift and doorway clearance for delivery. Check permission for built-in joinery."
+        },
+        {
+          "title": "How do I compare quotes for custom outdoor furniture in Dubai?",
+          "text": "Use the same scope for every estimate. Compare frame materials, fixings and cushion fabrics for direct sunlight and humidity. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review stability and care instructions. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Kitchen Carpentry",
+          "path": "/wooden-work/kitchen-carpentry"
+        },
+        {
+          "label": "TV Units & Entertainment Units",
+          "path": "/wooden-work/tv-entertainment-units"
+        },
+        {
+          "label": "Explore Wooden Work →",
+          "path": "/services/wooden-work"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Patio & Garden Survey",
+        "price": "Free Initial Survey",
+        "features": [
+          "Sun & exposure assessment",
+          "Patio dimension check",
+          "Teak & hardwood samples"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Custom Outdoor Joinery",
+        "price": "Custom Quotation",
+        "features": [
+          "Grade-A Teak or Iroko hardwood",
+          "Marine-grade 316 stainless hardware",
+          "UV-resistant protective finish",
+          "Patio delivery & placement"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of custom outdoor furniture?",
+    "quote": [
+      {
+        "title": "Outdoor furniture for villas",
+        "text": "Compare frame materials, fixings and cushion fabrics for direct sunlight and humidity. Ask about maintenance and delivery to the terrace."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for custom outdoor furniture. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Outdoor Furniture in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "wooden-work": {
+    "title": "Carpentry & Joinery Services in Dubai",
+    "seoTitle": "Carpenter in Dubai | Custom Carpentry & Joinery | Home Rescue",
+    "description": "Carpentry & Joinery Services in Dubai. Can a carpenter adapt existing joinery or should it be rebuilt? Compare 9 services, check scope and request an AED estimate.",
+    "intro": "For damaged doors or hinges, start with kitchen cabinet repair. Choose bespoke joinery for a new kitchen layout, built-in wardrobes or made-to-measure furniture.",
+    "image": "/images/wooden-work/wooden-work-overview.webp",
+    "fallback": "/images/wooden-work/wooden-work-overview.webp",
+    "specs": [
+      "Services",
+      "9 options",
+      "Category",
+      "Wooden Work"
+    ],
+    "directory": {
+      "title": "Can a carpenter adapt existing joinery or should it be rebuilt?",
+      "question": "What should I send before a site measurement?",
+      "answer": "Share the wall width, ceiling height, photos of obstructions and your preferred finish. Final fabrication dimensions should be checked on site.",
+      "items": [
+        {
+          "label": "Kitchen Cabinet Repair →",
+          "path": "/wooden-work/kitchen-carpentry",
+          "image": "/images/wooden-work/kitchen-carpentry.webp"
+        },
+        {
+          "label": "Bespoke Kitchens →",
+          "path": "/wooden-work/bespoke-kitchen",
+          "image": "/images/wooden-work/bespoke-kitchen.webp"
+        },
+        {
+          "label": "Custom Wardrobes →",
+          "path": "/wooden-work/wardrobes-cupboards",
+          "image": "/images/wooden-work/wardrobes-cupboards.webp"
+        },
+        {
+          "label": "Walk-in Closets →",
+          "path": "/wooden-work/walk-in-closets",
+          "image": "/images/wooden-work/walk-in-closets.webp"
+        },
+        {
+          "label": "Dressing Room Design →",
+          "path": "/wooden-work/dressing-rooms",
+          "image": "/images/wooden-work/dressing-rooms.webp"
+        },
+        {
+          "label": "Custom Furniture →",
+          "path": "/wooden-work/custom-furniture",
+          "image": "/images/wooden-work/custom-furniture.webp"
+        },
+        {
+          "label": "Custom Bedroom Furniture →",
+          "path": "/wooden-work/bedroom-furniture",
+          "image": "/images/wooden-work/bedroom-furniture.webp"
+        },
+        {
+          "label": "Custom TV Units →",
+          "path": "/wooden-work/tv-entertainment-units",
+          "image": "/images/wooden-work/tv-entertainment-units.webp"
+        },
+        {
+          "label": "Custom Outdoor Furniture →",
+          "path": "/wooden-work/outdoor-furniture",
+          "image": "/images/wooden-work/outdoor-furniture.webp"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Design Consultation & Measurement",
+        "price": "Free Initial Survey",
+        "features": [
+          "In-person space measurement",
+          "Wood & finish recommendations",
+          "Layout assessment"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Tailored Carpentry Project",
+        "price": "Custom Quotation",
+        "features": [
+          "Made-to-measure joinery",
+          "3D design & elevation review",
+          "Premium hardware & finishes",
+          "Professional installation & cleanup"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of carpentry & joinery services?",
+    "quote": [
+      {
+        "title": "Custom joinery",
+        "text": "Compare board specification, hardware, finish samples and fitting. Check whether delivery, access and installation are included."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for carpentry & joinery services. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please confirm the price, scope, availability and VAT for Carpentry & Joinery Services in Dubai.\nArea: \nProperty type: "
+  }
+}

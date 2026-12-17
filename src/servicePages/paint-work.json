@@ -1,0 +1,1218 @@
+{
+  "wall-painting": {
+    "title": "Wall Painting Services in Dubai",
+    "seoTitle": "Wall Painting Services in Dubai | Home Rescue",
+    "description": "Wall painting in Dubai for move-out handovers, apartments and villas. Compare inspection and repainting prices, colour matching and minor wall repairs.",
+    "intro": "Do I need to repaint every wall before moving out? Check the handover colour with your landlord. A small patch may blend on fresh paint, while older walls often need repainting from corner to corner.",
+    "image": "/images/services/subs/wall-painting.jpg",
+    "fallback": "/images/services/service-paint.jpg",
+    "specs": [
+      "Materials",
+      "Acrylic wall emulsion",
+      "Expertise",
+      "Paint Work"
+    ],
+    "detail": {
+      "scopeTitle": "Wall Painting Services · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Compare colour cards on the wall in daylight."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Cover floors, fill agreed nail holes and smooth patches."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Spot-prime repairs and roll the selected wall finish. Check edges and coverage beside the window."
+        }
+      ],
+      "options": [
+        {
+          "title": "Move-out painting",
+          "text": "Scuffs, pinholes or a colour that no longer suits the room? Refresh a single wall or plan a room-by-room repaint in your Dubai apartment."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Compare matt and washable finishes in the room. A patch test helps reveal differences in sheen."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Ceilings, doors, loose plaster and leak repairs. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Ask your landlord for the handback colour and check lift booking rules."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Compare colour cards on the wall in daylight.",
+        "Cover floors, fill agreed nail holes and smooth patches.",
+        "Spot-prime repairs and roll the selected wall finish.",
+        "Check edges and coverage beside the window."
+      ],
+      "handover": "Check edges and coverage beside the window. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "Can you match my existing colour?",
+          "text": "Bring the original code if available. Test a patch because older paint may have faded."
+        },
+        {
+          "title": "Is a touch-up enough?",
+          "text": "Small marks may blend. If the sheen differs, painting to the next corner usually looks more consistent."
+        },
+        {
+          "title": "Are nail holes included?",
+          "text": "Count them during inspection and include filling in the quote. Large anchor holes may need a separate repair."
+        },
+        {
+          "title": "Which finish hides uneven areas?",
+          "text": "Matt reduces reflected light. Compare a washable matt sample in busy hallways."
+        },
+        {
+          "title": "Can furniture stay?",
+          "text": "Agree a clear working strip and list heavy items that need moving before work starts."
+        },
+        {
+          "title": "Can I use my own paint?",
+          "text": "Share its label, quantity and condition so suitability and coverage can be checked first."
+        }
+      ],
+      "related": [
+        {
+          "label": "Interior Painting",
+          "path": "/services/interior-painting"
+        },
+        {
+          "label": "Office Painting",
+          "path": "/services/office-painting"
+        },
+        {
+          "label": "Explore Paint Work →",
+          "path": "/services/paint-work"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Diagnosis",
+        "price": "AED 99",
+        "features": [
+          "Inspection",
+          "Color Advice"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Standard",
+        "price": "From AED 250",
+        "features": [
+          "Premium Paint",
+          "Warranty as quoted"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of wall painting services?",
+    "quote": [
+      {
+        "title": "Wall painting prices",
+        "text": "For a move-out repaint, compare a touch-up, one full wall and a complete room. Ask whether nail-hole filling, primer and the landlord’s required colour are included."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for wall painting services. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Wall Painting in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "interior-painting": {
+    "title": "Interior Painting in Dubai",
+    "seoTitle": "Interior Painting in Dubai | Home Rescue",
+    "description": "Interior Painting in Dubai. Can I repaint an occupied apartment one room at a time? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Can I repaint an occupied apartment one room at a time? Start with rooms you can leave empty. Agree on the sequence, furniture protection and when each space can be used again.",
+    "image": "/images/services/subs/interior-painting.jpg",
+    "fallback": "/images/services/service-paint.jpg",
+    "specs": [
+      "Materials",
+      "Washable interior paint",
+      "Expertise",
+      "Paint Work"
+    ],
+    "detail": {
+      "scopeTitle": "Interior Painting · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Map colours and finishes by room."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Protect flooring, sockets and fixed furniture."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Work through the agreed rooms in sequence. Review colour transitions under room lighting."
+        }
+      ],
+      "options": [
+        {
+          "title": "Apartment repainting",
+          "text": "Plan a coordinated finish across living rooms, bedrooms and hallways while keeping part of your home usable."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Compare low-odour options and washable finishes for busy rooms. Check swatches under each room’s lighting."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Joinery refinishing, ceilings and trim unless itemised. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Confirm tower entry, service lift slots and which rooms must remain accessible."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Map colours and finishes by room.",
+        "Protect flooring, sockets and fixed furniture.",
+        "Work through the agreed rooms in sequence.",
+        "Review colour transitions under room lighting."
+      ],
+      "handover": "Review colour transitions under room lighting. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "Can we stay at home?",
+          "text": "Agree a phased plan and follow the product instructions for ventilation and re-entry."
+        },
+        {
+          "title": "Are ceilings included?",
+          "text": "List each ceiling separately, including coves and bulkheads."
+        },
+        {
+          "title": "Can I request a low-odour finish?",
+          "text": "Ask for the product data sheet and compare suitable low-odour options before choosing."
+        },
+        {
+          "title": "Should hallways use the same paint?",
+          "text": "A washable finish can be useful where bags and hands regularly brush the walls."
+        },
+        {
+          "title": "How do we choose connecting colours?",
+          "text": "Place swatches on both sides of the doorway and check daylight and evening light."
+        },
+        {
+          "title": "What about fitted wardrobes?",
+          "text": "Agree whether exposed side panels are protected or separately refinished. Interiors need their own scope."
+        }
+      ],
+      "related": [
+        {
+          "label": "Exterior Painting",
+          "path": "/services/exterior-painting"
+        },
+        {
+          "label": "Wall Painting",
+          "path": "/services/wall-painting"
+        },
+        {
+          "label": "Explore Paint Work →",
+          "path": "/services/paint-work"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Site requirements",
+          "Scope confirmation"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Standard",
+        "price": "From AED 350",
+        "features": [
+          "Interior Specialist",
+          "Color Matching"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of interior painting?",
+    "quote": [
+      {
+        "title": "Residential painting services",
+        "text": "A room-by-room apartment painting quote should separate walls, ceilings and skirting. List accent colours and any furniture that needs moving."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for interior painting. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Interior Painting in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "exterior-painting": {
+    "title": "Exterior Painting in Dubai",
+    "seoTitle": "Exterior Painting in Dubai | Home Rescue",
+    "description": "Exterior Painting in Dubai. Why is the paint peeling on my boundary wall? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Why is the paint peeling on my boundary wall? Moisture, loose render and sun exposure can all affect adhesion. Check the surface before choosing a new masonry coating.",
+    "image": "/images/services/subs/exterior-painting.jpg",
+    "fallback": "/images/services/service-paint.jpg",
+    "specs": [
+      "Materials",
+      "Exterior masonry paint",
+      "Expertise",
+      "Paint Work"
+    ],
+    "detail": {
+      "scopeTitle": "Exterior Painting · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Check adhesion, moisture and the approved colour code."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Shield paving and plants and remove loose material."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Use a compatible masonry primer and exterior coating. Review corners, coverage and clean paving."
+        }
+      ],
+      "options": [
+        {
+          "title": "Villa exterior repainting",
+          "text": "Address chalky, faded or peeling masonry on garden walls and villa façades exposed to Dubai sun and dust."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Match the coating to the render and its exposure to sun, dust and moisture. Confirm the community colour code first."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Structural cracks, waterproofing and major render repairs. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Check community colour restrictions, equipment access and work windows before scheduling."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Check adhesion, moisture and the approved colour code.",
+        "Shield paving and plants and remove loose material.",
+        "Use a compatible masonry primer and exterior coating.",
+        "Review corners, coverage and clean paving."
+      ],
+      "handover": "Review corners, coverage and clean paving. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "Can I change the façade colour?",
+          "text": "Request written guidance from community management before ordering a different shade."
+        },
+        {
+          "title": "What about flaking paint?",
+          "text": "Loose layers need removal and the cause should be assessed before recoating."
+        },
+        {
+          "title": "Which paint suits direct sun?",
+          "text": "Compare exterior masonry products for UV exposure and substrate compatibility using their data sheets."
+        },
+        {
+          "title": "Does the weather affect the work?",
+          "text": "Surface temperature, wind, dust and rain can change the application window."
+        },
+        {
+          "title": "Is scaffolding included?",
+          "text": "Access equipment depends on height and reach. Request it as a separate quote item."
+        },
+        {
+          "title": "How do I maintain the finish?",
+          "text": "Inspect after dusty weather and use the cleaning method specified for the coating."
+        }
+      ],
+      "related": [
+        {
+          "label": "Texture Painting",
+          "path": "/services/texture-painting"
+        },
+        {
+          "label": "Interior Painting",
+          "path": "/services/interior-painting"
+        },
+        {
+          "label": "Explore Paint Work →",
+          "path": "/services/paint-work"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Site requirements",
+          "Scope confirmation"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Standard",
+        "price": "From AED 1200",
+        "features": [
+          "Power Wash",
+          "Primer",
+          "Weather-Shield"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of exterior painting?",
+    "quote": [
+      {
+        "title": "Exterior villa painting",
+        "text": "Compare the cost per elevation. A shaded garden wall and an upper-storey façade can need different preparation, equipment and access arrangements."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for exterior painting. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Exterior Painting in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "texture-painting": {
+    "title": "Texture Painting in Dubai",
+    "seoTitle": "Texture Painting in Dubai | Home Rescue",
+    "description": "Texture Painting in Dubai. Will a textured feature wall look like the sample? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Will a textured feature wall look like the sample? View a large sample under your actual lighting. Side lighting makes trowel marks and ridges more visible.",
+    "image": "/images/services/subs/texture-painting.jpg",
+    "fallback": "/images/services/service-paint.jpg",
+    "specs": [
+      "Materials",
+      "Decorative plaster",
+      "Expertise",
+      "Paint Work"
+    ],
+    "detail": {
+      "scopeTitle": "Texture Painting · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "View a sample under side lighting."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Mask adjoining edges and prepare a sound base."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Build the approved pattern with the selected tool. Compare texture and sheen with the approved panel."
+        }
+      ],
+      "options": [
+        {
+          "title": "Decorative wall finishes",
+          "text": "Create a feature wall with a hand-applied finish, from soft tonal movement to a more defined plaster effect."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Choose a sample for grain, depth and sheen. Confirm if a compatible sealer is needed for cleaning."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Levelling major defects and removing old decorative finishes. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Confirm sample approval and protect shared delivery routes in furnished apartments."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "View a sample under side lighting.",
+        "Mask adjoining edges and prepare a sound base.",
+        "Build the approved pattern with the selected tool.",
+        "Compare texture and sheen with the approved panel."
+      ],
+      "handover": "Compare texture and sheen with the approved panel. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "Can I see a sample first?",
+          "text": "Specify a sample panel and agree its cost, size and colour before the full wall."
+        },
+        {
+          "title": "Will every stroke look identical?",
+          "text": "Hand-applied patterns vary. Use a panel to agree the acceptable amount of variation."
+        },
+        {
+          "title": "Can texture hide cracks?",
+          "text": "It cannot stabilise a moving crack. Resolve the underlying issue first."
+        },
+        {
+          "title": "Does lighting matter?",
+          "text": "Side lighting makes ridges more pronounced. Check the sample with the actual wall lights on."
+        },
+        {
+          "title": "Can a small patch be repaired?",
+          "text": "Local repairs can leave a visible join. A full panel may give a more consistent pattern."
+        },
+        {
+          "title": "Can I wipe the surface?",
+          "text": "Check the selected finish and sealer instructions before using water or cleaning products."
+        }
+      ],
+      "related": [
+        {
+          "label": "Enamel Painting",
+          "path": "/services/enamel-painting"
+        },
+        {
+          "label": "Exterior Painting",
+          "path": "/services/exterior-painting"
+        },
+        {
+          "label": "Explore Paint Work →",
+          "path": "/services/paint-work"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Site requirements",
+          "Scope confirmation"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Standard",
+        "price": "From AED 800",
+        "features": [
+          "Unique Textures",
+          "Premium Material"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of texture painting?",
+    "quote": [
+      {
+        "title": "Texture wall paint",
+        "text": "Price the sample panel separately from the feature wall. Ask whether the finish includes a sealer and how future patches will be matched."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for texture painting. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Texture Painting in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "enamel-painting": {
+    "title": "Enamel Painting in Dubai",
+    "seoTitle": "Enamel Painting in Dubai | Home Rescue",
+    "description": "Enamel Painting in Dubai. Can I change a glossy door to satin? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Can I change a glossy door to satin? Check the existing finish and test adhesion before selecting a primer. Include frame edges and both door faces in the estimate.",
+    "image": "/images/services/subs/enamel-painting.jpg",
+    "fallback": "/images/services/service-paint.jpg",
+    "specs": [
+      "Materials",
+      "Satin or gloss enamel",
+      "Expertise",
+      "Paint Work"
+    ],
+    "detail": {
+      "scopeTitle": "Enamel Painting · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Identify the old finish and test adhesion."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Protect handles and prepare sound edges."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Apply compatible primer and thin enamel coats. Check profiles and confirm when the door can close."
+        }
+      ],
+      "options": [
+        {
+          "title": "Door painting",
+          "text": "Refresh tired doors, frames and suitable metalwork with a smooth finish chosen for the existing surface."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Compare satin and gloss on the actual profile. Primer selection depends on the substrate and existing finish."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Carpentry, replacing hardware and repairing damaged metal. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Arrange access to occupied rooms and check restrictions before changing a corridor-facing door."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Identify the old finish and test adhesion.",
+        "Protect handles and prepare sound edges.",
+        "Apply compatible primer and thin enamel coats.",
+        "Check profiles and confirm when the door can close."
+      ],
+      "handover": "Check profiles and confirm when the door can close. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "Can you paint over old gloss?",
+          "text": "Check adhesion and compatibility first. A bonding primer may be needed."
+        },
+        {
+          "title": "Satin or gloss?",
+          "text": "Satin gives a softer reflection. Gloss highlights mouldings and surface defects."
+        },
+        {
+          "title": "Are both sides included?",
+          "text": "Specify each face, frame and exposed edge in the door schedule."
+        },
+        {
+          "title": "Can metal gates use the same enamel?",
+          "text": "Choose a system rated for metal and the actual exposure. An interior wood product may be unsuitable."
+        },
+        {
+          "title": "When can I close the door?",
+          "text": "Follow the product guidance for contact and curing to avoid the painted faces sticking."
+        },
+        {
+          "title": "Can a fire door be repainted?",
+          "text": "Confirm permitted finishes with management and the door supplier before including it."
+        }
+      ],
+      "related": [
+        {
+          "label": "Protective Coating",
+          "path": "/services/protective-coating"
+        },
+        {
+          "label": "Texture Painting",
+          "path": "/services/texture-painting"
+        },
+        {
+          "label": "Explore Paint Work →",
+          "path": "/services/paint-work"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Surface condition",
+          "Access requirements"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Project quote",
+        "price": "On request",
+        "features": [
+          "Paint & preparation",
+          "Itemised AED estimate"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": true,
+    "quoteTitle": "What affects the cost of enamel painting?",
+    "quote": [
+      {
+        "title": "Door painting services",
+        "text": "Count the door faces, frames and decorative panels. A front door with mouldings takes more preparation than a plain internal door."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for enamel painting. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Enamel Painting in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "protective-coating": {
+    "title": "Protective Coatings in Dubai",
+    "seoTitle": "Protective Coatings in Dubai | Home Rescue",
+    "description": "Protective Coatings in Dubai. Can rusted balcony railings be recoated? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Can rusted balcony railings be recoated? Surface corrosion and weakened steel need different assessments. Confirm the condition of the metal before selecting a protective system.",
+    "image": "/images/services/subs/protective-coating.jpg",
+    "fallback": "/images/services/service-paint.jpg",
+    "specs": [
+      "Materials",
+      "Metal coating system",
+      "Expertise",
+      "Paint Work"
+    ],
+    "detail": {
+      "scopeTitle": "Protective Coatings · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Assess exposed steel, corrosion and previous coats."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Protect paving and prepare accessible metal."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Apply the specified compatible primer and topcoat. Inspect joints and edges and record maintenance guidance."
+        }
+      ],
+      "options": [
+        {
+          "title": "Anti-rust coating for metal",
+          "text": "Assess early surface corrosion on outdoor steel rails and gates before choosing a compatible protective coating system."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Specify preparation, primer and topcoat together for the steel and its exposure to humidity or salt spray."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Welding, structural repairs and certified fire protection. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Confirm shared boundary ownership, access and any restrictions on surface preparation."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Assess exposed steel, corrosion and previous coats.",
+        "Protect paving and prepare accessible metal.",
+        "Apply the specified compatible primer and topcoat.",
+        "Inspect joints and edges and record maintenance guidance."
+      ],
+      "handover": "Inspect joints and edges and record maintenance guidance. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "Will coating restore weakened steel?",
+          "text": "It cannot replace lost metal. Suspected section loss needs separate assessment."
+        },
+        {
+          "title": "Can you coat over rust?",
+          "text": "The preparation standard depends on the system. Loose corrosion must be addressed before application."
+        },
+        {
+          "title": "Does coastal exposure matter?",
+          "text": "Share proximity to salt spray so the proposed system can be checked for that exposure."
+        },
+        {
+          "title": "Is a primer always needed?",
+          "text": "Some systems combine functions. Follow the selected manufacturer’s written specification."
+        },
+        {
+          "title": "How is coverage checked?",
+          "text": "Agree whether visual checks or documented film thickness readings are required in the scope."
+        },
+        {
+          "title": "When should I arrange upkeep?",
+          "text": "Inspect vulnerable joints and scratches periodically and follow the maintenance interval for the selected system."
+        }
+      ],
+      "related": [
+        {
+          "label": "Villa Painting",
+          "path": "/services/villa-painting"
+        },
+        {
+          "label": "Enamel Painting",
+          "path": "/services/enamel-painting"
+        },
+        {
+          "label": "Explore Paint Work →",
+          "path": "/services/paint-work"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Surface condition",
+          "Access requirements"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Project quote",
+        "price": "On request",
+        "features": [
+          "Paint & preparation",
+          "Itemised AED estimate"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": true,
+    "quoteTitle": "What affects the cost of protective coatings?",
+    "quote": [
+      {
+        "title": "Metal painting",
+        "text": "For a gate or balcony railing, compare preparation and coating specifications. A quote for sound metal cannot be compared directly with rust removal and recoating."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for protective coatings. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Protective Coating in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "villa-painting": {
+    "title": "Villa Painting in Dubai",
+    "seoTitle": "Villa Painting in Dubai | Home Rescue",
+    "description": "Villa Painting in Dubai. Can I get separate prices for indoor and outdoor painting? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Can I get separate prices for indoor and outdoor painting? List bedrooms, stairs and double-height halls separately from the façade. Height and access can change the cost of each area.",
+    "image": "/images/services/subs/villa-painting.jpg",
+    "fallback": "/images/services/service-paint.jpg",
+    "specs": [
+      "Materials",
+      "Room-specific finishes",
+      "Expertise",
+      "Paint Work"
+    ],
+    "detail": {
+      "scopeTitle": "Villa Painting · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Walk each floor and mark high-access areas."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Protect marble, balustrades and built-in furniture."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Repaint by zone using agreed finishes. Walk each floor with a room-by-room checklist."
+        }
+      ],
+      "options": [
+        {
+          "title": "Villa repainting",
+          "text": "Coordinate a villa repaint across stairwells, reception rooms and bedrooms, with exterior elevations priced separately."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Agree a colour schedule for each room, with washable finishes for busy areas and a separate masonry specification outdoors."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Boundary walls, exterior elevations and joinery unless listed. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Check gate passes, community working hours and façade colours if exterior work is requested."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Walk each floor and mark high-access areas.",
+        "Protect marble, balustrades and built-in furniture.",
+        "Repaint by zone using agreed finishes.",
+        "Walk each floor with a room-by-room checklist."
+      ],
+      "handover": "Walk each floor with a room-by-room checklist. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "Can my family stay during painting?",
+          "text": "Plan usable routes and separate occupied rooms from work zones subject to product guidance."
+        },
+        {
+          "title": "Are external walls included?",
+          "text": "Ask for a separate elevation schedule with access and preparation costs."
+        },
+        {
+          "title": "How is a tall stairwell priced?",
+          "text": "Height, landing space and the access method affect equipment and labour."
+        },
+        {
+          "title": "Can different floors have different finishes?",
+          "text": "Record colour codes and sheen for each floor and room."
+        },
+        {
+          "title": "How is marble protected?",
+          "text": "Agree protective coverings and check that any fixing method suits the stone."
+        },
+        {
+          "title": "What happens at handover?",
+          "text": "Review each zone, record any agreed touch-ups and retain the paint schedule for future maintenance."
+        }
+      ],
+      "related": [
+        {
+          "label": "Office Painting",
+          "path": "/services/office-painting"
+        },
+        {
+          "label": "Protective Coating",
+          "path": "/services/protective-coating"
+        },
+        {
+          "label": "Explore Paint Work →",
+          "path": "/services/paint-work"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Surface condition",
+          "Access requirements"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Project quote",
+        "price": "On request",
+        "features": [
+          "Paint & preparation",
+          "Itemised AED estimate"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": true,
+    "quoteTitle": "What affects the cost of villa painting?",
+    "quote": [
+      {
+        "title": "Villa painting services",
+        "text": "Ask villa painters to break down the cost by floor and exterior elevation. Include stairwells, high ceilings and any rooms that must stay furnished."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for villa painting. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Villa Painting in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "office-painting": {
+    "title": "Office Painting in Dubai",
+    "seoTitle": "Office Painting in Dubai | Home Rescue",
+    "description": "Office Painting in Dubai. Can the office be painted outside business hours? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Can the office be painted outside business hours? Confirm building access first. Divide work into zones so meeting rooms, desks and IT equipment can be protected between shifts.",
+    "image": "/images/services/subs/office-painting.jpg",
+    "fallback": "/images/services/service-paint.jpg",
+    "specs": [
+      "Materials",
+      "Washable wall finish",
+      "Expertise",
+      "Paint Work"
+    ],
+    "detail": {
+      "scopeTitle": "Office Painting · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Confirm brand swatches and desk zones."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Shield desks, glazing and equipment in place."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Paint cleared zones in the approved sequence. Review meeting rooms and return cleared areas."
+        }
+      ],
+      "options": [
+        {
+          "title": "Commercial painting",
+          "text": "Refresh meeting rooms, reception walls and desk areas in phases that fit your building access and business schedule."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Check brand colours under office lights and compare washable and low-odour options for occupied floors."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "IT disconnection, moving servers and signage removal. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Ask facilities management about contractor registration, delivery lifts and permitted evening access."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Confirm brand swatches and desk zones.",
+        "Shield desks, glazing and equipment in place.",
+        "Paint cleared zones in the approved sequence.",
+        "Review meeting rooms and return cleared areas."
+      ],
+      "handover": "Review meeting rooms and return cleared areas. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "Can work happen after hours?",
+          "text": "Confirm crew availability and written building access before agreeing evening work."
+        },
+        {
+          "title": "Can you match our brand colour?",
+          "text": "Provide a physical reference and sign off a painted sample under office lighting."
+        },
+        {
+          "title": "Who moves monitors?",
+          "text": "Nominate an authorised IT contact for any disconnection or relocation."
+        },
+        {
+          "title": "Can meetings continue?",
+          "text": "Agree which rooms remain available and plan separate access routes."
+        },
+        {
+          "title": "Are glass partitions protected?",
+          "text": "Specify masking around frames and covering nearby glazing as part of preparation."
+        },
+        {
+          "title": "When can desks reopen?",
+          "text": "Use the coating guidance and facilities team’s ventilation checks before staff return."
+        }
+      ],
+      "related": [
+        {
+          "label": "Wall Painting",
+          "path": "/services/wall-painting"
+        },
+        {
+          "label": "Villa Painting",
+          "path": "/services/villa-painting"
+        },
+        {
+          "label": "Explore Paint Work →",
+          "path": "/services/paint-work"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Surface condition",
+          "Access requirements"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Project quote",
+        "price": "On request",
+        "features": [
+          "Paint & preparation",
+          "Itemised AED estimate"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": true,
+    "quoteTitle": "What affects the cost of office painting?",
+    "quote": [
+      {
+        "title": "Office repainting",
+        "text": "Include the number of workstations to cover, meeting rooms to keep open and approved work shifts. Ask if colour samples are part of the price."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for office painting. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Office Painting in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "paint-work": {
+    "title": "Painting Services in Dubai",
+    "seoTitle": "Painting Services in Dubai | Home Rescue",
+    "description": "Painting Services in Dubai. Which rooms or surfaces need painting? Compare 8 services, check scope and request an AED estimate.",
+    "intro": "Choose wall painting for a move-out refresh or interior painting for several rooms and trims. For a villa exterior, start with exposure, approved colours and access height.",
+    "image": "/images/services/service-paint.jpg",
+    "fallback": "/images/services/service-paint.jpg",
+    "specs": [
+      "Services",
+      "8 options",
+      "Category",
+      "Paint Work"
+    ],
+    "directory": {
+      "title": "Which rooms or surfaces need painting?",
+      "question": "Can I request a quote before choosing colours?",
+      "answer": "Yes. Share room dimensions and photos first. A change from dark paint to a lighter finish may change the final number of coats.",
+      "items": [
+        {
+          "label": "Wall Painting Services →",
+          "path": "/services/wall-painting",
+          "image": "/images/services/subs/wall-painting.jpg"
+        },
+        {
+          "label": "Interior Painting →",
+          "path": "/services/interior-painting",
+          "image": "/images/services/subs/interior-painting.jpg"
+        },
+        {
+          "label": "Exterior Painting →",
+          "path": "/services/exterior-painting",
+          "image": "/images/services/subs/exterior-painting.jpg"
+        },
+        {
+          "label": "Texture Painting →",
+          "path": "/services/texture-painting",
+          "image": "/images/services/subs/texture-painting.jpg"
+        },
+        {
+          "label": "Enamel Painting →",
+          "path": "/services/enamel-painting",
+          "image": "/images/services/subs/enamel-painting.jpg"
+        },
+        {
+          "label": "Protective Coatings →",
+          "path": "/services/protective-coating",
+          "image": "/images/services/subs/protective-coating.jpg"
+        },
+        {
+          "label": "Villa Painting →",
+          "path": "/services/villa-painting",
+          "image": "/images/services/subs/villa-painting.jpg"
+        },
+        {
+          "label": "Office Painting →",
+          "path": "/services/office-painting",
+          "image": "/images/services/subs/office-painting.jpg"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Site requirements",
+          "Access requirements"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Project quote",
+        "price": "On request",
+        "features": [
+          "Scope & materials",
+          "Itemised AED estimate"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": true,
+    "quoteTitle": "What affects the cost of painting services?",
+    "quote": [
+      {
+        "title": "Comparing house painters",
+        "text": "Wall area, preparation and the number of colour changes affect the total. Ask for ceilings and doors as separate items."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for painting services. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please confirm the price, scope, availability and VAT for Painting Services in Dubai.\nArea: \nProperty type: "
+  }
+}

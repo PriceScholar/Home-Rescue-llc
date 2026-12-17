@@ -1,0 +1,2088 @@
+{
+  "marble": {
+    "title": "Marble Flooring in Dubai",
+    "seoTitle": "Marble Flooring in Dubai | Home Rescue",
+    "description": "Marble Flooring in Dubai. Is polished or honed marble better for my entrance? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Is polished or honed marble better for my entrance? Compare samples for reflection, grip and maintenance under entrance lighting. Foot traffic and exposure to tracked-in moisture matter.",
+    "image": "https://images.unsplash.com/photo-1615873968403-89e068629265?w=800&h=800&fit=crop",
+    "fallback": "/images/services/service-tile.jpg",
+    "specs": [
+      "Materials",
+      "Specification",
+      "Expertise",
+      "Tile & Wooden"
+    ],
+    "detail": {
+      "scopeTitle": "Marble Flooring · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review room measurements and stone samples."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Compare veining, finish and upkeep."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review approved slab and joint layout. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Marble floor finishes",
+          "text": "For marble floor finishes, send photos of the area and details of room measurements and stone samples. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Compare veining, finish and upkeep. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Stone polishing. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Check delivery routes, outdoor work restrictions and community approvals for fixed installations."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review room measurements and stone samples.",
+        "Compare veining, finish and upkeep.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review approved slab and joint layout."
+      ],
+      "handover": "Review approved slab and joint layout. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the marble flooring?",
+          "text": "Start with room measurements and stone samples. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Compare veining, finish and upkeep. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover stone polishing?",
+          "text": "Only if listed in writing. Ask for a separate line for stone polishing before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Check delivery routes, outdoor work restrictions and community approvals for fixed installations."
+        },
+        {
+          "title": "How do I compare quotes for marble flooring in Dubai?",
+          "text": "Use the same scope for every estimate. Ask for the fixing rate and slab cost separately. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review approved slab and joint layout. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Granite Work",
+          "path": "/services/granite"
+        },
+        {
+          "label": "Gazebo Construction",
+          "path": "/services/gazebo-construction"
+        },
+        {
+          "label": "Explore Tile & Wooden →",
+          "path": "/services/tile-wooden"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Measurements",
+          "Scope confirmation"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Fixing Only",
+        "price": "AED 45/sqft",
+        "features": [
+          "Leveling",
+          "Fixing",
+          "Grouting"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of marble flooring?",
+    "quote": [
+      {
+        "title": "Marble floor tiles",
+        "text": "Ask for the fixing rate and slab cost separately. Book-matching, border cuts and surface polishing may be additional."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for marble flooring. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Marble Installation in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "granite": {
+    "title": "Granite Countertops in Dubai",
+    "seoTitle": "Granite Countertops in Dubai | Home Rescue",
+    "description": "Granite Countertops in Dubai. How do I choose a granite slab for my kitchen? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "How do I choose a granite slab for my kitchen? View the whole slab against the cabinet finish. Check where joints and sink cutouts will interrupt the pattern.",
+    "image": "/images/services/service-tile.jpg",
+    "fallback": "/images/services/service-tile.jpg",
+    "specs": [
+      "Materials",
+      "Specification",
+      "Expertise",
+      "Tile & Wooden"
+    ],
+    "detail": {
+      "scopeTitle": "Granite Countertops · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review counter dimensions and sink model."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Compare slab patterns and edge profiles."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review sample and cutout schedule. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Kitchen granite worktops",
+          "text": "For kitchen granite worktops, send photos of the area and details of counter dimensions and sink model. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Compare slab patterns and edge profiles. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Plumbing changes. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Check delivery routes, outdoor work restrictions and community approvals for fixed installations."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review counter dimensions and sink model.",
+        "Compare slab patterns and edge profiles.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review sample and cutout schedule."
+      ],
+      "handover": "Review sample and cutout schedule. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the granite worktop?",
+          "text": "Start with counter dimensions and sink model. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Compare slab patterns and edge profiles. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover plumbing changes?",
+          "text": "Only if listed in writing. Ask for a separate line for plumbing changes before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Check delivery routes, outdoor work restrictions and community approvals for fixed installations."
+        },
+        {
+          "title": "How do I compare quotes for granite countertops in Dubai?",
+          "text": "Use the same scope for every estimate. Compare slab thickness, polished edges and the number of sink or hob openings. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review sample and cutout schedule. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Porcelain Tiles",
+          "path": "/services/porcelain"
+        },
+        {
+          "label": "Marble Installation",
+          "path": "/services/marble"
+        },
+        {
+          "label": "Explore Tile & Wooden →",
+          "path": "/services/tile-wooden"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Measurements",
+          "Scope confirmation"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Countertop",
+        "price": "AED 800+",
+        "features": [
+          "Cutout",
+          "Side Edge Polish"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of granite countertops?",
+    "quote": [
+      {
+        "title": "Granite slabs",
+        "text": "Compare slab thickness, polished edges and the number of sink or hob openings. Ask how joints and offcuts are priced."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for granite countertops. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Granite Work in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "porcelain": {
+    "title": "Porcelain Tiles in Dubai",
+    "seoTitle": "Porcelain Tiles in Dubai | Home Rescue",
+    "description": "Porcelain Tiles in Dubai. Are large-format tiles right for a small apartment? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Are large-format tiles right for a small apartment? Compare a scaled layout with the doorways and room widths. Fewer joints may come with more offcuts or narrow edge pieces.",
+    "image": "https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?w=800&h=800&fit=crop",
+    "fallback": "/images/services/service-tile.jpg",
+    "specs": [
+      "Materials",
+      "Specification",
+      "Expertise",
+      "Tile & Wooden"
+    ],
+    "detail": {
+      "scopeTitle": "Porcelain Tiles · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review floor area and intended use."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Compare format, finish and joint width."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review tile sample and layout. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Porcelain floor tiles",
+          "text": "For porcelain floor tiles, send photos of the area and details of floor area and intended use. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Compare format, finish and joint width. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Base repairs. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Check delivery routes, outdoor work restrictions and community approvals for fixed installations."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review floor area and intended use.",
+        "Compare format, finish and joint width.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review tile sample and layout."
+      ],
+      "handover": "Review tile sample and layout. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the porcelain tiles?",
+          "text": "Start with floor area and intended use. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Compare format, finish and joint width. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover base repairs?",
+          "text": "Only if listed in writing. Ask for a separate line for base repairs before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Check delivery routes, outdoor work restrictions and community approvals for fixed installations."
+        },
+        {
+          "title": "Are large slabs suitable for the room?",
+          "text": "Compare tile supply by area and installation by format. Include waste allowance and specify whether skirting pieces will be cut on site."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review tile sample and layout. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Interlock Stones",
+          "path": "/services/interlock"
+        },
+        {
+          "label": "Granite Work",
+          "path": "/services/granite"
+        },
+        {
+          "label": "Explore Tile & Wooden →",
+          "path": "/services/tile-wooden"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Measurements",
+          "Scope confirmation"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Standard",
+        "price": "AED 35/sqft",
+        "features": [
+          "Spacer Check",
+          "Precision Cut"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of porcelain tiles?",
+    "quote": [
+      {
+        "title": "Porcelain slabs",
+        "text": "Compare tile supply by area and installation by format. Ask for an itemised estimate for your property, including materials, labour and any access charges."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for porcelain tiles. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Porcelain Tiles in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "interlock": {
+    "title": "Interlock Paving in Dubai",
+    "seoTitle": "Interlock Paving in Dubai | Home Rescue",
+    "description": "Interlock Paving in Dubai. Can the same pavers be used for a driveway and path? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Can the same pavers be used for a driveway and path? Vehicle loads and pedestrian use place different demands on the paving and base. Confirm both areas before selecting a block.",
+    "image": "https://images.unsplash.com/photo-1604709177225-055f99402ea3?w=800&h=800&fit=crop",
+    "fallback": "/images/services/service-tile.jpg",
+    "specs": [
+      "Materials",
+      "Specification",
+      "Expertise",
+      "Tile & Wooden"
+    ],
+    "detail": {
+      "scopeTitle": "Interlock Paving · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review driveway use and site levels."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Compare paver profiles and edge restraints."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review pattern, falls and boundaries. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Driveway paving blocks",
+          "text": "For driveway paving blocks, send photos of the area and details of driveway use and site levels. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Compare paver profiles and edge restraints. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Drainage alterations. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Check delivery routes, outdoor work restrictions and community approvals for fixed installations."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review driveway use and site levels.",
+        "Compare paver profiles and edge restraints.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review pattern, falls and boundaries."
+      ],
+      "handover": "Review pattern, falls and boundaries. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the interlock paving?",
+          "text": "Start with driveway use and site levels. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Compare paver profiles and edge restraints. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover drainage alterations?",
+          "text": "Only if listed in writing. Ask for a separate line for drainage alterations before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Check delivery routes, outdoor work restrictions and community approvals for fixed installations."
+        },
+        {
+          "title": "How do I compare quotes for interlock paving in Dubai?",
+          "text": "Use the same scope for every estimate. Compare paver thickness and the prepared base under each area. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review pattern, falls and boundaries. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Pergola Design",
+          "path": "/services/pergola"
+        },
+        {
+          "label": "Porcelain Tiles",
+          "path": "/services/porcelain"
+        },
+        {
+          "label": "Explore Tile & Wooden →",
+          "path": "/services/tile-wooden"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Measurements",
+          "Scope confirmation"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Standard",
+        "price": "AED 15/sqft",
+        "features": [
+          "Compaction",
+          "Drainage Slope"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of interlock paving?",
+    "quote": [
+      {
+        "title": "Interlock pavers",
+        "text": "Compare paver thickness and the prepared base under each area. Ask if cutting, edging and removal of old blocks are covered."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for interlock paving. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Interlock Stones in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "pergola": {
+    "title": "Pergolas in Dubai",
+    "seoTitle": "Pergolas in Dubai | Home Rescue",
+    "description": "Pergolas in Dubai. Which pergola suits a west-facing terrace? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Which pergola suits a west-facing terrace? Track afternoon sun across the seating area. Roof spacing, side shade and post locations affect usable shade more than footprint alone.",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&h=800&fit=crop",
+    "fallback": "/images/services/service-tile.jpg",
+    "specs": [
+      "Materials",
+      "Specification",
+      "Expertise",
+      "Tile & Wooden"
+    ],
+    "detail": {
+      "scopeTitle": "Pergolas · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review terrace dimensions and shade needs."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Compare finishes and shade coverage."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review layout and agreed mounting plan. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Villa garden shade",
+          "text": "For villa garden shade, send photos of the area and details of terrace dimensions and shade needs. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Compare finishes and shade coverage. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Foundation changes. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Check delivery routes, outdoor work restrictions and community approvals for fixed installations."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review terrace dimensions and shade needs.",
+        "Compare finishes and shade coverage.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review layout and agreed mounting plan."
+      ],
+      "handover": "Review layout and agreed mounting plan. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the pergola?",
+          "text": "Start with terrace dimensions and shade needs. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Compare finishes and shade coverage. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover foundation changes?",
+          "text": "Only if listed in writing. Ask for a separate line for foundation changes before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Check delivery routes, outdoor work restrictions and community approvals for fixed installations."
+        },
+        {
+          "title": "How do I compare quotes for pergolas in Dubai?",
+          "text": "Use the same scope for every estimate. Compare the covered area, support material and shade system. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review layout and agreed mounting plan. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Gazebo Construction",
+          "path": "/services/gazebo"
+        },
+        {
+          "label": "Interlock Stones",
+          "path": "/services/interlock"
+        },
+        {
+          "label": "Explore Tile & Wooden →",
+          "path": "/services/tile-wooden"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Measurements",
+          "Scope confirmation"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Standard",
+        "price": "AED 3500+",
+        "features": [
+          "Weather Proofing",
+          "Installation"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of pergolas?",
+    "quote": [
+      {
+        "title": "Pergola prices",
+        "text": "Compare the covered area, support material and shade system. Include anchoring and delivery in the same written estimate."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for pergolas. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Pergola Design in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "gazebo": {
+    "title": "Garden Gazebos in Dubai",
+    "seoTitle": "Garden Gazebos in Dubai | Home Rescue",
+    "description": "Garden Gazebos in Dubai. How much garden space does a gazebo need? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "How much garden space does a gazebo need? Allow for chairs in use, walking routes and maintenance around the structure. Check delivery access before choosing a prefabricated model.",
+    "image": "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=800&h=800&fit=crop",
+    "fallback": "/images/services/service-tile.jpg",
+    "specs": [
+      "Materials",
+      "Specification",
+      "Expertise",
+      "Tile & Wooden"
+    ],
+    "detail": {
+      "scopeTitle": "Garden Gazebos · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review garden dimensions and delivery access."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Compare seating capacity and roof options."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review footprint and clearance. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Outdoor seating gazebo",
+          "text": "For outdoor seating gazebo, send photos of the area and details of garden dimensions and delivery access. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Compare seating capacity and roof options. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Landscaping. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Check delivery routes, outdoor work restrictions and community approvals for fixed installations."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review garden dimensions and delivery access.",
+        "Compare seating capacity and roof options.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review footprint and clearance."
+      ],
+      "handover": "Review footprint and clearance. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the gazebo?",
+          "text": "Start with garden dimensions and delivery access. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Compare seating capacity and roof options. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover landscaping?",
+          "text": "Only if listed in writing. Ask for a separate line for landscaping before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Check delivery routes, outdoor work restrictions and community approvals for fixed installations."
+        },
+        {
+          "title": "What is included with the gazebo?",
+          "text": "The footprint, roof material and foundation design affect cost. Confirm whether seating, lighting and base preparation are separate."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review footprint and clearance. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Wooden Doors",
+          "path": "/services/wooden-doors"
+        },
+        {
+          "label": "Pergola Design",
+          "path": "/services/pergola"
+        },
+        {
+          "label": "Explore Tile & Wooden →",
+          "path": "/services/tile-wooden"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Measurements",
+          "Scope confirmation"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Premium",
+        "price": "AED 8500+",
+        "features": [
+          "Full Hut Design",
+          "Power Outlets"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of garden gazebos?",
+    "quote": [
+      {
+        "title": "Garden gazebo",
+        "text": "The footprint, roof material and foundation design affect cost. Ask for an itemised estimate for your property, including materials, labour and any access charges."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for garden gazebos. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Gazebo Construction in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "wooden-doors": {
+    "title": "Custom Wooden Doors in Dubai",
+    "seoTitle": "Custom Wooden Doors in Dubai | Home Rescue",
+    "description": "Custom Wooden Doors in Dubai. Can a new wooden door fit my old frame? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Can a new wooden door fit my old frame? Measure the opening and check frame alignment, hinge positions and latch height before deciding whether to retain the frame.",
+    "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=800&fit=crop",
+    "fallback": "/images/services/service-tile.jpg",
+    "specs": [
+      "Materials",
+      "Specification",
+      "Expertise",
+      "Tile & Wooden"
+    ],
+    "detail": {
+      "scopeTitle": "Custom Wooden Doors · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review opening dimensions and swing direction."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Match frame, finish and hardware."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review closing action and clearances. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Made-to-measure doors",
+          "text": "For made-to-measure doors, send photos of the area and details of opening dimensions and swing direction. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Match frame, finish and hardware. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Masonry alterations. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Check delivery routes, outdoor work restrictions and community approvals for fixed installations."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review opening dimensions and swing direction.",
+        "Match frame, finish and hardware.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review closing action and clearances."
+      ],
+      "handover": "Review closing action and clearances. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the wooden door?",
+          "text": "Start with opening dimensions and swing direction. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Match frame, finish and hardware. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover masonry alterations?",
+          "text": "Only if listed in writing. Ask for a separate line for masonry alterations before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Check delivery routes, outdoor work restrictions and community approvals for fixed installations."
+        },
+        {
+          "title": "Should I replace the door or repair the frame?",
+          "text": "Ask for separate prices for alignment, replacing the door leaf and supplying a complete frame. Include locks and hinges in the comparison."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review closing action and clearances. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Outdoor Kitchen",
+          "path": "/services/outdoor-kitchen"
+        },
+        {
+          "label": "Gazebo Construction",
+          "path": "/services/gazebo"
+        },
+        {
+          "label": "Explore Tile & Wooden →",
+          "path": "/services/tile-wooden"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Measurements",
+          "Scope confirmation"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Alignment",
+        "price": "AED 150",
+        "features": [
+          "Planer Work",
+          "Hinge Fix"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of custom wooden doors?",
+    "quote": [
+      {
+        "title": "Wooden doors",
+        "text": "Ask for separate prices for alignment, replacing the door leaf and supplying a complete frame. Ask for an itemised estimate for your property, including materials, labour and any access charges."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for custom wooden doors. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Wooden Doors in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "outdoor-kitchen": {
+    "title": "Outdoor Kitchens in Dubai",
+    "seoTitle": "Outdoor Kitchens in Dubai | Home Rescue",
+    "description": "Outdoor Kitchens in Dubai. What should I plan before ordering an outdoor BBQ counter? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "What should I plan before ordering an outdoor BBQ counter? Confirm appliance dimensions, weather exposure and utility locations. Separate cabinetry and worktops from any new service connections.",
+    "image": "/images/services/service-tile.jpg",
+    "fallback": "/images/services/service-tile.jpg",
+    "specs": [
+      "Materials",
+      "Specification",
+      "Expertise",
+      "Tile & Wooden"
+    ],
+    "detail": {
+      "scopeTitle": "Outdoor Kitchens · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review terrace layout and utility points."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Select weather-suitable cabinets and worktops."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review door movement and worktop fit. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Villa BBQ kitchen",
+          "text": "For villa BBQ kitchen, send photos of the area and details of terrace layout and utility points. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Select weather-suitable cabinets and worktops. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Utility extensions. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Check delivery routes, outdoor work restrictions and community approvals for fixed installations."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review terrace layout and utility points.",
+        "Select weather-suitable cabinets and worktops.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review door movement and worktop fit."
+      ],
+      "handover": "Review door movement and worktop fit. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the outdoor kitchen?",
+          "text": "Start with terrace layout and utility points. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Select weather-suitable cabinets and worktops. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover utility extensions?",
+          "text": "Only if listed in writing. Ask for a separate line for utility extensions before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Check delivery routes, outdoor work restrictions and community approvals for fixed installations."
+        },
+        {
+          "title": "How do I compare quotes for outdoor kitchens in Dubai?",
+          "text": "Use the same scope for every estimate. Compare the counter length, weather-resistant cabinetry and appliance cutouts. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review door movement and worktop fit. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Marble Installation",
+          "path": "/services/marble-installation"
+        },
+        {
+          "label": "Wooden Doors",
+          "path": "/services/wooden-doors"
+        },
+        {
+          "label": "Explore Tile & Wooden →",
+          "path": "/services/tile-wooden"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Measurements",
+          "Scope confirmation"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Small Pack",
+        "price": "AED 4500+",
+        "features": [
+          "Cabinet",
+          "Sink Connect"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of outdoor kitchens?",
+    "quote": [
+      {
+        "title": "Outdoor BBQ kitchen",
+        "text": "Compare the counter length, weather-resistant cabinetry and appliance cutouts. Confirm responsibility for the sink, drainage and utility work."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for outdoor kitchens. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Outdoor Kitchen in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "marble-installation": {
+    "title": "Marble Installation in Dubai",
+    "seoTitle": "Marble Installation in Dubai | Home Rescue",
+    "description": "Marble Installation in Dubai. How can I keep marble veins aligned across a room? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "How can I keep marble veins aligned across a room? Approve a numbered dry layout before installation. Mark transitions, thresholds and the direction of prominent veins.",
+    "image": "https://images.unsplash.com/photo-1615873968403-89e068629265?w=800&h=800&fit=crop",
+    "fallback": "/images/services/service-tile.jpg",
+    "specs": [
+      "Materials",
+      "Specification",
+      "Expertise",
+      "Tile & Wooden"
+    ],
+    "detail": {
+      "scopeTitle": "Marble Installation · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review slab dimensions and base levels."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Agree vein direction and joint placement."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review levels and stone alignment. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Marble floor laying",
+          "text": "For marble floor laying, send photos of the area and details of slab dimensions and base levels. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Agree vein direction and joint placement. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Subfloor repairs. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Check delivery routes, outdoor work restrictions and community approvals for fixed installations."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review slab dimensions and base levels.",
+        "Agree vein direction and joint placement.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review levels and stone alignment."
+      ],
+      "handover": "Review levels and stone alignment. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the marble installation?",
+          "text": "Start with slab dimensions and base levels. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Agree vein direction and joint placement. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover subfloor repairs?",
+          "text": "Only if listed in writing. Ask for a separate line for subfloor repairs before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Check delivery routes, outdoor work restrictions and community approvals for fixed installations."
+        },
+        {
+          "title": "How do I compare quotes for marble installation in Dubai?",
+          "text": "Use the same scope for every estimate. List the slab sizes, base condition and cuts at thresholds. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review levels and stone alignment. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Granite Work",
+          "path": "/services/granite-work"
+        },
+        {
+          "label": "Outdoor Kitchen",
+          "path": "/services/outdoor-kitchen"
+        },
+        {
+          "label": "Explore Tile & Wooden →",
+          "path": "/services/tile-wooden"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Measurements",
+          "Access requirements"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Project quote",
+        "price": "On request",
+        "features": [
+          "Material selection",
+          "Itemised AED estimate"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": true,
+    "quoteTitle": "What affects the cost of marble installation?",
+    "quote": [
+      {
+        "title": "Marble floor installation",
+        "text": "List the slab sizes, base condition and cuts at thresholds. Confirm whether the installation rate includes final polishing."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for marble installation. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Marble Installation in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "granite-work": {
+    "title": "Granite Countertop Installation in Dubai",
+    "seoTitle": "Granite Countertop Installation in Dubai | Home Rescue",
+    "description": "Granite Countertop Installation in Dubai. When should a granite worktop be measured? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "When should a granite worktop be measured? Final measurements depend on level, fixed cabinets and confirmed sink and hob templates. Late appliance changes can affect fabrication.",
+    "image": "/images/services/service-tile.jpg",
+    "fallback": "/images/services/service-tile.jpg",
+    "specs": [
+      "Materials",
+      "Specification",
+      "Expertise",
+      "Tile & Wooden"
+    ],
+    "detail": {
+      "scopeTitle": "Granite Countertop Installation · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review cabinet levels and appliance templates."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Check sink cutouts before fabrication."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review seams and edge finishing. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Granite worktop fitting",
+          "text": "Confirm whether material delivery, edge polishing and fitting are included in the slab price. Ask how changes after templating are charged."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Check sink cutouts before fabrication. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Appliance connection. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Check delivery routes, outdoor work restrictions and community approvals for fixed installations."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review cabinet levels and appliance templates.",
+        "Check sink cutouts before fabrication.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review seams and edge finishing."
+      ],
+      "handover": "Review seams and edge finishing. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the granite fabrication?",
+          "text": "Start with cabinet levels and appliance templates. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Check sink cutouts before fabrication. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover appliance connection?",
+          "text": "Only if listed in writing. Ask for a separate line for appliance connection before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Check delivery routes, outdoor work restrictions and community approvals for fixed installations."
+        },
+        {
+          "title": "How do I compare quotes for granite countertop installation in Dubai?",
+          "text": "Use the same scope for every estimate. Compare template visits, edge length, cutouts and site fitting. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review seams and edge finishing. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Porcelain Tiles",
+          "path": "/services/porcelain-tiles"
+        },
+        {
+          "label": "Marble Installation",
+          "path": "/services/marble-installation"
+        },
+        {
+          "label": "Explore Tile & Wooden →",
+          "path": "/services/tile-wooden"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Measurements",
+          "Access requirements"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Project quote",
+        "price": "On request",
+        "features": [
+          "Material selection",
+          "Itemised AED estimate"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": true,
+    "quoteTitle": "What affects the cost of granite countertop installation?",
+    "quote": [
+      {
+        "title": "Granite installation cost",
+        "text": "Compare template visits, edge length, cutouts and site fitting. Allow for delivery access when large slabs cannot fit in the lift."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for granite countertop installation. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Granite Work in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "porcelain-tiles": {
+    "title": "Porcelain Tile Installation in Dubai",
+    "seoTitle": "Porcelain Tile Installation in Dubai | Home Rescue",
+    "description": "Porcelain Tile Installation in Dubai. Can porcelain tiles go over an existing floor? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Can porcelain tiles go over an existing floor? Assess the existing bond, level and height at doors before choosing an overlay. Include removal as a separate option if needed.",
+    "image": "https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?w=800&h=800&fit=crop",
+    "fallback": "/images/services/service-tile.jpg",
+    "specs": [
+      "Materials",
+      "Specification",
+      "Expertise",
+      "Tile & Wooden"
+    ],
+    "detail": {
+      "scopeTitle": "Porcelain Tile Installation · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review tile batch and base condition."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Plan cuts and grout lines."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review joint alignment and edge cuts. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Floor tiling services",
+          "text": "For floor tiling services, send photos of the area and details of tile batch and base condition. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Plan cuts and grout lines. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Demolition. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Check delivery routes, outdoor work restrictions and community approvals for fixed installations."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review tile batch and base condition.",
+        "Plan cuts and grout lines.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review joint alignment and edge cuts."
+      ],
+      "handover": "Review joint alignment and edge cuts. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the porcelain installation?",
+          "text": "Start with tile batch and base condition. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Plan cuts and grout lines. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover demolition?",
+          "text": "Only if listed in writing. Ask for a separate line for demolition before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Check delivery routes, outdoor work restrictions and community approvals for fixed installations."
+        },
+        {
+          "title": "How do I compare quotes for porcelain tile installation in Dubai?",
+          "text": "Use the same scope for every estimate. A floor tiling estimate should show the tile dimensions, surface preparation, adhesive and grout. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review joint alignment and edge cuts. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Interlock Stones",
+          "path": "/services/interlock-stones"
+        },
+        {
+          "label": "Granite Work",
+          "path": "/services/granite-work"
+        },
+        {
+          "label": "Explore Tile & Wooden →",
+          "path": "/services/tile-wooden"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Measurements",
+          "Access requirements"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Project quote",
+        "price": "On request",
+        "features": [
+          "Material selection",
+          "Itemised AED estimate"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": true,
+    "quoteTitle": "What affects the cost of porcelain tile installation?",
+    "quote": [
+      {
+        "title": "Tile installation",
+        "text": "A floor tiling estimate should show the tile dimensions, surface preparation, adhesive and grout. Ask how old flooring removal is measured."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for porcelain tile installation. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Porcelain Tiles in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "interlock-stones": {
+    "title": "Interlock Installation in Dubai",
+    "seoTitle": "Interlock Installation in Dubai | Home Rescue",
+    "description": "Interlock Installation in Dubai. Why does interlock sink near a driveway entrance? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Why does interlock sink near a driveway entrance? Base condition, water flow and edge restraint can contribute. A repair quote should distinguish lifting blocks from rebuilding the base.",
+    "image": "https://images.unsplash.com/photo-1604709177225-055f99402ea3?w=800&h=800&fit=crop",
+    "fallback": "/images/services/service-tile.jpg",
+    "specs": [
+      "Materials",
+      "Specification",
+      "Expertise",
+      "Tile & Wooden"
+    ],
+    "detail": {
+      "scopeTitle": "Interlock Installation · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review site levels and vehicle loads."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Agree base preparation and falls."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review edge restraint and drainage direction. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Driveway paving installation",
+          "text": "For driveway paving installation, send photos of the area and details of site levels and vehicle loads. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Agree base preparation and falls. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Drain relocation. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Check delivery routes, outdoor work restrictions and community approvals for fixed installations."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review site levels and vehicle loads.",
+        "Agree base preparation and falls.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review edge restraint and drainage direction."
+      ],
+      "handover": "Review edge restraint and drainage direction. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the paving installation?",
+          "text": "Start with site levels and vehicle loads. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Agree base preparation and falls. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover drain relocation?",
+          "text": "Only if listed in writing. Ask for a separate line for drain relocation before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Check delivery routes, outdoor work restrictions and community approvals for fixed installations."
+        },
+        {
+          "title": "How do I compare quotes for interlock installation in Dubai?",
+          "text": "Use the same scope for every estimate. Compare new paving with lifting and relaying existing blocks. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review edge restraint and drainage direction. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Pergola Design",
+          "path": "/services/pergola-design"
+        },
+        {
+          "label": "Porcelain Tiles",
+          "path": "/services/porcelain-tiles"
+        },
+        {
+          "label": "Explore Tile & Wooden →",
+          "path": "/services/tile-wooden"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Measurements",
+          "Access requirements"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Project quote",
+        "price": "On request",
+        "features": [
+          "Material selection",
+          "Itemised AED estimate"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": true,
+    "quoteTitle": "What affects the cost of interlock installation?",
+    "quote": [
+      {
+        "title": "Interlock fixing",
+        "text": "Compare new paving with lifting and relaying existing blocks. Check whether sub-base repairs, drainage falls and restraints are included."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for interlock installation. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Interlock Stones in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "pergola-design": {
+    "title": "Custom Pergola Design in Dubai",
+    "seoTitle": "Custom Pergola Design in Dubai | Home Rescue",
+    "description": "Custom Pergola Design in Dubai. Can pergola posts avoid an existing garden path? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Can pergola posts avoid an existing garden path? Mark furniture and walking routes on a dimensioned plan. The proposed support positions still need a structural review.",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&h=800&fit=crop",
+    "fallback": "/images/services/service-tile.jpg",
+    "specs": [
+      "Materials",
+      "Specification",
+      "Expertise",
+      "Tile & Wooden"
+    ],
+    "detail": {
+      "scopeTitle": "Custom Pergola Design · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review site measurements and shading direction."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Coordinate post positions and anchoring review."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review approved dimensions and finish. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Pergola installation planning",
+          "text": "For pergola installation planning, send photos of the area and details of site measurements and shading direction. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Coordinate post positions and anchoring review. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Structural alterations. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Check delivery routes, outdoor work restrictions and community approvals for fixed installations."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review site measurements and shading direction.",
+        "Coordinate post positions and anchoring review.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review approved dimensions and finish."
+      ],
+      "handover": "Review approved dimensions and finish. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the pergola layout?",
+          "text": "Start with site measurements and shading direction. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Coordinate post positions and anchoring review. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover structural alterations?",
+          "text": "Only if listed in writing. Ask for a separate line for structural alterations before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Check delivery routes, outdoor work restrictions and community approvals for fixed installations."
+        },
+        {
+          "title": "How do I compare quotes for custom pergola design in Dubai?",
+          "text": "Use the same scope for every estimate. Ask for the design and installation costs separately. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review approved dimensions and finish. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Gazebo Construction",
+          "path": "/services/gazebo-construction"
+        },
+        {
+          "label": "Interlock Stones",
+          "path": "/services/interlock-stones"
+        },
+        {
+          "label": "Explore Tile & Wooden →",
+          "path": "/services/tile-wooden"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Measurements",
+          "Access requirements"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Project quote",
+        "price": "On request",
+        "features": [
+          "Material selection",
+          "Itemised AED estimate"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": true,
+    "quoteTitle": "What affects the cost of custom pergola design?",
+    "quote": [
+      {
+        "title": "Pergola installation",
+        "text": "Ask for the design and installation costs separately. Include post positions, anchoring details and the chosen roof material."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for custom pergola design. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Pergola Design in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "gazebo-construction": {
+    "title": "Gazebo Construction in Dubai",
+    "seoTitle": "Gazebo Construction in Dubai | Home Rescue",
+    "description": "Gazebo Construction in Dubai. Can a gazebo be installed on existing garden tiles? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Can a gazebo be installed on existing garden tiles? A surface finish alone does not establish support capacity. Check what lies beneath and agree foundation responsibilities first.",
+    "image": "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=800&h=800&fit=crop",
+    "fallback": "/images/services/service-tile.jpg",
+    "specs": [
+      "Materials",
+      "Specification",
+      "Expertise",
+      "Tile & Wooden"
+    ],
+    "detail": {
+      "scopeTitle": "Gazebo Construction · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review ground conditions and access route."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Coordinate foundation and delivery requirements."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review alignment and agreed finish. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Gazebo installation",
+          "text": "For gazebo installation, send photos of the area and details of ground conditions and access route. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Coordinate foundation and delivery requirements. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Garden reinstatement. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Check delivery routes, outdoor work restrictions and community approvals for fixed installations."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review ground conditions and access route.",
+        "Coordinate foundation and delivery requirements.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review alignment and agreed finish."
+      ],
+      "handover": "Review alignment and agreed finish. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the gazebo build?",
+          "text": "Start with ground conditions and access route. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Coordinate foundation and delivery requirements. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover garden reinstatement?",
+          "text": "Only if listed in writing. Ask for a separate line for garden reinstatement before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Check delivery routes, outdoor work restrictions and community approvals for fixed installations."
+        },
+        {
+          "title": "How should I price the base and installation?",
+          "text": "Check delivery access, footing work and assembly charges. A prefabricated structure may require separate groundwork."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review alignment and agreed finish. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Marble Installation",
+          "path": "/services/marble"
+        },
+        {
+          "label": "Pergola Design",
+          "path": "/services/pergola-design"
+        },
+        {
+          "label": "Explore Tile & Wooden →",
+          "path": "/services/tile-wooden"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Measurements",
+          "Access requirements"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Project quote",
+        "price": "On request",
+        "features": [
+          "Material selection",
+          "Itemised AED estimate"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": true,
+    "quoteTitle": "What affects the cost of gazebo construction?",
+    "quote": [
+      {
+        "title": "Garden gazebo construction",
+        "text": "Check delivery access, footing work and assembly charges. Ask for an itemised estimate for your property, including materials, labour and any access charges."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for gazebo construction. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Gazebo Construction in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "tile-wooden": {
+    "title": "Flooring & Outdoor Work in Dubai",
+    "seoTitle": "Flooring & Outdoor Work in Dubai | Home Rescue",
+    "description": "Flooring & Outdoor Work in Dubai. Are you selecting a finish or ready for installation? Compare 14 services, check scope and request an AED estimate.",
+    "intro": "Compare marble, granite and porcelain for indoor surfaces. For driveways and garden structures, check levels, drainage and community requirements before settling on a design.",
+    "image": "/images/services/service-tile.jpg",
+    "fallback": "/images/services/service-tile.jpg",
+    "specs": [
+      "Services",
+      "14 options",
+      "Category",
+      "Tile & Wooden"
+    ],
+    "directory": {
+      "title": "Are you selecting a finish or ready for installation?",
+      "question": "Should I order tiles before measuring?",
+      "answer": "Confirm layout, cuts and waste allowance first. Tile size and the direction of the pattern affect the quantity required.",
+      "items": [
+        {
+          "label": "Marble Flooring →",
+          "path": "/services/marble",
+          "image": "https://images.unsplash.com/photo-1615873968403-89e068629265?w=800&h=800&fit=crop"
+        },
+        {
+          "label": "Granite Countertops →",
+          "path": "/services/granite",
+          "image": "/images/services/service-tile.jpg"
+        },
+        {
+          "label": "Porcelain Tiles →",
+          "path": "/services/porcelain",
+          "image": "https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?w=800&h=800&fit=crop"
+        },
+        {
+          "label": "Interlock Paving →",
+          "path": "/services/interlock",
+          "image": "https://images.unsplash.com/photo-1604709177225-055f99402ea3?w=800&h=800&fit=crop"
+        },
+        {
+          "label": "Pergolas →",
+          "path": "/services/pergola",
+          "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&h=800&fit=crop"
+        },
+        {
+          "label": "Garden Gazebos →",
+          "path": "/services/gazebo",
+          "image": "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=800&h=800&fit=crop"
+        },
+        {
+          "label": "Custom Wooden Doors →",
+          "path": "/services/wooden-doors",
+          "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=800&fit=crop"
+        },
+        {
+          "label": "Outdoor Kitchens →",
+          "path": "/services/outdoor-kitchen",
+          "image": "/images/services/service-tile.jpg"
+        },
+        {
+          "label": "Marble Installation →",
+          "path": "/services/marble-installation",
+          "image": "https://images.unsplash.com/photo-1615873968403-89e068629265?w=800&h=800&fit=crop"
+        },
+        {
+          "label": "Granite Countertop Installation →",
+          "path": "/services/granite-work",
+          "image": "/images/services/service-tile.jpg"
+        },
+        {
+          "label": "Porcelain Tile Installation →",
+          "path": "/services/porcelain-tiles",
+          "image": "https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?w=800&h=800&fit=crop"
+        },
+        {
+          "label": "Interlock Installation →",
+          "path": "/services/interlock-stones",
+          "image": "https://images.unsplash.com/photo-1604709177225-055f99402ea3?w=800&h=800&fit=crop"
+        },
+        {
+          "label": "Custom Pergola Design →",
+          "path": "/services/pergola-design",
+          "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&h=800&fit=crop"
+        },
+        {
+          "label": "Gazebo Construction →",
+          "path": "/services/gazebo-construction",
+          "image": "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=800&h=800&fit=crop"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Site requirements",
+          "Access requirements"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Project quote",
+        "price": "On request",
+        "features": [
+          "Scope & materials",
+          "Itemised AED estimate"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": true,
+    "quoteTitle": "What affects the cost of flooring & outdoor work?",
+    "quote": [
+      {
+        "title": "Flooring services and tile fixing",
+        "text": "Compare the measured area, material grade, preparation and fixing rate. For structures, add supports and delivery access."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for flooring & outdoor work. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please confirm the price, scope, availability and VAT for Flooring & Outdoor Work in Dubai.\nArea: \nProperty type: "
+  }
+}

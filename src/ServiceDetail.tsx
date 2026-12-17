@@ -25,6 +25,7 @@ import { useLanguage } from './context/LanguageContext';
 import { useBooking } from './components/BookingModal';
 import { trackWhatsAppConversion, trackPhoneConversion } from './utils/trackConversion';
 import { AcCleaningLanding } from './components/AcCleaningLanding';
+import { servicePages, ServiceSections, ServiceEnquiry, CustomerReviews, messageUrl, fallbackImage } from './servicePages/ServiceSections';
 import AcBrandsSection from './components/AcBrandsSection';
 
 const AC_BRAND_SERVICE_IDS = [
@@ -117,7 +118,324 @@ const WOODEN_WORK_SUBS = [
   'bedroom-furniture', 'tv-entertainment-units', 'outdoor-furniture'
 ];
 
+const noSubscription = () => () => {};
+const clientSnapshot = () => true;
+const serverSnapshot = () => false;
+
 const ServiceDetail: React.FC<ServiceDetailProps> = ({ serviceIdOverride }) => {
+  const { serviceId, subServiceId } = useParams<{ serviceId?: string; subServiceId?: string }>();
+  const [searchParams] = useSearchParams();
+  const location = useLocation();
+  // Static HTML is generated without query parameters. Hydrate the public route
+  // before selecting the existing campaign landing page on a direct ad visit.
+  const hydrated = React.useSyncExternalStore(noSubscription, clientSnapshot, serverSnapshot);
+  const isAdMode = hydrated && searchParams.get('ad') === '1';
+
+  const cleanPath = location.pathname.replace(/\/$/, '');
+  const isDirectWoodenWorkRoot = cleanPath === '/wooden-work';
+  const effectiveId = serviceIdOverride 
+    || subServiceId 
+    || (isDirectWoodenWorkRoot ? 'wooden-work' : serviceId);
+
+  const { openBooking } = useBooking();
+  const page = effectiveId && Object.hasOwn(servicePages, effectiveId) ? servicePages[effectiveId] : null;
+  // Ad campaigns keep their existing layout. Only reviewed public paths use the new content.
+  const supportedPath = cleanPath === `/services/${effectiveId}` || isDirectWoodenWorkRoot ||
+    (WOODEN_WORK_SUBS.includes(effectiveId || '') && cleanPath === `/wooden-work/${effectiveId}`);
+  if (!effectiveId || !page || isAdMode || !supportedPath) {
+    return <ExistingLanding serviceIdOverride={serviceIdOverride} />;
+  }
+
+  const data = servicesData[effectiveId];
+  const isWoodenWorkCategory = effectiveId === 'wooden-work';
+  const isWoodenWorkSub = WOODEN_WORK_SUBS.includes(effectiveId);
+  const canonicalUrl = 'https://resqhome.ae' + (
+    effectiveId === 'ac-cleaning' ? '/services/ac-cleaning-dubai' : cleanPath
+  );
+
+  return (
+    <div className="flex flex-col bg-white">
+      <Helmet>
+        <title>{page.seoTitle}</title>
+        <meta name="description" content={page.description} />
+        <link rel="canonical" href={canonicalUrl} />
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Service",
+            "name": page.title,
+            "description": page.description,
+            "provider": {
+              "@type": "LocalBusiness",
+              "name": "Resqhome UAE",
+              "image": "https://resqhome.ae/favicon-192.png",
+              "telephone": "+971524524295",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Al Nahda",
+                "addressLocality": "Dubai",
+                "addressCountry": "AE"
+              }
+            },
+            "areaServed": [
+              { "@type": "AdministrativeArea", "name": "Dubai" },
+              { "@type": "AdministrativeArea", "name": "Abu Dhabi" },
+              { "@type": "AdministrativeArea", "name": "Sharjah" },
+              { "@type": "AdministrativeArea", "name": "Ajman" },
+              { "@type": "AdministrativeArea", "name": "Ras Al Khaimah" },
+              { "@type": "AdministrativeArea", "name": "Fujairah" },
+              { "@type": "AdministrativeArea", "name": "Umm Al Quwain" }
+            ],
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": `${data.title} Packages`,
+              "itemListElement": page.packages.map(pkg => ({
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": pkg.name
+                },
+                ...(/^AED [0-9,]+$/.test(pkg.price) ? {
+                  price: pkg.price.replace(/[^0-9]/g, ''), priceCurrency: 'AED'
+                } : {})
+              }))
+            }
+          })}
+        </script>
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": isWoodenWorkSub ? [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://resqhome.ae"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Services",
+                "item": "https://resqhome.ae/services"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Wooden Work",
+                "item": "https://resqhome.ae/wooden-work"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": data.title,
+                "item": canonicalUrl
+              }
+            ] : isWoodenWorkCategory ? [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://resqhome.ae"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Services",
+                "item": "https://resqhome.ae/services"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Wooden Work",
+                "item": "https://resqhome.ae/wooden-work"
+              }
+            ] : [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://resqhome.ae"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Services",
+                "item": "https://resqhome.ae/services"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": data.title,
+                "item": `https://resqhome.ae/services/${data.id}`
+              }
+            ]
+          })}
+        </script>
+      </Helmet>
+      <TopBar />
+      <Navbar />
+      {/* Breadcrumb - Minimalist Luxury Style */}
+        <section className="bg-brand-cream/30 py-4 px-4 md:px-8 border-b border-gray-100">
+          <div className="max-w-7xl mx-auto flex items-center gap-2 text-gray-400 text-[11px] font-bold uppercase tracking-widest flex-wrap">
+            <Link to="/" className="hover:text-brand-gold transition-colors">Home</Link>
+            <ChevronRight className="w-3 h-3 opacity-30" />
+            <Link to="/services" className="hover:text-brand-gold transition-colors">Services</Link>
+            <ChevronRight className="w-3 h-3 opacity-30" />
+            {isWoodenWorkSub ? (
+              <>
+                <Link to="/wooden-work" className="hover:text-brand-gold transition-colors">Wooden Work</Link>
+                <ChevronRight className="w-3 h-3 opacity-30" />
+                <span className="text-brand-navy">{data.title}</span>
+              </>
+            ) : isWoodenWorkCategory ? (
+              <span className="text-brand-navy">Wooden Work</span>
+            ) : (
+              <span className="text-brand-navy">{data.title}</span>
+            )}
+          </div>
+        </section>
+
+      {/* Hero Section */}
+      <section className="py-12 md:py-12 px-6 md:px-8 border-b border-gray-50">
+        <div className="max-w-7xl mx-auto">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-5 md:gap-8 lg:gap-10 items-center">
+            {/* Left Column: Image */}
+            <motion.div 
+              initial={false} 
+              animate={{opacity: 1, x: 0}}
+              className={cn(
+                "relative rounded-3xl md:rounded-[2.5rem] overflow-hidden shadow-2xl bg-gray-100 aspect-[4/5] w-full max-w-[520px] mx-auto",
+                (isWoodenWorkCategory || isWoodenWorkSub) && "bg-[#08264B]/5"
+              )}
+            >
+              <img 
+                key={effectiveId} src={page.image} 
+                alt={`${data.title} - Resqhome Dubai Technical Services`}
+                width={1122}
+                height={1402}
+                className="w-full h-full object-cover"
+                onError={e => fallbackImage(e, page.fallback)}
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+            </motion.div>
+
+            {/* Right Column: Content */}
+            <div className="space-y-8 md:space-y-10">
+              <div className="space-y-4 md:space-y-6">
+                <motion.div 
+                  initial={false}
+                  animate={{opacity: 1, y: 0}}
+                  className="flex items-center gap-3"
+                >
+                  <div className="w-8 h-[1px] bg-brand-red"></div>
+                  <span className="text-brand-red font-bold text-[11px] md:text-[11px] uppercase tracking-[0.3em] rounded">
+                    {page.directory ? 'Home Rescue · Dubai' : 'Bespoke Technical Solution'}
+                  </span>
+                </motion.div>
+                <motion.h1 
+                  initial={false}
+                  animate={{opacity: 1, y: 0}}
+                  transition={{delay: 0.1}}
+                  className="text-4xl sm:text-5xl md:text-7xl font-serif text-brand-navy leading-tight font-bold"
+                >
+                  {page.title}
+                </motion.h1>
+                <motion.p 
+                  initial={false}
+                  animate={{opacity: 1, y: 0}}
+                  transition={{delay: 0.2}}
+                  className="text-gray-500 leading-relaxed text-lg md:text-xl font-light"
+                >
+                  {page.intro}
+                </motion.p>
+              </div>
+
+              {/* Technical Specs - Clean Luxury Table */}
+              <motion.div 
+                initial={false}
+                animate={{opacity: 1, y: 0}}
+                transition={{delay: 0.3}}
+                className="grid grid-cols-1 gap-4 md:gap-6 pt-6 border-t border-gray-100"
+              >
+                {[
+                  {label: page.specs[0], value: page.specs[1], icon: <Box className="w-4 h-4" />},
+                  {label: page.specs[2], value: page.specs[3], icon: <UserCheck className="w-4 h-4" />},
+                  {label: 'Warranty', value: 'As quoted', icon: <ShieldCheck className="w-4 h-4" />},
+                ].map((row, i) => (
+                  <div key={i} className="flex items-center justify-between group">
+                    <div className="flex items-center gap-3 md:gap-4">
+                      <div className="w-8 h-8 md:w-10 md:h-10 rounded-full bg-brand-cream/50 flex items-center justify-center text-brand-gold group-hover:bg-brand-navy group-hover:text-white transition-all">
+                        {row.icon}
+                      </div>
+                      <span className="text-[11px] md:text-[11px] font-bold text-gray-400 tracking-[0.2em] uppercase">{row.label}</span>
+                    </div>
+                    <span className="text-xs md:text-sm font-bold text-brand-navy uppercase tracking-wider">{row.value}</span>
+                  </div>
+                ))}
+              </motion.div>
+
+              {/* CTAs */}
+              <motion.div 
+                initial={false}
+                animate={{opacity: 1, y: 0}}
+                transition={{delay: 0.4}}
+                className="flex flex-col sm:flex-row gap-4 pt-8"
+              >
+                <button 
+                  onClick={() => openBooking(data.title, isAcOrPlumbing(data.id, data.title))}
+                  data-gtm-label={'Request Inspection'}
+                  className="flex-1 bg-brand-navy text-white px-10 py-5 rounded-full font-bold shadow-2xl hover:bg-brand-red transition-all flex items-center justify-center gap-3 uppercase text-xs tracking-widest cursor-pointer"
+                >
+                   {'Request Inspection'}
+                </button>
+                <a 
+                  href={messageUrl(page.whatsapp)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => trackWhatsAppConversion(`WhatsApp Expert - ${data.title}`)}
+                  data-gtm-label={`WhatsApp Expert - ${data.title}`}
+                  className="flex-1 bg-brand-green text-white px-10 py-5 rounded-full font-bold shadow-2xl hover:shadow-brand-green/20 transition-all flex items-center justify-center gap-3 uppercase text-xs tracking-widest cursor-pointer"
+                >
+                  <i className="fa-brands fa-whatsapp text-2xl"></i> WhatsApp Expert
+                </a>
+              </motion.div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <ServiceSections page={page} />
+      <VerifiedProjects servicePage />
+      {/* Final CTA */}
+      <section className="py-12 md:py-12 px-6 md:px-8">
+        <div className="max-w-6xl mx-auto bg-brand-navy rounded-3xl md:rounded-[4rem] p-6 md:p-12 text-center text-white relative overflow-hidden shadow-2xl">
+          <div className="absolute inset-0 bg-brand-gold/5 blur-3xl rounded-full scale-150"></div>
+          <div className="relative z-10 max-w-3xl mx-auto space-y-8 md:space-y-10">
+            <h2 className="text-3xl md:text-7xl font-serif font-bold leading-tight">Elite Support for Premier Properties</h2>
+            <p className="text-lg md:text-xl text-white/60">Contact Home Rescue to confirm availability in your Dubai community.</p>
+            <div className="flex flex-wrap justify-center gap-4 md:gap-6 pt-4 md:pt-6">
+              <a 
+                href="tel:+971524524295"
+                onClick={() => trackPhoneConversion('Call Direct - Service Detail')}
+                data-gtm-label="Call Direct - Service Detail"
+                className="w-full sm:w-auto bg-brand-red text-white px-7 md:px-9 py-3 md:py-4 rounded-full font-bold text-sm md:text-lg hover:bg-white hover:text-brand-navy transition-all shadow-2xl flex items-center justify-center gap-4 uppercase tracking-widest cursor-pointer"
+              >
+                <Phone className="w-5 h-5 md:w-6 md:h-6" /> Call Direct
+              </a>
+            </div>
+            <ServiceEnquiry page={page} />
+          </div>
+        </div>
+      </section>
+
+      <CustomerReviews />
+      <Footer />
+    </div>
+  );
+};
+
+const ExistingLanding: React.FC<ServiceDetailProps> = ({ serviceIdOverride }) => {
   const { serviceId, subServiceId } = useParams<{ serviceId?: string; subServiceId?: string }>();
   const [searchParams] = useSearchParams();
   const location = useLocation();
@@ -129,12 +447,12 @@ const ServiceDetail: React.FC<ServiceDetailProps> = ({ serviceIdOverride }) => {
     || subServiceId 
     || (isDirectWoodenWorkRoot ? 'wooden-work' : serviceId);
 
+  const { isRTL } = useLanguage();
+  const { openBooking, askExpert, callNow } = useBooking();
   if (effectiveId === 'ac-cleaning-dubai' || effectiveId === 'ac-cleaning') {
     return <AcCleaningLanding isAdMode={isAdMode} />;
   }
 
-  const { isRTL } = useLanguage();
-  const { openBooking, askExpert, callNow } = useBooking();
   const rawData = effectiveId ? servicesData[effectiveId] : null;
 
   const isWoodenWorkCategory = effectiveId === 'wooden-work';
@@ -151,10 +469,10 @@ const ServiceDetail: React.FC<ServiceDetailProps> = ({ serviceIdOverride }) => {
     estimateDuration: rawData.estimateDuration || "Flexible Duration",
     material: rawData.material || "Premium Approved Materials",
     technician: rawData.technician || "Certified Dubai Technicians",
-    warranty: rawData.warranty || "Satisfaction Warranty Included",
+    warranty: effectiveId === 'wall-painting' ? 'Warranty as quoted' : rawData.warranty || "Satisfaction Warranty Included",
     subServices: rawData.subServices || [],
     process: rawData.process || [],
-    packages: rawData.packages || [],
+    packages: effectiveId === 'wall-painting' ? servicePages['wall-painting'].packages.map(p => ({ ...p, recommended: p.featured })) : rawData.packages || [],
     faqs: rawData.faqs || [],
     reviews: rawData.reviews || []
   } : null;

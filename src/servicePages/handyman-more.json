@@ -1,0 +1,1507 @@
+{
+  "furniture-install": {
+    "title": "Furniture Assembly in Dubai",
+    "seoTitle": "Furniture Assembly in Dubai | Home Rescue",
+    "description": "Furniture Assembly in Dubai. Can I book assembly for several furniture items together? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Can I book assembly for several furniture items together? Send product links and carton counts for each item. Include room locations and whether wall fixing is part of the request.",
+    "image": "https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?w=800&h=800&fit=crop",
+    "fallback": "/images/services/service-handyman.jpg",
+    "specs": [
+      "Materials",
+      "Hardware",
+      "Expertise",
+      "Handyman"
+    ],
+    "detail": {
+      "scopeTitle": "Furniture Assembly · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review product model and carton inventory."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Check components and assembly space."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review alignment and moving parts. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Flat-pack furniture assembly",
+          "text": "For flat-pack furniture assembly, send photos of the area and details of product model and carton inventory. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Check components and assembly space. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Missing components. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Confirm fixing restrictions, wall finishes and permitted drilling hours."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review product model and carton inventory.",
+        "Check components and assembly space.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review alignment and moving parts."
+      ],
+      "handover": "Review alignment and moving parts. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the furniture assembly?",
+          "text": "Start with product model and carton inventory. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Check components and assembly space. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover missing components?",
+          "text": "Only if listed in writing. Ask for a separate line for missing components before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Confirm fixing restrictions, wall finishes and permitted drilling hours."
+        },
+        {
+          "title": "How do I compare quotes for furniture assembly in Dubai?",
+          "text": "Use the same scope for every estimate. If quoting by the hour, ask how many installers are included and whether there is a minimum booking. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review alignment and moving parts. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "TV Installation",
+          "path": "/services/tv-install"
+        },
+        {
+          "label": "Door Lock Repair",
+          "path": "/services/door-lock-repair"
+        },
+        {
+          "label": "Explore Handyman →",
+          "path": "/services/handyman-more"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Fitting requirements",
+          "Scope confirmation"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Hourly",
+        "price": "AED 80/hr",
+        "features": [
+          "Fast Assembly",
+          "Waste Removal"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of furniture assembly?",
+    "quote": [
+      {
+        "title": "Furniture assembly charges",
+        "text": "If quoting by the hour, ask how many installers are included and whether there is a minimum booking. Send model numbers for a clearer estimate."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for furniture assembly. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Furniture Install in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "tv-install": {
+    "title": "TV Wall Mounting in Dubai",
+    "seoTitle": "TV Wall Mounting in Dubai | Home Rescue",
+    "description": "TV Wall Mounting in Dubai. Will my existing bracket fit a new television? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Will my existing bracket fit a new television? Compare the screen weight and mounting pattern with the bracket specification. The wall construction also affects the fixing choice.",
+    "image": "https://images.unsplash.com/photo-1593784991095-a205069470b6?w=800&h=800&fit=crop",
+    "fallback": "/images/services/service-handyman.jpg",
+    "specs": [
+      "Materials",
+      "Hardware",
+      "Expertise",
+      "Handyman"
+    ],
+    "detail": {
+      "scopeTitle": "TV Wall Mounting · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review screen model, bracket and wall type."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Confirm bracket compatibility and viewing height."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review screen alignment and port access. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "TV bracket installation",
+          "text": "For TV bracket installation, send photos of the area and details of screen model, bracket and wall type. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Confirm bracket compatibility and viewing height. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Concealed cable routes. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Confirm fixing restrictions, wall finishes and permitted drilling hours."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review screen model, bracket and wall type.",
+        "Confirm bracket compatibility and viewing height.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review screen alignment and port access."
+      ],
+      "handover": "Review screen alignment and port access. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the TV mounting?",
+          "text": "Start with screen model, bracket and wall type. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Confirm bracket compatibility and viewing height. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover concealed cable routes?",
+          "text": "Only if listed in writing. Ask for a separate line for concealed cable routes before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Confirm fixing restrictions, wall finishes and permitted drilling hours."
+        },
+        {
+          "title": "How do I compare quotes for TV wall mounting in Dubai?",
+          "text": "Use the same scope for every estimate. Confirm bracket supply, screen size and wall type. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review screen alignment and port access. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Drilling & Hanging",
+          "path": "/services/drilling"
+        },
+        {
+          "label": "Furniture Install",
+          "path": "/services/furniture-install"
+        },
+        {
+          "label": "Explore Handyman →",
+          "path": "/services/handyman-more"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Fitting requirements",
+          "Scope confirmation"
+        ],
+        "featured": false
+      },
+      {
+        "name": "TV Fix",
+        "price": "AED 150",
+        "features": [
+          "Wall Bracket",
+          "Leveling"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of TV wall mounting?",
+    "quote": [
+      {
+        "title": "TV wall mounting service",
+        "text": "Confirm bracket supply, screen size and wall type. Ask whether cable trunking or adding a socket is priced separately."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for TV wall mounting. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for TV Installation in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "drilling": {
+    "title": "Wall Drilling Services in Dubai",
+    "seoTitle": "Wall Drilling Services in Dubai | Home Rescue",
+    "description": "Wall Drilling Services in Dubai. Can I arrange several small drilling jobs in one visit? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Can I arrange several small drilling jobs in one visit? List the item weights and fixing positions by room. Mention tile, concrete or partition surfaces so the hardware can be assessed.",
+    "image": "https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=800&h=800&fit=crop",
+    "fallback": "/images/services/service-handyman.jpg",
+    "specs": [
+      "Materials",
+      "Hardware",
+      "Expertise",
+      "Handyman"
+    ],
+    "detail": {
+      "scopeTitle": "Wall Drilling Services · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review item weight and wall construction."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Agree fixing positions after checking site constraints."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review placement and stability. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Handyman drilling",
+          "text": "For handyman drilling, send photos of the area and details of item weight and wall construction. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Agree fixing positions after checking site constraints. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Wall refinishing. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Confirm fixing restrictions, wall finishes and permitted drilling hours."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review item weight and wall construction.",
+        "Agree fixing positions after checking site constraints.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review placement and stability."
+      ],
+      "handover": "Review placement and stability. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the drilling locations?",
+          "text": "Start with item weight and wall construction. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Agree fixing positions after checking site constraints. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover wall refinishing?",
+          "text": "Only if listed in writing. Ask for a separate line for wall refinishing before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Confirm fixing restrictions, wall finishes and permitted drilling hours."
+        },
+        {
+          "title": "How many holes and fittings are included?",
+          "text": "Count actual holes and items separately. A single shelf can require several fixings, especially on a tiled or partition wall."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review placement and stability. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Curtains & Blinds",
+          "path": "/services/curtains"
+        },
+        {
+          "label": "TV Installation",
+          "path": "/services/tv-install"
+        },
+        {
+          "label": "Explore Handyman →",
+          "path": "/services/handyman-more"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Fitting requirements",
+          "Scope confirmation"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Pack of 5",
+        "price": "AED 180",
+        "features": [
+          "Precision Leveling",
+          "Scope confirmation"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of wall drilling services?",
+    "quote": [
+      {
+        "title": "Drilling service",
+        "text": "Count actual holes and items separately. Ask for an itemised estimate for your property, including materials, labour and any access charges."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for wall drilling services. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Drilling & Hanging in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "curtains": {
+    "title": "Curtain Installation in Dubai",
+    "seoTitle": "Curtain Installation in Dubai | Home Rescue",
+    "description": "Curtain Installation in Dubai. How wide should my curtain rod be? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "How wide should my curtain rod be? Allow space beside the window for the curtains to stack when open. Check nearby walls, AC vents and wardrobe doors before ordering.",
+    "image": "https://images.unsplash.com/photo-1505691938895-1758d7feb511?w=800&h=800&fit=crop",
+    "fallback": "/images/services/service-handyman.jpg",
+    "specs": [
+      "Materials",
+      "Hardware",
+      "Expertise",
+      "Handyman"
+    ],
+    "detail": {
+      "scopeTitle": "Curtain Installation · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review window width and curtain weight."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Confirm bracket clearance and track length."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review curtain travel and overlap. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Curtain rod fitting",
+          "text": "For curtain rod fitting, send photos of the area and details of window width and curtain weight. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Confirm bracket clearance and track length. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Fabric supply. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Confirm fixing restrictions, wall finishes and permitted drilling hours."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review window width and curtain weight.",
+        "Confirm bracket clearance and track length.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review curtain travel and overlap."
+      ],
+      "handover": "Review curtain travel and overlap. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the curtain tracks?",
+          "text": "Start with window width and curtain weight. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Confirm bracket clearance and track length. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover fabric supply?",
+          "text": "Only if listed in writing. Ask for a separate line for fabric supply before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Confirm fixing restrictions, wall finishes and permitted drilling hours."
+        },
+        {
+          "title": "How do I compare quotes for curtain installation in Dubai?",
+          "text": "Use the same scope for every estimate. Compare curtain rod installation per window. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review curtain travel and overlap. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Door Lock Repair",
+          "path": "/services/door-lock"
+        },
+        {
+          "label": "Drilling & Hanging",
+          "path": "/services/drilling"
+        },
+        {
+          "label": "Explore Handyman →",
+          "path": "/services/handyman-more"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Fitting requirements",
+          "Scope confirmation"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Per Window",
+        "price": "AED 100",
+        "features": [
+          "Rod Fix",
+          "Steam Ironing"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of curtain installation?",
+    "quote": [
+      {
+        "title": "Curtain fixing",
+        "text": "Compare curtain rod installation per window. A double track, heavy curtains or an extra-wide opening may need more supports."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for curtain installation. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Curtains & Blinds in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "door-lock": {
+    "title": "Door Lock Replacement in Dubai",
+    "seoTitle": "Door Lock Replacement in Dubai | Home Rescue",
+    "description": "Door Lock Replacement in Dubai. Can I change just the lock cylinder after moving in? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Can I change just the lock cylinder after moving in? A compatible cylinder may be sufficient if the lock body and handles work properly. Confirm the door type and authorised access.",
+    "image": "https://images.unsplash.com/photo-1565374395542-0ce18882c857?w=800&h=800&fit=crop",
+    "fallback": "/images/services/service-handyman.jpg",
+    "specs": [
+      "Materials",
+      "Hardware",
+      "Expertise",
+      "Handyman"
+    ],
+    "detail": {
+      "scopeTitle": "Door Lock Replacement · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review door thickness and existing hardware."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Compare compatible lock sets and handles."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review smooth latch and key operation. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Lock cylinder replacement",
+          "text": "For lock cylinder replacement, send photos of the area and details of door thickness and existing hardware. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Compare compatible lock sets and handles. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Door refinishing. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Confirm fixing restrictions, wall finishes and permitted drilling hours."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review door thickness and existing hardware.",
+        "Compare compatible lock sets and handles.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review smooth latch and key operation."
+      ],
+      "handover": "Review smooth latch and key operation. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the door lock?",
+          "text": "Start with door thickness and existing hardware. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Compare compatible lock sets and handles. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover door refinishing?",
+          "text": "Only if listed in writing. Ask for a separate line for door refinishing before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Confirm fixing restrictions, wall finishes and permitted drilling hours."
+        },
+        {
+          "title": "How do I compare quotes for door lock replacement in Dubai?",
+          "text": "Use the same scope for every estimate. Ask for a price for the cylinder alone and another for the complete lock set. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review smooth latch and key operation. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Kitchen Hood",
+          "path": "/services/kitchen-hood"
+        },
+        {
+          "label": "Curtains & Blinds",
+          "path": "/services/curtains"
+        },
+        {
+          "label": "Explore Handyman →",
+          "path": "/services/handyman-more"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Fitting requirements",
+          "Scope confirmation"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Cylinder Fix",
+        "price": "AED 150",
+        "features": [
+          "New Keys",
+          "Installation"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of door lock replacement?",
+    "quote": [
+      {
+        "title": "Door lock change",
+        "text": "Ask for a price for the cylinder alone and another for the complete lock set. Check how many keys are supplied."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for door lock replacement. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Door Lock Repair in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "kitchen-hood": {
+    "title": "Kitchen Hood Installation in Dubai",
+    "seoTitle": "Kitchen Hood Installation in Dubai | Home Rescue",
+    "description": "Kitchen Hood Installation in Dubai. Do I need an external duct for a cooker hood? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Do I need an external duct for a cooker hood? Check whether the model supports recirculation and whether the property permits an exhaust route. Cabinet clearance also affects selection.",
+    "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&h=800&fit=crop",
+    "fallback": "/images/services/service-handyman.jpg",
+    "specs": [
+      "Materials",
+      "Hardware",
+      "Expertise",
+      "Handyman"
+    ],
+    "detail": {
+      "scopeTitle": "Kitchen Hood Installation · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review cabinet opening and outlet route."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Compare ducted and recirculating models."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review clearance and extraction performance. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Cooker hood fitting",
+          "text": "For cooker hood fitting, send photos of the area and details of cabinet opening and outlet route. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Compare ducted and recirculating models. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "New external openings. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Confirm fixing restrictions, wall finishes and permitted drilling hours."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review cabinet opening and outlet route.",
+        "Compare ducted and recirculating models.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review clearance and extraction performance."
+      ],
+      "handover": "Review clearance and extraction performance. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the kitchen hood?",
+          "text": "Start with cabinet opening and outlet route. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Compare ducted and recirculating models. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover new external openings?",
+          "text": "Only if listed in writing. Ask for a separate line for new external openings before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Confirm fixing restrictions, wall finishes and permitted drilling hours."
+        },
+        {
+          "title": "How do I compare quotes for kitchen hood installation in Dubai?",
+          "text": "Use the same scope for every estimate. Check the price for fitting the extractor, adapting cabinetry and routing exhaust ducting. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review clearance and extraction performance. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "TV Installation",
+          "path": "/services/tv-installation"
+        },
+        {
+          "label": "Door Lock Repair",
+          "path": "/services/door-lock"
+        },
+        {
+          "label": "Explore Handyman →",
+          "path": "/services/handyman-more"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Fitting requirements",
+          "Access requirements"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Project quote",
+        "price": "On request",
+        "features": [
+          "Hardware & labour",
+          "Itemised AED estimate"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": true,
+    "quoteTitle": "What affects the cost of kitchen hood installation?",
+    "quote": [
+      {
+        "title": "Cooker hood installation",
+        "text": "Check the price for fitting the extractor, adapting cabinetry and routing exhaust ducting. A recirculating hood may require different accessories."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for kitchen hood installation. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Kitchen Hood in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "tv-installation": {
+    "title": "TV Installation in Dubai",
+    "seoTitle": "TV Installation in Dubai | Home Rescue",
+    "description": "TV Installation in Dubai. Can the cables be hidden behind a wall-mounted TV? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Can the cables be hidden behind a wall-mounted TV? Compare a surface channel with a concealed route after checking wall type and socket positions. Ask whether making good is included.",
+    "image": "https://images.unsplash.com/photo-1593784991095-a205069470b6?w=800&h=800&fit=crop",
+    "fallback": "/images/services/service-handyman.jpg",
+    "specs": [
+      "Materials",
+      "Hardware",
+      "Expertise",
+      "Handyman"
+    ],
+    "detail": {
+      "scopeTitle": "TV Installation · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review screen details and AV connections."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Agree bracket position and cable visibility."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review input access and alignment. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "TV cable concealment",
+          "text": "For TV cable concealment, send photos of the area and details of screen details and AV connections. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Agree bracket position and cable visibility. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Wall chasing. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Confirm fixing restrictions, wall finishes and permitted drilling hours."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review screen details and AV connections.",
+        "Agree bracket position and cable visibility.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review input access and alignment."
+      ],
+      "handover": "Review input access and alignment. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the TV installation?",
+          "text": "Start with screen details and AV connections. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Agree bracket position and cable visibility. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover wall chasing?",
+          "text": "Only if listed in writing. Ask for a separate line for wall chasing before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Confirm fixing restrictions, wall finishes and permitted drilling hours."
+        },
+        {
+          "title": "How do I compare quotes for TV installation in Dubai?",
+          "text": "Use the same scope for every estimate. For concealed cables, compare a surface channel with opening and refinishing the wall. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review input access and alignment. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Drilling & Hanging",
+          "path": "/services/drilling-hanging"
+        },
+        {
+          "label": "Kitchen Hood",
+          "path": "/services/kitchen-hood"
+        },
+        {
+          "label": "Explore Handyman →",
+          "path": "/services/handyman-more"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Fitting requirements",
+          "Access requirements"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Project quote",
+        "price": "On request",
+        "features": [
+          "Hardware & labour",
+          "Itemised AED estimate"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": true,
+    "quoteTitle": "What affects the cost of TV installation?",
+    "quote": [
+      {
+        "title": "TV wall installation",
+        "text": "For concealed cables, compare a surface channel with opening and refinishing the wall. List each AV device and connection needed."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for TV installation. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for TV Installation in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "drilling-hanging": {
+    "title": "Picture & Shelf Hanging in Dubai",
+    "seoTitle": "Picture & Shelf Hanging in Dubai | Home Rescue",
+    "description": "Picture & Shelf Hanging in Dubai. Can a heavy mirror be hung on a partition wall? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Can a heavy mirror be hung on a partition wall? Confirm weight, hanging points and available backing before selecting fixings. A photo of the wall alone may not establish suitability.",
+    "image": "https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=800&h=800&fit=crop",
+    "fallback": "/images/services/service-handyman.jpg",
+    "specs": [
+      "Materials",
+      "Hardware",
+      "Expertise",
+      "Handyman"
+    ],
+    "detail": {
+      "scopeTitle": "Picture & Shelf Hanging · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review item dimensions and mounting surface."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Mark positions and confirm hardware suitability."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review spacing and level. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Mirror hanging service",
+          "text": "For mirror hanging service, send photos of the area and details of item dimensions and mounting surface. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Mark positions and confirm hardware suitability. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Decorative patching. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Confirm fixing restrictions, wall finishes and permitted drilling hours."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review item dimensions and mounting surface.",
+        "Mark positions and confirm hardware suitability.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review spacing and level."
+      ],
+      "handover": "Review spacing and level. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the shelves and frames?",
+          "text": "Start with item dimensions and mounting surface. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Mark positions and confirm hardware suitability. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover decorative patching?",
+          "text": "Only if listed in writing. Ask for a separate line for decorative patching before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Confirm fixing restrictions, wall finishes and permitted drilling hours."
+        },
+        {
+          "title": "Do heavy mirrors need special fixings?",
+          "text": "Send dimensions, weights and mounting heights. Heavy mirrors and floating shelves may require different fixings and labour."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review spacing and level. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Curtains & Blinds",
+          "path": "/services/curtains-blinds"
+        },
+        {
+          "label": "TV Installation",
+          "path": "/services/tv-installation"
+        },
+        {
+          "label": "Explore Handyman →",
+          "path": "/services/handyman-more"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Fitting requirements",
+          "Access requirements"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Project quote",
+        "price": "On request",
+        "features": [
+          "Hardware & labour",
+          "Itemised AED estimate"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": true,
+    "quoteTitle": "What affects the cost of picture & shelf hanging?",
+    "quote": [
+      {
+        "title": "Picture hanging",
+        "text": "Send dimensions, weights and mounting heights. Ask for an itemised estimate for your property, including materials, labour and any access charges."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for picture & shelf hanging. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Drilling & Hanging in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "curtains-blinds": {
+    "title": "Curtains & Blinds Installation in Dubai",
+    "seoTitle": "Curtains & Blinds Installation in Dubai | Home Rescue",
+    "description": "Curtains & Blinds Installation in Dubai. Will a recessed blind clear my window handle? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Will a recessed blind clear my window handle? Measure recess depth and handle projection with the window open and closed. Compare face mounting if clearance is tight.",
+    "image": "https://images.unsplash.com/photo-1505691938895-1758d7feb511?w=800&h=800&fit=crop",
+    "fallback": "/images/services/service-handyman.jpg",
+    "specs": [
+      "Materials",
+      "Hardware",
+      "Expertise",
+      "Handyman"
+    ],
+    "detail": {
+      "scopeTitle": "Curtains & Blinds Installation · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review recess sizes and handle clearance."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Compare inside and face mounting."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review movement and light gaps. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Roller blind fitting",
+          "text": "For roller blind fitting, send photos of the area and details of recess sizes and handle clearance. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Compare inside and face mounting. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Motor wiring. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Confirm fixing restrictions, wall finishes and permitted drilling hours."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review recess sizes and handle clearance.",
+        "Compare inside and face mounting.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review movement and light gaps."
+      ],
+      "handover": "Review movement and light gaps. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the blinds and curtains?",
+          "text": "Start with recess sizes and handle clearance. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Compare inside and face mounting. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover motor wiring?",
+          "text": "Only if listed in writing. Ask for a separate line for motor wiring before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Confirm fixing restrictions, wall finishes and permitted drilling hours."
+        },
+        {
+          "title": "How do I compare quotes for curtains & blinds installation in Dubai?",
+          "text": "Use the same scope for every estimate. Compare measuring, bracket fitting and blind supply by window. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review movement and light gaps. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Door Lock Repair",
+          "path": "/services/door-lock-repair"
+        },
+        {
+          "label": "Drilling & Hanging",
+          "path": "/services/drilling-hanging"
+        },
+        {
+          "label": "Explore Handyman →",
+          "path": "/services/handyman-more"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Fitting requirements",
+          "Access requirements"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Project quote",
+        "price": "On request",
+        "features": [
+          "Hardware & labour",
+          "Itemised AED estimate"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": true,
+    "quoteTitle": "What affects the cost of curtains & blinds installation?",
+    "quote": [
+      {
+        "title": "Curtains and blinds",
+        "text": "Compare measuring, bracket fitting and blind supply by window. Confirm whether tracks and control mechanisms are included."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for curtains & blinds installation. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Curtains & Blinds in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "door-lock-repair": {
+    "title": "Door Lock Repair in Dubai",
+    "seoTitle": "Door Lock Repair in Dubai | Home Rescue",
+    "description": "Door Lock Repair in Dubai. Does a sticking lock need replacement? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Does a sticking lock need replacement? A misaligned latch can imitate a worn lock. Ask for a frame and hardware assessment before ordering a replacement set.",
+    "image": "https://images.unsplash.com/photo-1565374395542-0ce18882c857?w=800&h=800&fit=crop",
+    "fallback": "/images/services/service-handyman.jpg",
+    "specs": [
+      "Materials",
+      "Hardware",
+      "Expertise",
+      "Handyman"
+    ],
+    "detail": {
+      "scopeTitle": "Door Lock Repair · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review latch behaviour and frame alignment."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Distinguish alignment issues from worn hardware."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review closing and locking operation. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Sticking door latch",
+          "text": "For sticking door latch, send photos of the area and details of latch behaviour and frame alignment. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Distinguish alignment issues from worn hardware. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Replacement hardware. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Confirm fixing restrictions, wall finishes and permitted drilling hours."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review latch behaviour and frame alignment.",
+        "Distinguish alignment issues from worn hardware.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review closing and locking operation."
+      ],
+      "handover": "Review closing and locking operation. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the lock repair?",
+          "text": "Start with latch behaviour and frame alignment. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Distinguish alignment issues from worn hardware. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover replacement hardware?",
+          "text": "Only if listed in writing. Ask for a separate line for replacement hardware before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Confirm fixing restrictions, wall finishes and permitted drilling hours."
+        },
+        {
+          "title": "How do I compare quotes for door lock repair in Dubai?",
+          "text": "Use the same scope for every estimate. Ask whether alignment and latch adjustment are covered by the visit. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review closing and locking operation. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Furniture Install",
+          "path": "/services/furniture-install"
+        },
+        {
+          "label": "Curtains & Blinds",
+          "path": "/services/curtains-blinds"
+        },
+        {
+          "label": "Explore Handyman →",
+          "path": "/services/handyman-more"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Fitting requirements",
+          "Access requirements"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Project quote",
+        "price": "On request",
+        "features": [
+          "Hardware & labour",
+          "Itemised AED estimate"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": true,
+    "quoteTitle": "What affects the cost of door lock repair?",
+    "quote": [
+      {
+        "title": "Door lock fixing",
+        "text": "Ask whether alignment and latch adjustment are covered by the visit. Price worn handles or a replacement lock body separately."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for door lock repair. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Door Lock Repair in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "handyman-more": {
+    "title": "Handyman Services in Dubai",
+    "seoTitle": "Handyman in Dubai | Home Installation & Repairs | Home Rescue",
+    "description": "Handyman Services in Dubai. Can one visit cover several small jobs? Compare 10 services, check scope and request an AED estimate.",
+    "intro": "Group TV mounting, furniture assembly, curtain fixing and shelf hanging by room. Include dimensions and wall types so tools and hardware can be planned together.",
+    "image": "/images/services/service-handyman.jpg",
+    "fallback": "/images/services/service-handyman.jpg",
+    "specs": [
+      "Services",
+      "10 options",
+      "Category",
+      "Handyman"
+    ],
+    "directory": {
+      "title": "Can one visit cover several small jobs?",
+      "question": "Are brackets and fixings included?",
+      "answer": "Send a photo of the supplied accessories. Ask for any missing brackets or specialist fixings to be listed on the quote.",
+      "items": [
+        {
+          "label": "Furniture Assembly →",
+          "path": "/services/furniture-install",
+          "image": "https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?w=800&h=800&fit=crop"
+        },
+        {
+          "label": "TV Wall Mounting →",
+          "path": "/services/tv-install",
+          "image": "https://images.unsplash.com/photo-1593784991095-a205069470b6?w=800&h=800&fit=crop"
+        },
+        {
+          "label": "Wall Drilling Services →",
+          "path": "/services/drilling",
+          "image": "https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=800&h=800&fit=crop"
+        },
+        {
+          "label": "Curtain Installation →",
+          "path": "/services/curtains",
+          "image": "https://images.unsplash.com/photo-1505691938895-1758d7feb511?w=800&h=800&fit=crop"
+        },
+        {
+          "label": "Door Lock Replacement →",
+          "path": "/services/door-lock",
+          "image": "https://images.unsplash.com/photo-1565374395542-0ce18882c857?w=800&h=800&fit=crop"
+        },
+        {
+          "label": "Kitchen Hood Installation →",
+          "path": "/services/kitchen-hood",
+          "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&h=800&fit=crop"
+        },
+        {
+          "label": "TV Installation →",
+          "path": "/services/tv-installation",
+          "image": "https://images.unsplash.com/photo-1593784991095-a205069470b6?w=800&h=800&fit=crop"
+        },
+        {
+          "label": "Picture & Shelf Hanging →",
+          "path": "/services/drilling-hanging",
+          "image": "https://images.unsplash.com/photo-1581244277943-fe4a9c777189?w=800&h=800&fit=crop"
+        },
+        {
+          "label": "Curtains & Blinds Installation →",
+          "path": "/services/curtains-blinds",
+          "image": "https://images.unsplash.com/photo-1505691938895-1758d7feb511?w=800&h=800&fit=crop"
+        },
+        {
+          "label": "Door Lock Repair →",
+          "path": "/services/door-lock-repair",
+          "image": "https://images.unsplash.com/photo-1565374395542-0ce18882c857?w=800&h=800&fit=crop"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Site requirements",
+          "Access requirements"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Project quote",
+        "price": "On request",
+        "features": [
+          "Scope & materials",
+          "Itemised AED estimate"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": true,
+    "quoteTitle": "What affects the cost of handyman services?",
+    "quote": [
+      {
+        "title": "Handyman services",
+        "text": "Check the minimum booking, time allowance and extra hardware. Compare a per-item estimate with a grouped visit."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for handyman services. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please confirm the price, scope, availability and VAT for Handyman Services in Dubai.\nArea: \nProperty type: "
+  }
+}

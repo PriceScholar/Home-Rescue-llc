@@ -1,0 +1,43 @@
+#pricing,.service-directory{padding:52px 20px;color:#082747;text-align:center;scroll-margin-top:140px;background:white}
+#pricing .eyebrow,.service-directory .eyebrow{font:800 11px/1.4 Arial;letter-spacing:3.4px;text-transform:uppercase;color:#bf2d47}
+#pricing h2,.service-directory h2{font:700 clamp(33px,4.1vw,50px)/1.12 'Playfair Display',Georgia,serif;margin:5px auto 34px;color:#082747}
+#pricing .offers{display:flex;flex-wrap:wrap;align-items:stretch;justify-content:center;gap:24px;margin:auto;max-width:1248px}
+#pricing article{box-sizing:border-box;position:relative;display:flex;flex-direction:column;flex:1 1 315px;max-width:392px;min-width:0;border:1px solid #f2f3f5;box-shadow:0 17px 24px -12px #00132640;border-radius:47px;padding:34px 32px 32px;min-height:416px;background:white}
+#pricing article.feature{background:#082747;color:#fff;border-color:#082747;box-shadow:0 22px 31px -12px #00132655;transform:scale(1.045)}
+#pricing .badge{position:absolute;top:-1px;right:-1px;background:#dfac20;color:#082747;padding:11px 31px;border-radius:0 46px 0 40px;font:bold 10px/1.4 Arial;letter-spacing:1px;text-transform:uppercase}
+#pricing h3{font:700 24px/1.23 'Playfair Display',Georgia,serif;letter-spacing:1.9px;text-transform:uppercase;color:#a37805;margin:0 0 24px;overflow-wrap:anywhere}
+#pricing .feature h3{color:#edbe43;margin-top:5px}
+#pricing .amt{font:700 clamp(34px,4vw,47px)/1.1 'Playfair Display',Georgia,serif;margin:0 0 35px;letter-spacing:-1.3px}
+#pricing .long .amt{font-size:34px}#pricing .long h3{font-size:20px;letter-spacing:1px}
+#pricing ul{margin:0 0 40px;padding:38px 0 0;border-top:1px solid #d8ab241c;flex:1;display:grid;align-content:start;gap:19px}
+#pricing li{display:flex;align-items:baseline;justify-content:center;font:500 14px/1.5 Manrope,Arial;gap:11px}
+#pricing li:before{content:'✓';display:inline-block;border:1.5px solid #cca02e;border-radius:50%;font:700 9px/12px Arial;min-width:14px;color:#b88808}
+#pricing .feature li:before{color:#f4c345}
+#pricing a{display:block;border-radius:100px;padding:20px 4px;color:white;background:#082747;box-shadow:0 8px 13px #0013261f;letter-spacing:3px;font:800 11px/1.5 Manrope,Arial;text-transform:uppercase;text-decoration:none}
+#pricing .feature a{background:white;color:#082747}
+#pricing a:hover,#pricing a:focus-visible,#pricing .feature a:hover,#pricing .feature a:focus-visible{background:#efc353;color:#082747}
+#pricing .terms{max-width:780px;margin:35px auto 0;font-size:14px;line-height:1.65;color:#536579}
+.service-directory{max-width:1170px;margin:auto}.service-directory .tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;text-align:left}
+.service-directory a{border-bottom:1px solid #dde5ef;padding:0 0 20px;color:#092748;font:bold 22px Georgia}.service-directory a:hover{color:#a47408}
+.service-directory img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:16px;margin-bottom:15px}
+.service-directory p{max-width:740px;margin:10px auto;color:#526479}.service-directory h3{font:bold 24px Georgia;margin:34px auto 10px}
+@media(max-width:760px){#pricing{padding:36px 18px}#pricing article{border-radius:36px;padding:32px 23px 24px;min-height:365px}#pricing .feature h3{margin-top:14px}#pricing article.feature{transform:none}#pricing .badge{border-top-right-radius:36px}#pricing h3{font-size:21px}#pricing ul{padding-top:25px;margin-bottom:26px}#pricing .amt{margin-bottom:24px}#pricing h2{margin-bottom:26px}.service-directory .tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.service-directory a{font-size:17px}}
+@media(min-width:761px) and (max-width:1100px){#pricing article.feature{transform:none}#pricing .amt{font-size:36px}}
+
+
+#paint-steps,#customer-reviews{scroll-margin-top:155px}
+#paint-steps,#customer-reviews{padding:60px 5%;text-align:center;background:#092747;color:white}
+#paint-steps h2,#customer-reviews h2{font:bold clamp(30px,4vw,46px)/1.15 Georgia;margin:10px auto 26px}
+.wpgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;max-width:1160px;margin:auto;text-align:left}
+.wpgrid article{background:white;border-radius:18px;overflow:hidden;color:#092747}
+
+.wpgrid h3{font:bold 22px Georgia;margin:20px 18px 8px}.wpgrid p{margin:0 18px 24px;color:#42576b;font:15px/1.6 Arial}
+#customer-reviews{background:#eff5fa;color:#092747}#customer-reviews p{max-width:540px;margin:auto;line-height:1.65}#customer-reviews a{display:inline-block;background:#092747;color:white;padding:14px 22px;border-radius:12px;margin-top:22px;font-weight:bold}
+
+#paint-steps .wpgrid b {display:inline-block;margin:18px 18px 0;background:#082647;color:#fff;border-radius:30px;padding:6px 14px;font:bold 14px/22px Arial}
+#paint-steps .wpgrid h3 {margin-top:14px}
+.service-faq summary {cursor:pointer}
+.service-faq summary::marker {color:#b08013}
+@media(max-width:950px){.wpgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.wpgrid{grid-template-columns:1fr}}
+

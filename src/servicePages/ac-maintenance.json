@@ -1,0 +1,1684 @@
+{
+  "emergency-ac-repair": {
+    "title": "Emergency AC Repair in Dubai",
+    "seoTitle": "Emergency AC Repair in Dubai | Home Rescue",
+    "description": "Need AC repair in Dubai? Describe weak airflow or a unit blowing warm air. Check diagnosis fees, parts and urgent appointment availability.",
+    "intro": "Why is my AC running but blowing warm air? Weak airflow, control faults and refrigerant loss can feel similar. Tell the technician whether one room or the whole property has stopped cooling.",
+    "image": "/images/services/subs/emergency-ac-repair.jpg",
+    "fallback": "/images/services/service-ac.jpg",
+    "specs": [
+      "Materials",
+      "Unit & parts",
+      "Expertise",
+      "AC Maintenance"
+    ],
+    "detail": {
+      "scopeTitle": "Emergency AC Repair · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review indoor and outdoor unit access."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Diagnose the reported fault before ordering parts."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review cooling response and any remaining fault codes. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "AC not cooling",
+          "text": "For an accurate assessment, describe when the problem started, how often it occurs and which equipment is affected."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Diagnose the reported fault before ordering parts. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Replacement components. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Coordinate plant access and any shared cooling shutdown with facilities management."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review indoor and outdoor unit access.",
+        "Diagnose the reported fault before ordering parts.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review cooling response and any remaining fault codes."
+      ],
+      "handover": "Review cooling response and any remaining fault codes. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the cooling failure?",
+          "text": "Start with indoor and outdoor unit access. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Diagnose the reported fault before ordering parts. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover replacement components?",
+          "text": "Only if listed in writing. Ask for a separate line for replacement components before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Coordinate plant access and any shared cooling shutdown with facilities management."
+        },
+        {
+          "title": "How do I compare quotes for emergency AC repair in Dubai?",
+          "text": "Use the same scope for every estimate. Ask for the call-out fee and the separate cost of fault diagnosis. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review cooling response and any remaining fault codes. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "New AC Installation",
+          "path": "/services/new-ac-installation"
+        },
+        {
+          "label": "AC Cleaning Services Dubai",
+          "path": "/services/ac-cleaning-dubai"
+        },
+        {
+          "label": "Explore AC Maintenance →",
+          "path": "/services/ac-maintenance"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Diagnosis",
+        "price": "AED 99",
+        "features": [
+          "Site inspection",
+          "Written estimate"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Standard Repair",
+        "price": "From AED 250",
+        "features": [
+          "Repair scope review",
+          "Refrigerant if required"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of emergency AC repair?",
+    "quote": [
+      {
+        "title": "Urgent AC repair",
+        "text": "Ask for the call-out fee and the separate cost of fault diagnosis. If the AC is not cooling, request a parts estimate before authorising a repair."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for emergency AC repair. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Emergency AC Repair in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "new-ac-installation": {
+    "title": "AC Installation in Dubai",
+    "seoTitle": "AC Installation in Dubai | Home Rescue",
+    "description": "AC Installation in Dubai. Can a new split AC use the old pipework? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Can a new split AC use the old pipework? The installer needs to check pipe size, condition and compatibility with the new equipment before pricing a replacement.",
+    "image": "/images/services/subs/ac-installation.jpg",
+    "fallback": "/images/services/service-ac.jpg",
+    "specs": [
+      "Materials",
+      "Unit & parts",
+      "Expertise",
+      "AC Maintenance"
+    ],
+    "detail": {
+      "scopeTitle": "AC Installation · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review room dimensions and existing connections."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Compare capacity, outdoor clearance and drainage."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review commissioning record and drainage. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Split AC replacement",
+          "text": "For split AC replacement, send photos of the area and details of room dimensions and existing connections. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Compare capacity, outdoor clearance and drainage. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Removal of the old equipment. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Coordinate plant access and any shared cooling shutdown with facilities management."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review room dimensions and existing connections.",
+        "Compare capacity, outdoor clearance and drainage.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review commissioning record and drainage."
+      ],
+      "handover": "Review commissioning record and drainage. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the new AC unit?",
+          "text": "Start with room dimensions and existing connections. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Compare capacity, outdoor clearance and drainage. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover removal of the old equipment?",
+          "text": "Only if listed in writing. Ask for a separate line for removal of the old equipment before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Coordinate plant access and any shared cooling shutdown with facilities management."
+        },
+        {
+          "title": "How do I compare quotes for AC installation in Dubai?",
+          "text": "Use the same scope for every estimate. Check whether the installation price covers removal, the required copper pipe length, brackets and commissioning. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review commissioning record and drainage. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "AC Ducting Work",
+          "path": "/services/ac-ducting"
+        },
+        {
+          "label": "Emergency AC Repair",
+          "path": "/services/emergency-ac-repair"
+        },
+        {
+          "label": "Explore AC Maintenance →",
+          "path": "/services/ac-maintenance"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Diagnosis",
+        "price": "AED 99",
+        "features": [
+          "Site inspection",
+          "Written estimate"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Split AC",
+        "price": "AED 450",
+        "features": [
+          "Mounting",
+          "Gas Charge",
+          "Testing"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of AC installation?",
+    "quote": [
+      {
+        "title": "Split AC installation charges",
+        "text": "Check whether the installation price covers removal, the required copper pipe length, brackets and commissioning. A longer connection route can change the total."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for AC installation. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for New AC Installation in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "ac-ducting": {
+    "title": "AC Duct Installation in Dubai",
+    "seoTitle": "AC Duct Installation in Dubai | Home Rescue",
+    "description": "AC Duct Installation in Dubai. Can damaged ductwork be replaced without opening every ceiling? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Can damaged ductwork be replaced without opening every ceiling? An inspection of access panels and duct routes helps identify which sections can be reached and where reinstatement may be needed.",
+    "image": "/images/services/subs/ac-ducting.jpg",
+    "fallback": "/images/services/service-ac.jpg",
+    "specs": [
+      "Materials",
+      "Unit & parts",
+      "Expertise",
+      "AC Maintenance"
+    ],
+    "detail": {
+      "scopeTitle": "AC Duct Installation · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review ceiling void and grille locations."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Agree insulation and routes around obstructions."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review airflow at the outlets. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "AC duct replacement",
+          "text": "For AC duct replacement, send photos of the area and details of ceiling void and grille locations. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Agree insulation and routes around obstructions. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Ceiling reinstatement. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Coordinate plant access and any shared cooling shutdown with facilities management."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review ceiling void and grille locations.",
+        "Agree insulation and routes around obstructions.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review airflow at the outlets."
+      ],
+      "handover": "Review airflow at the outlets. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the duct route?",
+          "text": "Start with ceiling void and grille locations. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Agree insulation and routes around obstructions. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover ceiling reinstatement?",
+          "text": "Only if listed in writing. Ask for a separate line for ceiling reinstatement before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Coordinate plant access and any shared cooling shutdown with facilities management."
+        },
+        {
+          "title": "How do I compare quotes for AC duct installation in Dubai?",
+          "text": "Use the same scope for every estimate. Ask for duct lengths, insulation, access panels and grille quantities. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review airflow at the outlets. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Central AC Services",
+          "path": "/services/central-ac"
+        },
+        {
+          "label": "New AC Installation",
+          "path": "/services/new-ac-installation"
+        },
+        {
+          "label": "Explore AC Maintenance →",
+          "path": "/services/ac-maintenance"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Diagnosis",
+        "price": "AED 99",
+        "features": [
+          "Site inspection",
+          "Written estimate"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Standard",
+        "price": "From AED 1500",
+        "features": [
+          "Airflow Design",
+          "Scope confirmation"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of AC duct installation?",
+    "quote": [
+      {
+        "title": "AC duct work",
+        "text": "Ask for duct lengths, insulation, access panels and grille quantities. Confirm whether the cost includes reopening and closing the ceiling."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for AC duct installation. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for AC Ducting Work in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "central-ac": {
+    "title": "Central AC Repair in Dubai",
+    "seoTitle": "Central AC Repair in Dubai | Home Rescue",
+    "description": "Central AC Repair in Dubai. Why is one room warmer than the others? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Why is one room warmer than the others? Compare the affected rooms and note any change in airflow. This helps narrow the inspection to a zone, control or shared cooling issue.",
+    "image": "/images/services/service-ac.jpg",
+    "fallback": "/images/services/service-ac.jpg",
+    "specs": [
+      "Materials",
+      "Unit & parts",
+      "Expertise",
+      "AC Maintenance"
+    ],
+    "detail": {
+      "scopeTitle": "Central AC Repair · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review plant access and affected zones."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Compare thermostat readings with airflow."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review response in each affected zone. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Central AC maintenance",
+          "text": "For central AC maintenance, send photos of the area and details of plant access and affected zones. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Compare thermostat readings with airflow. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Building plant repairs. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Coordinate plant access and any shared cooling shutdown with facilities management."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review plant access and affected zones.",
+        "Compare thermostat readings with airflow.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review response in each affected zone."
+      ],
+      "handover": "Review response in each affected zone. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the central cooling zones?",
+          "text": "Start with plant access and affected zones. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Compare thermostat readings with airflow. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover building plant repairs?",
+          "text": "Only if listed in writing. Ask for a separate line for building plant repairs before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Coordinate plant access and any shared cooling shutdown with facilities management."
+        },
+        {
+          "title": "Which zones or rooms need a central AC check?",
+          "text": "A single-zone fault may need a different visit from a whole-villa cooling problem. Identify which rooms and controls need testing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review response in each affected zone. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "AC Gas Refilling",
+          "path": "/services/ac-gas-refilling"
+        },
+        {
+          "label": "AC Ducting Work",
+          "path": "/services/ac-ducting"
+        },
+        {
+          "label": "Explore AC Maintenance →",
+          "path": "/services/ac-maintenance"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Diagnosis",
+        "price": "AED 99",
+        "features": [
+          "Site inspection",
+          "Written estimate"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Standard",
+        "price": "From AED 500",
+        "features": [
+          "Chiller Water Check",
+          "Actuator Fix"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of central AC repair?",
+    "quote": [
+      {
+        "title": "Central AC troubleshooting",
+        "text": "A single-zone fault may need a different visit from a whole-villa cooling problem. Ask for an itemised estimate for your property, including materials, labour and any access charges."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for central AC repair. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Central AC Services in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "ac-gas-refilling": {
+    "title": "AC Gas Refill in Dubai",
+    "seoTitle": "AC Gas Refill in Dubai | Home Rescue",
+    "description": "AC Gas Refill in Dubai. Does weak cooling mean my AC needs gas? Check what the visit covers and ask Home Rescue for an itemised estimate.",
+    "intro": "Does weak cooling mean my AC needs gas? Cooling loss alone does not establish a low charge. Ask for fault diagnosis and leak checks before agreeing to a refrigerant refill.",
+    "image": "/images/services/subs/ac-gas.jpg",
+    "fallback": "/images/services/service-ac.jpg",
+    "specs": [
+      "Materials",
+      "Unit & parts",
+      "Expertise",
+      "AC Maintenance"
+    ],
+    "detail": {
+      "scopeTitle": "AC Gas Refill · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review equipment label and prior recharge history."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Request a leak assessment before considering recharge."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review documented findings and cooling response. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "AC refrigerant leak detection",
+          "text": "For AC refrigerant leak detection, send photos of the area and details of equipment label and prior recharge history. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Request a leak assessment before considering recharge. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Leak repairs. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Coordinate plant access and any shared cooling shutdown with facilities management."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review equipment label and prior recharge history.",
+        "Request a leak assessment before considering recharge.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review documented findings and cooling response."
+      ],
+      "handover": "Review documented findings and cooling response. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the refrigerant loss?",
+          "text": "Start with equipment label and prior recharge history. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Request a leak assessment before considering recharge. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover leak repairs?",
+          "text": "Only if listed in writing. Ask for a separate line for leak repairs before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Coordinate plant access and any shared cooling shutdown with facilities management."
+        },
+        {
+          "title": "How do I compare quotes for AC gas refilling in Dubai?",
+          "text": "Use the same scope for every estimate. Ask how the refrigerant type and quantity will be recorded. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review documented findings and cooling response. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "AC Filter Replacement",
+          "path": "/services/ac-filter-replacement"
+        },
+        {
+          "label": "Central AC Services",
+          "path": "/services/central-ac"
+        },
+        {
+          "label": "Explore AC Maintenance →",
+          "path": "/services/ac-maintenance"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Diagnosis",
+        "price": "AED 99",
+        "features": [
+          "Site inspection",
+          "Written estimate"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Standard Service",
+        "price": "From AED 250",
+        "features": [
+          "Agree work in writing",
+          "Scope confirmation"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of AC gas refill?",
+    "quote": [
+      {
+        "title": "AC gas refill price",
+        "text": "Ask how the refrigerant type and quantity will be recorded. Compare the leak check, any approved repair and the recharge as separate items."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for AC gas refill. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for AC Gas Refilling in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "ac-filter-replacement": {
+    "title": "AC Filter Replacement in Dubai",
+    "seoTitle": "AC Filter Replacement in Dubai | Home Rescue",
+    "description": "AC Filter Replacement in Dubai. Should my AC filter be washed or replaced? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Should my AC filter be washed or replaced? Check the unit model and filter specification. Some units use reusable mesh while others require a matching replacement element.",
+    "image": "/images/services/subs/ac-filter.jpg",
+    "fallback": "/images/services/service-ac.jpg",
+    "specs": [
+      "Materials",
+      "Unit & parts",
+      "Expertise",
+      "AC Maintenance"
+    ],
+    "detail": {
+      "scopeTitle": "AC Filter Replacement · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review model number and filter size."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Distinguish washable filters from replacement elements."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review filter fit and next inspection guidance. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Air conditioner filter cleaning",
+          "text": "For air conditioner filter cleaning, send photos of the area and details of model number and filter size. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Distinguish washable filters from replacement elements. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Coil cleaning. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Coordinate plant access and any shared cooling shutdown with facilities management."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review model number and filter size.",
+        "Distinguish washable filters from replacement elements.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review filter fit and next inspection guidance."
+      ],
+      "handover": "Review filter fit and next inspection guidance. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the AC filters?",
+          "text": "Start with model number and filter size. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Distinguish washable filters from replacement elements. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover coil cleaning?",
+          "text": "Only if listed in writing. Ask for a separate line for coil cleaning before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Coordinate plant access and any shared cooling shutdown with facilities management."
+        },
+        {
+          "title": "How do I compare quotes for AC filter replacement in Dubai?",
+          "text": "Use the same scope for every estimate. Confirm the model and number of filters. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review filter fit and next inspection guidance. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Duct AC Install",
+          "path": "/services/duct-type-ac-install"
+        },
+        {
+          "label": "AC Gas Refilling",
+          "path": "/services/ac-gas-refilling"
+        },
+        {
+          "label": "Explore AC Maintenance →",
+          "path": "/services/ac-maintenance"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Diagnosis",
+        "price": "AED 99",
+        "features": [
+          "Site inspection",
+          "Written estimate"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Standard Service",
+        "price": "From AED 250",
+        "features": [
+          "Agree work in writing",
+          "Scope confirmation"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of AC filter replacement?",
+    "quote": [
+      {
+        "title": "AC filter change",
+        "text": "Confirm the model and number of filters. Ask whether the existing element can be cleaned before ordering a replacement."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for AC filter replacement. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for AC Filter Replacement in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "duct-type-ac-install": {
+    "title": "Ducted AC Installation in Dubai",
+    "seoTitle": "Ducted AC Installation in Dubai | Home Rescue",
+    "description": "Ducted AC Installation in Dubai. How much ceiling space does a ducted AC need? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "How much ceiling space does a ducted AC need? The selected unit, ducts, drain route and service access determine the required clearance. Review the ceiling section before finalising the layout.",
+    "image": "/images/services/subs/duct-ac-install.jpg",
+    "fallback": "/images/services/service-ac.jpg",
+    "specs": [
+      "Materials",
+      "Unit & parts",
+      "Expertise",
+      "AC Maintenance"
+    ],
+    "detail": {
+      "scopeTitle": "Ducted AC Installation · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review ceiling clearance and room load details."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Coordinate duct connections and service openings."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review airflow and commissioning notes. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Concealed split AC",
+          "text": "Ask how future filter access and servicing will work if the unit sits above a finished ceiling."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Coordinate duct connections and service openings. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "New ceiling finishes. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Coordinate plant access and any shared cooling shutdown with facilities management."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review ceiling clearance and room load details.",
+        "Coordinate duct connections and service openings.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review airflow and commissioning notes."
+      ],
+      "handover": "Review airflow and commissioning notes. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the ducted AC?",
+          "text": "Start with ceiling clearance and room load details. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Coordinate duct connections and service openings. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover new ceiling finishes?",
+          "text": "Only if listed in writing. Ask for a separate line for new ceiling finishes before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Coordinate plant access and any shared cooling shutdown with facilities management."
+        },
+        {
+          "title": "How do I compare quotes for ducted AC installation in Dubai?",
+          "text": "Use the same scope for every estimate. Separate the concealed unit from duct modifications, condensate drainage and access panels. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review airflow and commissioning notes. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Chilled Water AC",
+          "path": "/services/chilled-water-ac"
+        },
+        {
+          "label": "AC Filter Replacement",
+          "path": "/services/ac-filter-replacement"
+        },
+        {
+          "label": "Explore AC Maintenance →",
+          "path": "/services/ac-maintenance"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Diagnosis",
+        "price": "AED 99",
+        "features": [
+          "Site inspection",
+          "Written estimate"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Standard Service",
+        "price": "From AED 250",
+        "features": [
+          "Agree work in writing",
+          "Scope confirmation"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of ducted AC installation?",
+    "quote": [
+      {
+        "title": "Concealed AC installation",
+        "text": "Separate the concealed unit from duct modifications, condensate drainage and access panels. Include testing before the ceiling is closed."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for ducted AC installation. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Duct AC Install in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "chilled-water-ac": {
+    "title": "Chilled Water AC Service in Dubai",
+    "seoTitle": "Chilled Water AC Service in Dubai | Home Rescue",
+    "description": "Chilled Water AC Service in Dubai. Who handles a fan coil fault in a district-cooled apartment? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Who handles a fan coil fault in a district-cooled apartment? Check the building maintenance boundary. The in-unit fan coil and shared chilled water supply may fall under different teams.",
+    "image": "/images/services/subs/chilled-water-ac.jpg",
+    "fallback": "/images/services/service-ac.jpg",
+    "specs": [
+      "Materials",
+      "Unit & parts",
+      "Expertise",
+      "AC Maintenance"
+    ],
+    "detail": {
+      "scopeTitle": "Chilled Water AC Service · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review building access and unit location."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Coordinate isolation requirements with facilities management."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review temperature response and drainage. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "FCU maintenance",
+          "text": "Check whether the visit covers the filter, drain tray, coil and controls, and whether the building team needs to attend."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Coordinate isolation requirements with facilities management. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Central plant work. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Coordinate plant access and any shared cooling shutdown with facilities management."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review building access and unit location.",
+        "Coordinate isolation requirements with facilities management.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review temperature response and drainage."
+      ],
+      "handover": "Review temperature response and drainage. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the chilled water fan coil?",
+          "text": "Start with building access and unit location. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Coordinate isolation requirements with facilities management. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover central plant work?",
+          "text": "Only if listed in writing. Ask for a separate line for central plant work before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Coordinate plant access and any shared cooling shutdown with facilities management."
+        },
+        {
+          "title": "How do I compare quotes for chilled water AC service in Dubai?",
+          "text": "Use the same scope for every estimate. Confirm the number of FCUs and which components the visit covers. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review temperature response and drainage. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "AC Annual Contracts",
+          "path": "/services/ac-contracts"
+        },
+        {
+          "label": "Duct AC Install",
+          "path": "/services/duct-type-ac-install"
+        },
+        {
+          "label": "Explore AC Maintenance →",
+          "path": "/services/ac-maintenance"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Diagnosis",
+        "price": "AED 99",
+        "features": [
+          "Site inspection",
+          "Written estimate"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Standard Service",
+        "price": "From AED 250",
+        "features": [
+          "Agree work in writing",
+          "Scope confirmation"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of chilled water AC service?",
+    "quote": [
+      {
+        "title": "Fan coil maintenance",
+        "text": "Confirm the number of FCUs and which components the visit covers. Building coordination and inaccessible drain trays can affect labour."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for chilled water AC service. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Chilled Water AC in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "ac-contracts": {
+    "title": "Annual AC Maintenance Contracts in Dubai",
+    "seoTitle": "Annual AC Maintenance Contracts in Dubai | Home Rescue",
+    "description": "Annual AC Maintenance Contracts in Dubai. Does an AC maintenance contract cover spare parts? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Does an AC maintenance contract cover spare parts? Check the unit list, scheduled visits, call-out terms and parts exclusions. Compare contracts on the same equipment inventory.",
+    "image": "/images/services/subs/ac-contracts.jpg",
+    "fallback": "/images/services/service-ac.jpg",
+    "specs": [
+      "Materials",
+      "Unit & parts",
+      "Expertise",
+      "AC Maintenance"
+    ],
+    "detail": {
+      "scopeTitle": "Annual AC Maintenance Contracts · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review unit inventory and service history."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Agree visit frequency and covered components."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review visit reports and follow-up actions. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "AC AMC",
+          "text": "For AC AMC, send photos of the area and details of unit inventory and service history. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Agree visit frequency and covered components. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Emergency parts. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Coordinate plant access and any shared cooling shutdown with facilities management."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review unit inventory and service history.",
+        "Agree visit frequency and covered components.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review visit reports and follow-up actions."
+      ],
+      "handover": "Review visit reports and follow-up actions. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the AC maintenance visits?",
+          "text": "Start with unit inventory and service history. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Agree visit frequency and covered components. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover emergency parts?",
+          "text": "Only if listed in writing. Ask for a separate line for emergency parts before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Coordinate plant access and any shared cooling shutdown with facilities management."
+        },
+        {
+          "title": "How do I compare quotes for annual AC maintenance contracts in Dubai?",
+          "text": "Use the same scope for every estimate. Calculate the annual cost per unit using the same visit frequency. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review visit reports and follow-up actions. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "AC Cleaning Services Dubai",
+          "path": "/services/ac-cleaning"
+        },
+        {
+          "label": "Chilled Water AC",
+          "path": "/services/chilled-water-ac"
+        },
+        {
+          "label": "Explore AC Maintenance →",
+          "path": "/services/ac-maintenance"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Equipment inventory",
+          "Access requirements"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Project quote",
+        "price": "On request",
+        "features": [
+          "Annual visit schedule",
+          "Itemised AED estimate"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": true,
+    "quoteTitle": "What affects the cost of annual AC maintenance contracts?",
+    "quote": [
+      {
+        "title": "AC annual maintenance contract",
+        "text": "Calculate the annual cost per unit using the same visit frequency. Check spare parts, breakdown attendance and coil cleaning exclusions."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for annual AC maintenance contracts. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for AC Annual Contracts in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "ac-cleaning": {
+    "title": "AC Cleaning Services in Dubai",
+    "seoTitle": "AC Cleaning Services in Dubai | Home Rescue",
+    "description": "AC Cleaning Services in Dubai. Does AC cleaning include the ducts? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Does AC cleaning include the ducts? Confirm filters, coils, drain trays and ducts individually. Unit cleaning and duct cleaning involve different access and equipment.",
+    "image": "/images/services/subs/emergency-ac-repair.jpg",
+    "fallback": "/images/services/service-ac.jpg",
+    "specs": [
+      "Materials",
+      "Unit & parts",
+      "Expertise",
+      "AC Maintenance"
+    ],
+    "detail": {
+      "scopeTitle": "AC Cleaning Services · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review unit type and component access."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Agree which filters, coils and trays are included."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review airflow and drainage observations. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Split AC cleaning",
+          "text": "For split AC cleaning, send photos of the area and details of unit type and component access. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Agree which filters, coils and trays are included. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Duct cleaning. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Coordinate plant access and any shared cooling shutdown with facilities management."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review unit type and component access.",
+        "Agree which filters, coils and trays are included.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review airflow and drainage observations."
+      ],
+      "handover": "Review airflow and drainage observations. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the AC cleaning?",
+          "text": "Start with unit type and component access. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Agree which filters, coils and trays are included. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover duct cleaning?",
+          "text": "Only if listed in writing. Ask for a separate line for duct cleaning before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Coordinate plant access and any shared cooling shutdown with facilities management."
+        },
+        {
+          "title": "How do I compare quotes for AC cleaning services in Dubai?",
+          "text": "Use the same scope for every estimate. Compare split AC cleaning per indoor unit. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review airflow and drainage observations. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "AC Cleaning Services Dubai",
+          "path": "/services/ac-cleaning-dubai"
+        },
+        {
+          "label": "AC Annual Contracts",
+          "path": "/services/ac-contracts"
+        },
+        {
+          "label": "Explore AC Maintenance →",
+          "path": "/services/ac-maintenance"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Split AC Cleaning",
+        "price": "AED 150",
+        "features": [
+          "Filters & Blower Wash",
+          "Coil Foam Spray",
+          "Drain Flushing",
+          "Airflow Inspection"
+        ],
+        "featured": false
+      },
+      {
+        "name": "AC Deep Cleaning",
+        "price": "AED 250",
+        "features": [
+          "Full Disassembly",
+          "High-Pressure Coil Wash",
+          "Antibacterial Sanitization",
+          "Gas & Temp Split Test"
+        ],
+        "featured": true
+      },
+      {
+        "name": "Duct & Central AC",
+        "price": "From AED 350",
+        "features": [
+          "Duct Sanitization",
+          "Motor Inspection",
+          "Strainer Clean",
+          "Villa Multi-Unit Bundle"
+        ],
+        "featured": false
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of AC cleaning services?",
+    "quote": [
+      {
+        "title": "AC cleaning prices",
+        "text": "Compare split AC cleaning per indoor unit. Ask whether filters, blower, coil and drain flushing are covered before comparing prices."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for AC cleaning services. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for AC Cleaning Services Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "ac-cleaning-dubai": {
+    "title": "AC Deep Cleaning in Dubai",
+    "seoTitle": "AC Deep Cleaning in Dubai | Home Rescue",
+    "description": "AC Deep Cleaning in Dubai. How do I compare deep cleaning quotes for multiple AC units? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "How do I compare deep cleaning quotes for multiple AC units? List each unit type, location and accessible components. Compare cleaning scope, protection and reporting for the same inventory.",
+    "image": "/images/services/subs/emergency-ac-repair.jpg",
+    "fallback": "/images/services/service-ac.jpg",
+    "specs": [
+      "Materials",
+      "Unit & parts",
+      "Expertise",
+      "AC Maintenance"
+    ],
+    "detail": {
+      "scopeTitle": "AC Deep Cleaning · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review unit count and contamination concerns."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Confirm component access and furniture protection."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review cleaned areas and remaining restrictions. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Villa AC cleaning",
+          "text": "For villa AC cleaning, send photos of the area and details of unit count and contamination concerns. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Confirm component access and furniture protection. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Component replacement. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Coordinate plant access and any shared cooling shutdown with facilities management."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review unit count and contamination concerns.",
+        "Confirm component access and furniture protection.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review cleaned areas and remaining restrictions."
+      ],
+      "handover": "Review cleaned areas and remaining restrictions. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the deep AC cleaning?",
+          "text": "Start with unit count and contamination concerns. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Confirm component access and furniture protection. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover component replacement?",
+          "text": "Only if listed in writing. Ask for a separate line for component replacement before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Coordinate plant access and any shared cooling shutdown with facilities management."
+        },
+        {
+          "title": "How do I compare quotes for AC deep cleaning in Dubai?",
+          "text": "Use the same scope for every estimate. Whole-unit deep cleaning and duct cleaning have different scopes. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review cleaned areas and remaining restrictions. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Emergency AC Repair",
+          "path": "/services/emergency-ac-repair"
+        },
+        {
+          "label": "AC Cleaning Services Dubai",
+          "path": "/services/ac-cleaning"
+        },
+        {
+          "label": "Explore AC Maintenance →",
+          "path": "/services/ac-maintenance"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Split AC Cleaning",
+        "price": "AED 150",
+        "features": [
+          "Filters & Blower Wash",
+          "Coil Foam Spray",
+          "Drain Flushing",
+          "Airflow Inspection"
+        ],
+        "featured": false
+      },
+      {
+        "name": "AC Deep Cleaning",
+        "price": "AED 250",
+        "features": [
+          "Full Disassembly",
+          "High-Pressure Coil Wash",
+          "Antibacterial Sanitization",
+          "Gas & Temp Split Test"
+        ],
+        "featured": true
+      },
+      {
+        "name": "Duct & Central AC",
+        "price": "From AED 350",
+        "features": [
+          "Duct Sanitization",
+          "Motor Inspection",
+          "Strainer Clean",
+          "Villa Multi-Unit Bundle"
+        ],
+        "featured": false
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of AC deep cleaning?",
+    "quote": [
+      {
+        "title": "AC duct cleaning",
+        "text": "Whole-unit deep cleaning and duct cleaning have different scopes. Ask for the number of vents, duct access and cleaning method to be listed separately."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for AC deep cleaning. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for AC Cleaning Services Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "ac-maintenance": {
+    "title": "AC Repair & Maintenance in Dubai",
+    "seoTitle": "AC Repair Dubai | AC Maintenance & Service | Home Rescue",
+    "description": "AC Repair & Maintenance in Dubai. Do you need a repair, cleaning or an annual contract? Compare 11 services, check scope and request an AED estimate.",
+    "intro": "If your AC is running but the room stays warm, start with fault diagnosis. For routine AC service, list the units and components to clean. For an annual contract, compare visits and exclusions.",
+    "image": "/images/services/service-ac.jpg",
+    "fallback": "/images/services/service-ac.jpg",
+    "specs": [
+      "Services",
+      "11 options",
+      "Category",
+      "AC Maintenance"
+    ],
+    "directory": {
+      "title": "Do you need a repair, cleaning or an annual contract?",
+      "question": "Does servicing include refrigerant?",
+      "answer": "Ask for a separate assessment of cooling loss before approving a recharge. Check the parts and refrigerant terms on the estimate.",
+      "items": [
+        {
+          "label": "Emergency AC Repair →",
+          "path": "/services/emergency-ac-repair",
+          "image": "/images/services/subs/emergency-ac-repair.jpg"
+        },
+        {
+          "label": "AC Installation →",
+          "path": "/services/new-ac-installation",
+          "image": "/images/services/subs/ac-installation.jpg"
+        },
+        {
+          "label": "AC Duct Installation →",
+          "path": "/services/ac-ducting",
+          "image": "/images/services/subs/ac-ducting.jpg"
+        },
+        {
+          "label": "Central AC Repair →",
+          "path": "/services/central-ac",
+          "image": "/images/services/service-ac.jpg"
+        },
+        {
+          "label": "AC Gas Refilling →",
+          "path": "/services/ac-gas-refilling",
+          "image": "/images/services/subs/ac-gas.jpg"
+        },
+        {
+          "label": "AC Filter Replacement →",
+          "path": "/services/ac-filter-replacement",
+          "image": "/images/services/subs/ac-filter.jpg"
+        },
+        {
+          "label": "Ducted AC Installation →",
+          "path": "/services/duct-type-ac-install",
+          "image": "/images/services/subs/duct-ac-install.jpg"
+        },
+        {
+          "label": "Chilled Water AC Service →",
+          "path": "/services/chilled-water-ac",
+          "image": "/images/services/subs/chilled-water-ac.jpg"
+        },
+        {
+          "label": "Annual AC Maintenance Contracts →",
+          "path": "/services/ac-contracts",
+          "image": "/images/services/subs/ac-contracts.jpg"
+        },
+        {
+          "label": "AC Cleaning Services →",
+          "path": "/services/ac-cleaning",
+          "image": "/images/services/subs/emergency-ac-repair.jpg"
+        },
+        {
+          "label": "AC Deep Cleaning →",
+          "path": "/services/ac-cleaning-dubai",
+          "image": "/images/services/subs/emergency-ac-repair.jpg"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Diagnosis",
+        "price": "AED 99",
+        "features": [
+          "Site inspection",
+          "Written estimate"
+        ],
+        "featured": false
+      },
+      {
+        "name": "One-Time",
+        "price": "AED 150",
+        "features": [
+          "Deep Coil Wash",
+          "Gas Check",
+          "Drain Clear"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of AC repair & maintenance?",
+    "quote": [
+      {
+        "title": "AC service and maintenance",
+        "text": "Ask for an AC repair estimate by unit. Separate the call-out charge, replacement parts and labour from routine AC maintenance."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for AC repair & maintenance. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please confirm the price, scope, availability and VAT for AC Repair & Maintenance in Dubai.\nArea: \nProperty type: "
+  }
+}

@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { ShieldCheck, MapPin, CircleCheck, X, ExternalLink } from 'lucide-react';
 
-const VerifiedProjects = () => {
+const VerifiedProjects = ({ servicePage = false }: { servicePage?: boolean }) => {
   const [selectedImg, setSelectedImg] = useState<string | null>(null);
 
   const projects = [
@@ -66,14 +66,14 @@ const VerifiedProjects = () => {
             whileInView={{ opacity: 1, y: 0 }}
             className="text-4xl md:text-5xl font-serif font-bold text-brand-navy"
           >
-            Verified Corporate Projects
+            {servicePage ? 'Home Rescue Project Portfolio' : 'Verified Corporate Projects'}
           </motion.h2>
           <motion.p 
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             className="text-gray-500 text-lg max-w-2xl mx-auto"
           >
-            Official Purchase Orders from Dubai's most prestigious hotels confirming our premium service quality and reliability.
+            {servicePage ? 'Browse existing company projects. These documents relate to other Home Rescue work.' : "Official Purchase Orders from Dubai's most prestigious hotels confirming our premium service quality and reliability."}
           </motion.p>
         </div>
 

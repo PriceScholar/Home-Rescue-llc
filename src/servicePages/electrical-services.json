@@ -1,0 +1,1218 @@
+{
+  "electrical-contracting": {
+    "title": "Electrical Contracting Services in Dubai",
+    "seoTitle": "Electrical Contracting Services in Dubai | Home Rescue",
+    "description": "Electrical Contracting Services in Dubai. What should an electrical fit-out quote include? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "What should an electrical fit-out quote include? Request a point schedule, equipment specifications, test records and a clear division of responsibility for approvals and reinstatement.",
+    "image": "/images/services/subs/electrical-contracting.jpg",
+    "fallback": "/images/services/service-electrical.jpg",
+    "specs": [
+      "Materials",
+      "Equipment",
+      "Expertise",
+      "Electrical"
+    ],
+    "detail": {
+      "scopeTitle": "Electrical Contracting Services · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review drawings and approved load information."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Agree the work schedule and documentation."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review test records and completed scope. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Electrical fit-out",
+          "text": "For electrical fit-out, send photos of the area and details of drawings and approved load information. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Agree the work schedule and documentation. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Authority charges. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Check building requirements for qualified contractors, drawings and planned interruptions."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review drawings and approved load information.",
+        "Agree the work schedule and documentation.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review test records and completed scope."
+      ],
+      "handover": "Review test records and completed scope. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the electrical project?",
+          "text": "Start with drawings and approved load information. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Agree the work schedule and documentation. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover authority charges?",
+          "text": "Only if listed in writing. Ask for a separate line for authority charges before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Check building requirements for qualified contractors, drawings and planned interruptions."
+        },
+        {
+          "title": "How should I compare electrical contractors?",
+          "text": "Compare contractors against the same point schedule, distribution board scope and documentation requirements. Separate authority charges from labour."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review test records and completed scope. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Lighting Installation",
+          "path": "/services/interior-exterior-light"
+        },
+        {
+          "label": "DEWA Approvals",
+          "path": "/services/dewa"
+        },
+        {
+          "label": "Explore Electrical →",
+          "path": "/services/electrical-services"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Inspection",
+        "price": "AED 50",
+        "features": [
+          "On-site assessment",
+          "Written quote"
+        ],
+        "featured": false
+      },
+      {
+        "name": "DB Dressing",
+        "price": "AED 800",
+        "features": [
+          "Labeling",
+          "Ferruling",
+          "Load Balance"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of electrical contracting services?",
+    "quote": [
+      {
+        "title": "Electrical contracting company",
+        "text": "Compare contractors against the same point schedule, distribution board scope and documentation requirements. Ask for an itemised estimate for your property, including materials, labour and any access charges."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for electrical contracting services. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Electrical Contracting in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "interior-exterior-light": {
+    "title": "Indoor & Outdoor Lighting in Dubai",
+    "seoTitle": "Indoor & Outdoor Lighting in Dubai | Home Rescue",
+    "description": "Indoor & Outdoor Lighting in Dubai. Can I plan indoor and garden lights together? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Can I plan indoor and garden lights together? Map both areas by use and switching zone. Outdoor fittings need a separate review of exposure and mounting conditions.",
+    "image": "/images/services/subs/lighting.jpg",
+    "fallback": "/images/services/service-electrical.jpg",
+    "specs": [
+      "Materials",
+      "Equipment",
+      "Expertise",
+      "Electrical"
+    ],
+    "detail": {
+      "scopeTitle": "Indoor & Outdoor Lighting · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review indoor and outdoor fixture locations."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Separate indoor finishes from exposed fittings."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review switching and illumination by zone. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Home lighting installation",
+          "text": "For home lighting installation, send photos of the area and details of indoor and outdoor fixture locations. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Separate indoor finishes from exposed fittings. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "New circuits. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Check building requirements for qualified contractors, drawings and planned interruptions."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review indoor and outdoor fixture locations.",
+        "Separate indoor finishes from exposed fittings.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review switching and illumination by zone."
+      ],
+      "handover": "Review switching and illumination by zone. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the lighting layout?",
+          "text": "Start with indoor and outdoor fixture locations. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Separate indoor finishes from exposed fittings. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover new circuits?",
+          "text": "Only if listed in writing. Ask for a separate line for new circuits before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Check building requirements for qualified contractors, drawings and planned interruptions."
+        },
+        {
+          "title": "How do I compare quotes for indoor & outdoor lighting in Dubai?",
+          "text": "Use the same scope for every estimate. Count indoor fittings and exterior fittings separately. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review switching and illumination by zone. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Home Wiring",
+          "path": "/services/home-wiring"
+        },
+        {
+          "label": "Electrical Contracting",
+          "path": "/services/electrical-contracting"
+        },
+        {
+          "label": "Explore Electrical →",
+          "path": "/services/electrical-services"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Inspection",
+        "price": "AED 50",
+        "features": [
+          "On-site assessment",
+          "Written quote"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Standard",
+        "price": "From AED 350",
+        "features": [
+          "Ceiling Spots",
+          "Concealed LED"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of indoor & outdoor lighting?",
+    "quote": [
+      {
+        "title": "Light installation",
+        "text": "Count indoor fittings and exterior fittings separately. Access height, exposed areas and the need for new power points can change the estimate."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for indoor & outdoor lighting. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Lighting Installation in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "home-wiring": {
+    "title": "House Rewiring in Dubai",
+    "seoTitle": "House Rewiring in Dubai | Home Rescue",
+    "description": "House Rewiring in Dubai. Does one faulty circuit mean the whole villa needs rewiring? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Does one faulty circuit mean the whole villa needs rewiring? A qualified inspection can identify whether the fault is local. Ask for evidence supporting any recommendation for full rewiring.",
+    "image": "/images/services/subs/home-wiring.jpg",
+    "fallback": "/images/services/service-electrical.jpg",
+    "specs": [
+      "Materials",
+      "Equipment",
+      "Expertise",
+      "Electrical"
+    ],
+    "detail": {
+      "scopeTitle": "House Rewiring · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review room plan and circuit schedule."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Distinguish affected circuits from a full rewire."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review circuit identification and test records. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Electrical wiring replacement",
+          "text": "For electrical wiring replacement, send photos of the area and details of room plan and circuit schedule. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Distinguish affected circuits from a full rewire. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Wall repairs. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Check building requirements for qualified contractors, drawings and planned interruptions."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review room plan and circuit schedule.",
+        "Distinguish affected circuits from a full rewire.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review circuit identification and test records."
+      ],
+      "handover": "Review circuit identification and test records. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the home wiring?",
+          "text": "Start with room plan and circuit schedule. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Distinguish affected circuits from a full rewire. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover wall repairs?",
+          "text": "Only if listed in writing. Ask for a separate line for wall repairs before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Check building requirements for qualified contractors, drawings and planned interruptions."
+        },
+        {
+          "title": "How do I compare quotes for house rewiring in Dubai?",
+          "text": "Use the same scope for every estimate. Compare wiring by room and circuit. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review circuit identification and test records. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Circuit Breakers",
+          "path": "/services/circuit-breakers"
+        },
+        {
+          "label": "Lighting Installation",
+          "path": "/services/interior-exterior-light"
+        },
+        {
+          "label": "Explore Electrical →",
+          "path": "/services/electrical-services"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Inspection",
+        "price": "AED 50",
+        "features": [
+          "On-site assessment",
+          "Written quote"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Standard",
+        "price": "Custom Quote",
+        "features": [
+          "Full Conduit Check",
+          "New Wiring"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of house rewiring?",
+    "quote": [
+      {
+        "title": "House wiring",
+        "text": "Compare wiring by room and circuit. List new socket points, existing conduits and who will repair any openings after testing."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for house rewiring. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Home Wiring in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "circuit-breakers": {
+    "title": "Circuit Breaker Repair in Dubai",
+    "seoTitle": "Circuit Breaker Repair in Dubai | Home Rescue",
+    "description": "Circuit Breaker Repair in Dubai. Why does the breaker trip when the AC starts? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Why does the breaker trip when the AC starts? The fault may involve the appliance, wiring or protective device. Record when it happens for a qualified electrician to assess.",
+    "image": "/images/services/subs/circuit-breakers.jpg",
+    "fallback": "/images/services/service-electrical.jpg",
+    "specs": [
+      "Materials",
+      "Equipment",
+      "Expertise",
+      "Electrical"
+    ],
+    "detail": {
+      "scopeTitle": "Circuit Breaker Repair · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review trip history and equipment details."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Request qualified diagnosis before selecting a replacement."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review fault findings and test results. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "When a breaker keeps tripping",
+          "text": "Describe the appliance or room in use when the breaker trips. An electrician can use that history to plan fault finding."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Request qualified diagnosis before selecting a replacement. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Downstream wiring repairs. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Check building requirements for qualified contractors, drawings and planned interruptions."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review trip history and equipment details.",
+        "Request qualified diagnosis before selecting a replacement.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review fault findings and test results."
+      ],
+      "handover": "Review fault findings and test results. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the breaker fault?",
+          "text": "Start with trip history and equipment details. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Request qualified diagnosis before selecting a replacement. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover downstream wiring repairs?",
+          "text": "Only if listed in writing. Ask for a separate line for downstream wiring repairs before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Check building requirements for qualified contractors, drawings and planned interruptions."
+        },
+        {
+          "title": "How do I compare quotes for circuit breaker repair in Dubai?",
+          "text": "Use the same scope for every estimate. Ask for diagnosis and replacement to be priced separately. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review fault findings and test results. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Smart Home Solutions",
+          "path": "/services/smart-home-solutions"
+        },
+        {
+          "label": "Home Wiring",
+          "path": "/services/home-wiring"
+        },
+        {
+          "label": "Explore Electrical →",
+          "path": "/services/electrical-services"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Inspection",
+        "price": "AED 50",
+        "features": [
+          "On-site assessment",
+          "Written quote"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Fix Trip",
+        "price": "AED 150",
+        "features": [
+          "Isolation",
+          "Breaker Fix"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of circuit breaker repair?",
+    "quote": [
+      {
+        "title": "Electrical breaker fault",
+        "text": "Ask for diagnosis and replacement to be priced separately. A faulty appliance or wiring issue may require different work from replacing the breaker."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for circuit breaker repair. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Circuit Breakers in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "smart-home-solutions": {
+    "title": "Smart Home Installation in Dubai",
+    "seoTitle": "Smart Home Installation in Dubai | Home Rescue",
+    "description": "Smart Home Installation in Dubai. Can existing smart switches work with a new hub? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Can existing smart switches work with a new hub? Compare device models, communication protocols and app support before buying a controller or replacing switches.",
+    "image": "/images/services/subs/smart-home.jpg",
+    "fallback": "/images/services/service-electrical.jpg",
+    "specs": [
+      "Materials",
+      "Equipment",
+      "Expertise",
+      "Electrical"
+    ],
+    "detail": {
+      "scopeTitle": "Smart Home Installation · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review existing hub and device models."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Check ecosystem compatibility and scene preferences."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review device response and owner access. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Home automation",
+          "text": "For home automation, send photos of the area and details of existing hub and device models. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Check ecosystem compatibility and scene preferences. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Subscription fees. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Check building requirements for qualified contractors, drawings and planned interruptions."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review existing hub and device models.",
+        "Check ecosystem compatibility and scene preferences.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review device response and owner access."
+      ],
+      "handover": "Review device response and owner access. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the smart home controls?",
+          "text": "Start with existing hub and device models. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Check ecosystem compatibility and scene preferences. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover subscription fees?",
+          "text": "Only if listed in writing. Ask for a separate line for subscription fees before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Check building requirements for qualified contractors, drawings and planned interruptions."
+        },
+        {
+          "title": "How do I compare quotes for smart home installation in Dubai?",
+          "text": "Use the same scope for every estimate. Compare device count, hub compatibility, configuration and app handover. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review device response and owner access. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Chandelier Install",
+          "path": "/services/chandelier-install"
+        },
+        {
+          "label": "Circuit Breakers",
+          "path": "/services/circuit-breakers"
+        },
+        {
+          "label": "Explore Electrical →",
+          "path": "/services/electrical-services"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Inspection",
+        "price": "AED 50",
+        "features": [
+          "On-site assessment",
+          "Written quote"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Living Room App",
+        "price": "AED 800",
+        "features": [
+          "Smart Lights",
+          "AC Control"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of smart home installation?",
+    "quote": [
+      {
+        "title": "Smart home automation",
+        "text": "Compare device count, hub compatibility, configuration and app handover. Check any recurring software fees before choosing a system."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for smart home installation. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Smart Home Solutions in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "chandelier-install": {
+    "title": "Chandelier Fixing in Dubai",
+    "seoTitle": "Chandelier Fixing in Dubai | Home Rescue",
+    "description": "Chandelier Fixing in Dubai. Can an existing ceiling point support my chandelier? Check what the visit covers and ask Home Rescue for an itemised estimate.",
+    "intro": "Can an existing ceiling point support my chandelier? Share the fitting weight, ceiling construction and drop length. The mounting support needs confirmation independently of the electrical connection.",
+    "image": "/images/services/subs/chandelier.jpg",
+    "fallback": "/images/services/service-electrical.jpg",
+    "specs": [
+      "Materials",
+      "Equipment",
+      "Expertise",
+      "Electrical"
+    ],
+    "detail": {
+      "scopeTitle": "Chandelier Fixing · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review fixture weight and ceiling height."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Confirm support and access requirements."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review alignment and switching. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Chandelier fitting",
+          "text": "For chandelier fitting, send photos of the area and details of fixture weight and ceiling height. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Confirm support and access requirements. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Structural reinforcement. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Check building requirements for qualified contractors, drawings and planned interruptions."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review fixture weight and ceiling height.",
+        "Confirm support and access requirements.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review alignment and switching."
+      ],
+      "handover": "Review alignment and switching. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the chandelier?",
+          "text": "Start with fixture weight and ceiling height. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Confirm support and access requirements. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover structural reinforcement?",
+          "text": "Only if listed in writing. Ask for a separate line for structural reinforcement before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Check building requirements for qualified contractors, drawings and planned interruptions."
+        },
+        {
+          "title": "Can the new fixture use the existing mounting plate?",
+          "text": "For an existing ceiling point, send the weight, drop and mounting plate dimensions. Separate assembly and extra support from basic fitting."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review alignment and switching. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Office Electrical",
+          "path": "/services/office-electrical"
+        },
+        {
+          "label": "Smart Home Solutions",
+          "path": "/services/smart-home-solutions"
+        },
+        {
+          "label": "Explore Electrical →",
+          "path": "/services/electrical-services"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Inspection",
+        "price": "AED 50",
+        "features": [
+          "On-site assessment",
+          "Written quote"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Standard",
+        "price": "AED 250",
+        "features": [
+          "Assembly",
+          "Secure Mounting"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of chandelier fixing?",
+    "quote": [
+      {
+        "title": "Chandelier replacement",
+        "text": "For an existing ceiling point, send the weight, drop and mounting plate dimensions. Ask for an itemised estimate for your property, including materials, labour and any access charges."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for chandelier fixing. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Chandelier Install in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "office-electrical": {
+    "title": "Office Electrical Services in Dubai",
+    "seoTitle": "Office Electrical Services in Dubai | Home Rescue",
+    "description": "Office Electrical Services in Dubai. Can extra power points be added without moving every desk? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Can extra power points be added without moving every desk? Send a seating plan and proposed outlet positions. A site review can identify routing options and any required downtime.",
+    "image": "/images/services/subs/office-electrical.jpg",
+    "fallback": "/images/services/service-electrical.jpg",
+    "specs": [
+      "Materials",
+      "Equipment",
+      "Expertise",
+      "Electrical"
+    ],
+    "detail": {
+      "scopeTitle": "Office Electrical Services · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review desk plan and permitted downtime."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Phase work around business operations."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review outlet checks and handover notes. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Office socket installation",
+          "text": "Provide a plan showing existing sockets, new desk positions and the equipment each desk will serve."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Phase work around business operations. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "IT relocation. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Check building requirements for qualified contractors, drawings and planned interruptions."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review desk plan and permitted downtime.",
+        "Phase work around business operations.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review outlet checks and handover notes."
+      ],
+      "handover": "Review outlet checks and handover notes. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the office circuits?",
+          "text": "Start with desk plan and permitted downtime. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Phase work around business operations. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover IT relocation?",
+          "text": "Only if listed in writing. Ask for a separate line for IT relocation before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Check building requirements for qualified contractors, drawings and planned interruptions."
+        },
+        {
+          "title": "How do I compare quotes for office electrical services in Dubai?",
+          "text": "Use the same scope for every estimate. Compare the number of outlets, cable routes and agreed shutdown windows. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review outlet checks and handover notes. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "DEWA Approvals",
+          "path": "/services/dewa"
+        },
+        {
+          "label": "Chandelier Install",
+          "path": "/services/chandelier-install"
+        },
+        {
+          "label": "Explore Electrical →",
+          "path": "/services/electrical-services"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Inspection",
+        "price": "AED 50",
+        "features": [
+          "On-site assessment",
+          "Written quote"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Standard Service",
+        "price": "From AED 150",
+        "features": [
+          "Agree work in writing",
+          "Scope confirmation"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of office electrical services?",
+    "quote": [
+      {
+        "title": "Office power points",
+        "text": "Compare the number of outlets, cable routes and agreed shutdown windows. Include testing before desks return to use."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for office electrical services. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Office Electrical in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "dewa": {
+    "title": "DEWA Electrical Work Support in Dubai",
+    "seoTitle": "DEWA Electrical Work Support in Dubai | Home Rescue",
+    "description": "DEWA Electrical Work Support in Dubai. Who can submit my electrical application? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Who can submit my electrical application? Confirm the required activity and eligibility with DEWA before appointing anyone. Ask for documented credentials and separate authority fees.",
+    "image": "/images/services/subs/dewa.jpg",
+    "fallback": "/images/services/service-electrical.jpg",
+    "specs": [
+      "Materials",
+      "Equipment",
+      "Expertise",
+      "Electrical"
+    ],
+    "detail": {
+      "scopeTitle": "DEWA Electrical Work Support · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review property documents and requested activity."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Verify who may submit the application and which documents are needed."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review submission responsibilities and reference numbers. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Electrical approval requirements",
+          "text": "Confirm the eligible applicant and whether your proposed change requires an application. No approval or processing time is guaranteed."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Verify who may submit the application and which documents are needed. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Authority fees. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Check building requirements for qualified contractors, drawings and planned interruptions."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review property documents and requested activity.",
+        "Verify who may submit the application and which documents are needed.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review submission responsibilities and reference numbers."
+      ],
+      "handover": "Review submission responsibilities and reference numbers. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the DEWA-related enquiry?",
+          "text": "Start with property documents and requested activity. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Verify who may submit the application and which documents are needed. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover authority fees?",
+          "text": "Only if listed in writing. Ask for a separate line for authority fees before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Check building requirements for qualified contractors, drawings and planned interruptions."
+        },
+        {
+          "title": "How do I compare quotes for DEWA electrical work support in Dubai?",
+          "text": "Use the same scope for every estimate. Ask for a written split between document preparation, physical work and any official charges. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review submission responsibilities and reference numbers. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Electrical Contracting",
+          "path": "/services/electrical-contracting"
+        },
+        {
+          "label": "Office Electrical",
+          "path": "/services/office-electrical"
+        },
+        {
+          "label": "Explore Electrical →",
+          "path": "/services/electrical-services"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Inspection",
+        "price": "AED 50",
+        "features": [
+          "On-site assessment",
+          "Written quote"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Standard Service",
+        "price": "From AED 150",
+        "features": [
+          "Agree work in writing",
+          "Scope confirmation"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of DEWA electrical work support?",
+    "quote": [
+      {
+        "title": "DEWA approval",
+        "text": "Ask for a written split between document preparation, physical work and any official charges. Verify the applicant and credentials separately."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for DEWA electrical work support. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for DEWA Approvals in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "electrical-services": {
+    "title": "Electrical Services in Dubai",
+    "seoTitle": "Electrician in Dubai | Electrical Services | Home Rescue",
+    "description": "Electrical Services in Dubai. Do you need an electrician for a fault or a new installation? Compare 8 services, check scope and request an AED estimate.",
+    "intro": "For a tripping breaker, describe the affected rooms and when the fault began. For fit-outs, share drawings and a point schedule so wiring, lighting and testing can be priced separately.",
+    "image": "/images/services/service-electrical.jpg",
+    "fallback": "/images/services/service-electrical.jpg",
+    "specs": [
+      "Services",
+      "8 options",
+      "Category",
+      "Electrical"
+    ],
+    "directory": {
+      "title": "Do you need an electrician for a fault or a new installation?",
+      "question": "Can I supply my own fittings?",
+      "answer": "Share specifications before ordering. A qualified electrician should confirm compatibility and any required approvals.",
+      "items": [
+        {
+          "label": "Electrical Contracting Services →",
+          "path": "/services/electrical-contracting",
+          "image": "/images/services/subs/electrical-contracting.jpg"
+        },
+        {
+          "label": "Indoor & Outdoor Lighting →",
+          "path": "/services/interior-exterior-light",
+          "image": "/images/services/subs/lighting.jpg"
+        },
+        {
+          "label": "House Rewiring →",
+          "path": "/services/home-wiring",
+          "image": "/images/services/subs/home-wiring.jpg"
+        },
+        {
+          "label": "Circuit Breaker Repair →",
+          "path": "/services/circuit-breakers",
+          "image": "/images/services/subs/circuit-breakers.jpg"
+        },
+        {
+          "label": "Smart Home Installation →",
+          "path": "/services/smart-home-solutions",
+          "image": "/images/services/subs/smart-home.jpg"
+        },
+        {
+          "label": "Chandelier Mounting →",
+          "path": "/services/chandelier-install",
+          "image": "/images/services/subs/chandelier.jpg"
+        },
+        {
+          "label": "Office Electrical Services →",
+          "path": "/services/office-electrical",
+          "image": "/images/services/subs/office-electrical.jpg"
+        },
+        {
+          "label": "DEWA Electrical Work Support →",
+          "path": "/services/dewa",
+          "image": "/images/services/subs/dewa.jpg"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Inspection",
+        "price": "AED 50",
+        "features": [
+          "On-site assessment",
+          "Written quote"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Standard Service",
+        "price": "From AED 150",
+        "features": [
+          "Agree work in writing",
+          "Scope confirmation"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of electrical services?",
+    "quote": [
+      {
+        "title": "Electrical maintenance",
+        "text": "Compare labour, fittings, testing and any required documentation. Separate any external authority charges from the contractor’s fee."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for electrical services. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please confirm the price, scope, availability and VAT for Electrical Services in Dubai.\nArea: \nProperty type: "
+  }
+}

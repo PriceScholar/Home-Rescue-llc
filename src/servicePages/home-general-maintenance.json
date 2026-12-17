@@ -1,0 +1,1217 @@
+{
+  "preventive-maintenance": {
+    "title": "Preventive Maintenance Services in Dubai",
+    "seoTitle": "Preventive Maintenance Services in Dubai | Home Rescue",
+    "description": "Preventive Maintenance Services in Dubai. How often should a property be inspected? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "How often should a property be inspected? Build a schedule from the equipment inventory, usage and previous faults. List the checks and reporting expected at each visit.",
+    "image": "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=800&h=800&fit=crop",
+    "fallback": "/images/services/service-maintenance.webp",
+    "specs": [
+      "Materials",
+      "Parts & supply",
+      "Expertise",
+      "General Maintenance"
+    ],
+    "detail": {
+      "scopeTitle": "Preventive Maintenance Services · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review asset list and maintenance history."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Prioritise checks by condition and use."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review inspection notes and due dates. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Property maintenance plan",
+          "text": "For property maintenance plan, send photos of the area and details of asset list and maintenance history. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Prioritise checks by condition and use. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Corrective repairs. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Confirm tenant access and the owner’s spending limit for additional repairs."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review asset list and maintenance history.",
+        "Prioritise checks by condition and use.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review inspection notes and due dates."
+      ],
+      "handover": "Review inspection notes and due dates. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the planned inspections?",
+          "text": "Start with asset list and maintenance history. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Prioritise checks by condition and use. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover corrective repairs?",
+          "text": "Only if listed in writing. Ask for a separate line for corrective repairs before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Confirm tenant access and the owner’s spending limit for additional repairs."
+        },
+        {
+          "title": "Are call-outs included in an annual plan?",
+          "text": "Compare the asset list and visit frequency. Establish the difference between a scheduled inspection and chargeable corrective work."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review inspection notes and due dates. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Door/Window Repair",
+          "path": "/services/door-window-repair"
+        },
+        {
+          "label": "Property Upkeep",
+          "path": "/services/property-upkeep"
+        },
+        {
+          "label": "Explore General Maintenance →",
+          "path": "/services/home-general-maintenance"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Condition check",
+          "Access requirements"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Project quote",
+        "price": "On request",
+        "features": [
+          "Agreed repair list",
+          "Itemised AED estimate"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": true,
+    "quoteTitle": "What affects the cost of preventive maintenance services?",
+    "quote": [
+      {
+        "title": "Annual maintenance contract",
+        "text": "Compare the asset list and visit frequency. Ask for an itemised estimate for your property, including materials, labour and any access charges."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for preventive maintenance services. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Preventive Maintenance in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "door-window-repair": {
+    "title": "Door & Window Repair in Dubai",
+    "seoTitle": "Door & Window Repair in Dubai | Home Rescue",
+    "description": "Door & Window Repair in Dubai. Why is my balcony sliding door difficult to move? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Why is my balcony sliding door difficult to move? Roller wear, track damage and alignment can produce similar symptoms. Identify the frame type and affected panel before requesting parts.",
+    "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=800&fit=crop",
+    "fallback": "/images/services/service-maintenance.webp",
+    "specs": [
+      "Materials",
+      "Parts & supply",
+      "Expertise",
+      "General Maintenance"
+    ],
+    "detail": {
+      "scopeTitle": "Door & Window Repair · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review opening type and movement problem."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Compare alignment work with hardware replacement."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review movement and seal contact. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Sliding door repair",
+          "text": "For sliding door repair, send photos of the area and details of opening type and movement problem. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Compare alignment work with hardware replacement. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Glass replacement. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Confirm tenant access and the owner’s spending limit for additional repairs."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review opening type and movement problem.",
+        "Compare alignment work with hardware replacement.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review movement and seal contact."
+      ],
+      "handover": "Review movement and seal contact. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the door or window?",
+          "text": "Start with opening type and movement problem. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Compare alignment work with hardware replacement. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover glass replacement?",
+          "text": "Only if listed in writing. Ask for a separate line for glass replacement before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Confirm tenant access and the owner’s spending limit for additional repairs."
+        },
+        {
+          "title": "Is the problem with the glass, rollers or track?",
+          "text": "Confirm whether the estimate includes rollers, track adjustment and alignment. Glass, seals and frame replacement may be separate."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review movement and seal contact. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Minor Plumbing",
+          "path": "/services/minor-plumbing"
+        },
+        {
+          "label": "Preventive Maintenance",
+          "path": "/services/preventive-maintenance"
+        },
+        {
+          "label": "Explore General Maintenance →",
+          "path": "/services/home-general-maintenance"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Condition check",
+          "Access requirements"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Project quote",
+        "price": "On request",
+        "features": [
+          "Agreed repair list",
+          "Itemised AED estimate"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": true,
+    "quoteTitle": "What affects the cost of door & window repair?",
+    "quote": [
+      {
+        "title": "Sliding glass door repair",
+        "text": "Confirm whether the estimate includes rollers, track adjustment and alignment. Ask for an itemised estimate for your property, including materials, labour and any access charges."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for door & window repair. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Door/Window Repair in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "minor-plumbing": {
+    "title": "Minor Plumbing Repairs in Dubai",
+    "seoTitle": "Minor Plumbing Repairs in Dubai | Home Rescue",
+    "description": "Minor Plumbing Repairs in Dubai. Can I replace a tap cartridge instead of the whole mixer? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Can I replace a tap cartridge instead of the whole mixer? A matching cartridge may be available if the body is sound. Share the brand and a clear photo of the handle.",
+    "image": "/images/services/subs/sanitary.jpg",
+    "fallback": "/images/services/service-maintenance.webp",
+    "specs": [
+      "Materials",
+      "Parts & supply",
+      "Expertise",
+      "General Maintenance"
+    ],
+    "detail": {
+      "scopeTitle": "Minor Plumbing Repairs · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review fixture details and leak location."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Confirm whether a local component can be replaced."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review water flow and seals. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Dripping tap repair",
+          "text": "A short video of the leak and a photo of the mixer help identify whether to look for a cartridge, seal or complete fitting."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Confirm whether a local component can be replaced. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Concealed pipe repairs. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Confirm tenant access and the owner’s spending limit for additional repairs."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review fixture details and leak location.",
+        "Confirm whether a local component can be replaced.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review water flow and seals."
+      ],
+      "handover": "Review water flow and seals. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the minor plumbing fault?",
+          "text": "Start with fixture details and leak location. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Confirm whether a local component can be replaced. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover concealed pipe repairs?",
+          "text": "Only if listed in writing. Ask for a separate line for concealed pipe repairs before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Confirm tenant access and the owner’s spending limit for additional repairs."
+        },
+        {
+          "title": "How do I compare quotes for minor plumbing repairs in Dubai?",
+          "text": "Use the same scope for every estimate. Ask about the visit charge and the price of a compatible cartridge. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review water flow and seals. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Minor Electrical",
+          "path": "/services/minor-electrical"
+        },
+        {
+          "label": "Door/Window Repair",
+          "path": "/services/door-window-repair"
+        },
+        {
+          "label": "Explore General Maintenance →",
+          "path": "/services/home-general-maintenance"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Condition check",
+          "Access requirements"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Project quote",
+        "price": "On request",
+        "features": [
+          "Agreed repair list",
+          "Itemised AED estimate"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": true,
+    "quoteTitle": "What affects the cost of minor plumbing repairs?",
+    "quote": [
+      {
+        "title": "Leaking tap repair",
+        "text": "Ask about the visit charge and the price of a compatible cartridge. Compare with a new mixer if parts are unavailable."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for minor plumbing repairs. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Minor Plumbing in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "minor-electrical": {
+    "title": "Minor Electrical Repairs in Dubai",
+    "seoTitle": "Minor Electrical Repairs in Dubai | Home Rescue",
+    "description": "Minor Electrical Repairs in Dubai. Can several faulty sockets be checked together? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Can several faulty sockets be checked together? List the affected rooms and whether the issue began at the same time. A qualified electrician can assess shared causes.",
+    "image": "/images/services/subs/circuit-breakers.jpg",
+    "fallback": "/images/services/service-maintenance.webp",
+    "specs": [
+      "Materials",
+      "Parts & supply",
+      "Expertise",
+      "General Maintenance"
+    ],
+    "detail": {
+      "scopeTitle": "Minor Electrical Repairs · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review affected fitting and issue history."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Arrange a qualified assessment of the local fault."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review functional test and unresolved issues. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Socket and switch repair",
+          "text": "For socket and switch repair, send photos of the area and details of affected fitting and issue history. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Arrange a qualified assessment of the local fault. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "New circuits. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Confirm tenant access and the owner’s spending limit for additional repairs."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review affected fitting and issue history.",
+        "Arrange a qualified assessment of the local fault.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review functional test and unresolved issues."
+      ],
+      "handover": "Review functional test and unresolved issues. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the switch or socket?",
+          "text": "Start with affected fitting and issue history. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Arrange a qualified assessment of the local fault. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover new circuits?",
+          "text": "Only if listed in writing. Ask for a separate line for new circuits before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Confirm tenant access and the owner’s spending limit for additional repairs."
+        },
+        {
+          "title": "Does the quote separate parts and labour?",
+          "text": "List affected sockets and switches. Ask for fault finding and the cost of compatible replacement parts to be itemised separately."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review functional test and unresolved issues. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Wall Repair",
+          "path": "/services/wall-repair"
+        },
+        {
+          "label": "Minor Plumbing",
+          "path": "/services/minor-plumbing"
+        },
+        {
+          "label": "Explore General Maintenance →",
+          "path": "/services/home-general-maintenance"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Condition check",
+          "Access requirements"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Project quote",
+        "price": "On request",
+        "features": [
+          "Agreed repair list",
+          "Itemised AED estimate"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": true,
+    "quoteTitle": "What affects the cost of minor electrical repairs?",
+    "quote": [
+      {
+        "title": "Electrical repair",
+        "text": "List affected sockets and switches. Ask for an itemised estimate for your property, including materials, labour and any access charges."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for minor electrical repairs. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Minor Electrical in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "wall-repair": {
+    "title": "Wall Repair in Dubai",
+    "seoTitle": "Wall Repair in Dubai | Home Rescue",
+    "description": "Wall Repair in Dubai. Will old TV bracket holes disappear after patching? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Will old TV bracket holes disappear after patching? A level patch addresses the hole. Colour and sheen differences may still require repainting the full wall.",
+    "image": "/images/services/service-ceiling.jpg",
+    "fallback": "/images/services/service-maintenance.webp",
+    "specs": [
+      "Materials",
+      "Parts & supply",
+      "Expertise",
+      "General Maintenance"
+    ],
+    "detail": {
+      "scopeTitle": "Wall Repair · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review hole size and surface condition."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Agree repair depth and matching finish."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review patch flatness and colour difference. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Wall hole filling",
+          "text": "For wall hole filling, send photos of the area and details of hole size and surface condition. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Agree repair depth and matching finish. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Full wall repaint. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Confirm tenant access and the owner’s spending limit for additional repairs."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review hole size and surface condition.",
+        "Agree repair depth and matching finish.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review patch flatness and colour difference."
+      ],
+      "handover": "Review patch flatness and colour difference. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the wall damage?",
+          "text": "Start with hole size and surface condition. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Agree repair depth and matching finish. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover full wall repaint?",
+          "text": "Only if listed in writing. Ask for a separate line for full wall repaint before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Confirm tenant access and the owner’s spending limit for additional repairs."
+        },
+        {
+          "title": "How do I compare quotes for wall repair in Dubai?",
+          "text": "Use the same scope for every estimate. Give the crack length and describe any recurring movement. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review patch flatness and colour difference. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Silicone Sealant",
+          "path": "/services/silicone-sealant"
+        },
+        {
+          "label": "Minor Electrical",
+          "path": "/services/minor-electrical"
+        },
+        {
+          "label": "Explore General Maintenance →",
+          "path": "/services/home-general-maintenance"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Condition check",
+          "Access requirements"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Project quote",
+        "price": "On request",
+        "features": [
+          "Agreed repair list",
+          "Itemised AED estimate"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": true,
+    "quoteTitle": "What affects the cost of wall repair?",
+    "quote": [
+      {
+        "title": "Wall crack repair",
+        "text": "Give the crack length and describe any recurring movement. Structural assessment, plaster patching and wall painting have separate scopes."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for wall repair. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Wall Repair in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "silicone-sealant": {
+    "title": "Silicone Sealant Replacement in Dubai",
+    "seoTitle": "Silicone Sealant Replacement in Dubai | Home Rescue",
+    "description": "Silicone Sealant Replacement in Dubai. Why does shower silicone keep peeling? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Why does shower silicone keep peeling? Residue, moisture or movement can affect adhesion. Check joint condition and the underlying water source before resealing.",
+    "image": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=800&h=800&fit=crop",
+    "fallback": "/images/services/service-maintenance.webp",
+    "specs": [
+      "Materials",
+      "Parts & supply",
+      "Expertise",
+      "General Maintenance"
+    ],
+    "detail": {
+      "scopeTitle": "Silicone Sealant Replacement · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review joint length and moisture source."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Agree removal, preparation and suitable sealant."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review joint continuity and curing guidance. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Bathroom resealing",
+          "text": "Record which joints are affected and any previous repairs. Check when the shower can be used again after the new sealant is applied."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Agree removal, preparation and suitable sealant. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Waterproofing repairs. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Confirm tenant access and the owner’s spending limit for additional repairs."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review joint length and moisture source.",
+        "Agree removal, preparation and suitable sealant.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review joint continuity and curing guidance."
+      ],
+      "handover": "Review joint continuity and curing guidance. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the silicone joint?",
+          "text": "Start with joint length and moisture source. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Agree removal, preparation and suitable sealant. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover waterproofing repairs?",
+          "text": "Only if listed in writing. Ask for a separate line for waterproofing repairs before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Confirm tenant access and the owner’s spending limit for additional repairs."
+        },
+        {
+          "title": "How do I compare quotes for silicone sealant replacement in Dubai?",
+          "text": "Use the same scope for every estimate. Compare joint length, old sealant removal, drying time and the proposed sealant. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review joint continuity and curing guidance. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Fixture Replacement",
+          "path": "/services/fixture-replacement"
+        },
+        {
+          "label": "Wall Repair",
+          "path": "/services/wall-repair"
+        },
+        {
+          "label": "Explore General Maintenance →",
+          "path": "/services/home-general-maintenance"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Condition check",
+          "Access requirements"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Project quote",
+        "price": "On request",
+        "features": [
+          "Agreed repair list",
+          "Itemised AED estimate"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": true,
+    "quoteTitle": "What affects the cost of silicone sealant replacement?",
+    "quote": [
+      {
+        "title": "Shower resealing",
+        "text": "Compare joint length, old sealant removal, drying time and the proposed sealant. Include the shower screen edges if needed."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for silicone sealant replacement. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Silicone Sealant in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "fixture-replacement": {
+    "title": "Fixture Replacement in Dubai",
+    "seoTitle": "Fixture Replacement in Dubai | Home Rescue",
+    "description": "Fixture Replacement in Dubai. What counts as a like-for-like replacement? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "What counts as a like-for-like replacement? Compare mounting points, dimensions and connections. Different sizes can require adapters, extra drilling or surface repairs.",
+    "image": "/images/services/subs/bathroom-plumbing.jpg",
+    "fallback": "/images/services/service-maintenance.webp",
+    "specs": [
+      "Materials",
+      "Parts & supply",
+      "Expertise",
+      "General Maintenance"
+    ],
+    "detail": {
+      "scopeTitle": "Fixture Replacement · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review old and new fitting dimensions."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Check connection and mounting compatibility."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review fit and operation. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Home fitting replacement",
+          "text": "Send the old and new fixing distances. A compatible replacement may avoid extra holes in a finished wall."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Check connection and mounting compatibility. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Adapting utilities. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Confirm tenant access and the owner’s spending limit for additional repairs."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review old and new fitting dimensions.",
+        "Check connection and mounting compatibility.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review fit and operation."
+      ],
+      "handover": "Review fit and operation. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the replacement fixture?",
+          "text": "Start with old and new fitting dimensions. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Check connection and mounting compatibility. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover adapting utilities?",
+          "text": "Only if listed in writing. Ask for a separate line for adapting utilities before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Confirm tenant access and the owner’s spending limit for additional repairs."
+        },
+        {
+          "title": "How do I compare quotes for fixture replacement in Dubai?",
+          "text": "Use the same scope for every estimate. When replacing a towel rail or mirror, compare old and new fixing positions. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review fit and operation. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Property Upkeep",
+          "path": "/services/property-upkeep"
+        },
+        {
+          "label": "Silicone Sealant",
+          "path": "/services/silicone-sealant"
+        },
+        {
+          "label": "Explore General Maintenance →",
+          "path": "/services/home-general-maintenance"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Condition check",
+          "Access requirements"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Project quote",
+        "price": "On request",
+        "features": [
+          "Agreed repair list",
+          "Itemised AED estimate"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": true,
+    "quoteTitle": "What affects the cost of fixture replacement?",
+    "quote": [
+      {
+        "title": "Bathroom fitting replacement",
+        "text": "When replacing a towel rail or mirror, compare old and new fixing positions. Include filling unused holes in the estimate."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for fixture replacement. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Fixture Replacement in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "property-upkeep": {
+    "title": "Property Maintenance in Dubai",
+    "seoTitle": "Property Maintenance in Dubai | Home Rescue",
+    "description": "Property Maintenance in Dubai. Can I combine repairs before a tenant moves in? Check what the visit covers and ask Home Rescue for an itemised estimate.",
+    "intro": "Can I combine repairs before a tenant moves in? Prepare a room-by-room snag list with photos and a handover date. Mark which items need owner approval before ordering parts.",
+    "image": "https://images.unsplash.com/photo-1572883454114-1cf0031ede2a?w=800&h=800&fit=crop",
+    "fallback": "/images/services/service-maintenance.webp",
+    "specs": [
+      "Materials",
+      "Parts & supply",
+      "Expertise",
+      "General Maintenance"
+    ],
+    "detail": {
+      "scopeTitle": "Property Maintenance · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review room inventory and handover date."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Prioritise defects and agree visit frequency."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review itemised completion list. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Move-in maintenance",
+          "text": "For move-in maintenance, send photos of the area and details of room inventory and handover date. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Prioritise defects and agree visit frequency. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Major repairs. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Confirm tenant access and the owner’s spending limit for additional repairs."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review room inventory and handover date.",
+        "Prioritise defects and agree visit frequency.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review itemised completion list."
+      ],
+      "handover": "Review itemised completion list. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the property upkeep?",
+          "text": "Start with room inventory and handover date. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Prioritise defects and agree visit frequency. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover major repairs?",
+          "text": "Only if listed in writing. Ask for a separate line for major repairs before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Confirm tenant access and the owner’s spending limit for additional repairs."
+        },
+        {
+          "title": "How do I compare quotes for property upkeep in Dubai?",
+          "text": "Use the same scope for every estimate. Group repairs by room and mark the priority items for handover. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review itemised completion list. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Preventive Maintenance",
+          "path": "/services/preventive-maintenance"
+        },
+        {
+          "label": "Fixture Replacement",
+          "path": "/services/fixture-replacement"
+        },
+        {
+          "label": "Explore General Maintenance →",
+          "path": "/services/home-general-maintenance"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Condition check",
+          "Access requirements"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Project quote",
+        "price": "On request",
+        "features": [
+          "Agreed repair list",
+          "Itemised AED estimate"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": true,
+    "quoteTitle": "What affects the cost of property maintenance?",
+    "quote": [
+      {
+        "title": "Move-out maintenance",
+        "text": "Group repairs by room and mark the priority items for handover. Ask for a breakdown of labour, materials and return visits."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for property maintenance. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Property Upkeep in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "home-general-maintenance": {
+    "title": "Home Maintenance in Dubai",
+    "seoTitle": "Home Maintenance in Dubai | Home Rescue",
+    "description": "Home Maintenance in Dubai. Is this a one-off repair or an ongoing maintenance plan? Compare 8 services, check scope and request an AED estimate.",
+    "intro": "List urgent defects separately from routine maintenance. For tenant handover, group wall repairs, sealant replacement and fixture checks into a room-by-room list.",
+    "image": "/images/services/service-maintenance.webp",
+    "fallback": "/images/services/service-maintenance.webp",
+    "specs": [
+      "Services",
+      "8 options",
+      "Category",
+      "General Maintenance"
+    ],
+    "directory": {
+      "title": "Is this a one-off repair or an ongoing maintenance plan?",
+      "question": "What should a maintenance visit record?",
+      "answer": "Agree a checklist of completed tasks, outstanding issues and any parts awaiting approval. Keep a copy for the next visit.",
+      "items": [
+        {
+          "label": "Preventive Maintenance Services →",
+          "path": "/services/preventive-maintenance",
+          "image": "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=800&h=800&fit=crop"
+        },
+        {
+          "label": "Door & Window Repair →",
+          "path": "/services/door-window-repair",
+          "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=800&fit=crop"
+        },
+        {
+          "label": "Minor Plumbing Repairs →",
+          "path": "/services/minor-plumbing",
+          "image": "/images/services/subs/sanitary.jpg"
+        },
+        {
+          "label": "Minor Electrical Repairs →",
+          "path": "/services/minor-electrical",
+          "image": "/images/services/subs/circuit-breakers.jpg"
+        },
+        {
+          "label": "Wall Repair →",
+          "path": "/services/wall-repair",
+          "image": "/images/services/service-ceiling.jpg"
+        },
+        {
+          "label": "Silicone Sealant Replacement →",
+          "path": "/services/silicone-sealant",
+          "image": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=800&h=800&fit=crop"
+        },
+        {
+          "label": "Fixture Replacement →",
+          "path": "/services/fixture-replacement",
+          "image": "/images/services/subs/bathroom-plumbing.jpg"
+        },
+        {
+          "label": "Property Upkeep →",
+          "path": "/services/property-upkeep",
+          "image": "https://images.unsplash.com/photo-1572883454114-1cf0031ede2a?w=800&h=800&fit=crop"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Assessment",
+        "price": "Ask for fee",
+        "features": [
+          "Site requirements",
+          "Access requirements"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Project quote",
+        "price": "On request",
+        "features": [
+          "Scope & materials",
+          "Itemised AED estimate"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": true,
+    "quoteTitle": "What affects the cost of home maintenance?",
+    "quote": [
+      {
+        "title": "Choosing a maintenance company",
+        "text": "Ask how call-outs, planned visits and extra parts are charged. Compare recurring contracts using the same asset list."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for home maintenance. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please confirm the price, scope, availability and VAT for Home Maintenance in Dubai.\nArea: \nProperty type: "
+  }
+}

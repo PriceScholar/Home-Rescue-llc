@@ -1,0 +1,535 @@
+{
+  "washroom-remodeling": {
+    "title": "Bathroom Renovation in Dubai",
+    "seoTitle": "Bathroom Renovation in Dubai | Home Rescue",
+    "description": "Bathroom Renovation in Dubai. Can I update a bathroom without moving the plumbing? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Can I update a bathroom without moving the plumbing? Keeping fixtures near existing connections can reduce alterations. Check waterproofing and tile removal separately before agreeing the scope.",
+    "image": "/images/services/subs/bathroom-plumbing.jpg",
+    "fallback": "/images/services/subs/villa-painting.jpg",
+    "specs": [
+      "Materials",
+      "Specification",
+      "Expertise",
+      "Renovation"
+    ],
+    "detail": {
+      "scopeTitle": "Bathroom Renovation · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review layout, fittings and drainage positions."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Coordinate waterproofing and finish selections."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review agreed tests and snag list. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Bathroom remodelling",
+          "text": "For bathroom remodelling, send photos of the area and details of layout, fittings and drainage positions. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Coordinate waterproofing and finish selections. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Structural changes. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Agree contractor passes, waste removal routes and any required fit-out approvals."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review layout, fittings and drainage positions.",
+        "Coordinate waterproofing and finish selections.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review agreed tests and snag list."
+      ],
+      "handover": "Review agreed tests and snag list. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the washroom remodel?",
+          "text": "Start with layout, fittings and drainage positions. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Coordinate waterproofing and finish selections. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover structural changes?",
+          "text": "Only if listed in writing. Ask for a separate line for structural changes before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Agree contractor passes, waste removal routes and any required fit-out approvals."
+        },
+        {
+          "title": "How do I compare quotes for bathroom renovation in Dubai?",
+          "text": "Use the same scope for every estimate. Compare tile removal, waterproofing, sanitary fittings and shower glass on the same room dimensions. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review agreed tests and snag list. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Kitchen Redesign",
+          "path": "/services/kitchen-redesign"
+        },
+        {
+          "label": "Villa Renovation",
+          "path": "/services/villa-renovation"
+        },
+        {
+          "label": "Explore Renovation →",
+          "path": "/services/renovation-remodeling"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Site Visit & Quote",
+        "price": "From AED 150",
+        "features": [
+          "On-site measurement",
+          "Tile & fitting advice",
+          "Itemised fixed quote"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Washroom Refresh",
+        "price": "From AED 8,500",
+        "features": [
+          "New wall & floor tiles",
+          "New sanitaryware & fittings",
+          "Waterproofing in wet areas",
+          "Plumbing check & testing"
+        ],
+        "featured": true
+      },
+      {
+        "name": "Full Remodel",
+        "price": "From AED 18,000",
+        "features": [
+          "Complete strip-out & rebuild",
+          "Concealed plumbing & layout options",
+          "Glass shower enclosure",
+          "Lighting, ventilation & finishing"
+        ],
+        "featured": false
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of bathroom renovation?",
+    "quote": [
+      {
+        "title": "Bathroom renovation cost",
+        "text": "Compare tile removal, waterproofing, sanitary fittings and shower glass on the same room dimensions. Include testing and waste removal."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for bathroom renovation. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Washroom Remodeling in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "kitchen-redesign": {
+    "title": "Kitchen Renovation in Dubai",
+    "seoTitle": "Kitchen Renovation in Dubai | Home Rescue",
+    "description": "Kitchen Renovation in Dubai. Should I choose appliances before redesigning the kitchen? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Should I choose appliances before redesigning the kitchen? Confirm appliance sizes and service requirements before approving cabinet drawings, worktop cutouts and utility positions.",
+    "image": "/images/services/subs/kitchen-plumbing.jpg",
+    "fallback": "/images/services/subs/villa-painting.jpg",
+    "specs": [
+      "Materials",
+      "Specification",
+      "Expertise",
+      "Renovation"
+    ],
+    "detail": {
+      "scopeTitle": "Kitchen Renovation · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review appliance sizes and utility positions."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Coordinate joinery, worktops and trades."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review cabinet fit and installation checklist. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Kitchen remodelling",
+          "text": "For kitchen remodelling, send photos of the area and details of appliance sizes and utility positions. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Coordinate joinery, worktops and trades. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Moving load-bearing walls. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Agree contractor passes, waste removal routes and any required fit-out approvals."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review appliance sizes and utility positions.",
+        "Coordinate joinery, worktops and trades.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review cabinet fit and installation checklist."
+      ],
+      "handover": "Review cabinet fit and installation checklist. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the kitchen redesign?",
+          "text": "Start with appliance sizes and utility positions. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Coordinate joinery, worktops and trades. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover moving load-bearing walls?",
+          "text": "Only if listed in writing. Ask for a separate line for moving load-bearing walls before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Agree contractor passes, waste removal routes and any required fit-out approvals."
+        },
+        {
+          "title": "How do I compare quotes for kitchen renovation in Dubai?",
+          "text": "Use the same scope for every estimate. Compare cabinet lengths, worktop material and appliance positions. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review cabinet fit and installation checklist. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Villa Renovation",
+          "path": "/services/villa-renovation"
+        },
+        {
+          "label": "Washroom Remodeling",
+          "path": "/services/washroom-remodeling"
+        },
+        {
+          "label": "Explore Renovation →",
+          "path": "/services/renovation-remodeling"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Site Visit & Design Advice",
+        "price": "From AED 150",
+        "features": [
+          "On-site measurement",
+          "Layout & material advice",
+          "Itemised fixed quote"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Kitchen Refresh",
+        "price": "From AED 7,500",
+        "features": [
+          "Cabinet door replacement or refacing",
+          "New countertop",
+          "Backsplash & fittings",
+          "Paint & finishing"
+        ],
+        "featured": true
+      },
+      {
+        "name": "Full Kitchen Redesign",
+        "price": "From AED 25,000",
+        "features": [
+          "New custom cabinets",
+          "Quartz or granite countertop",
+          "Plumbing & electrical upgrade",
+          "Lighting & flooring"
+        ],
+        "featured": false
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of kitchen renovation?",
+    "quote": [
+      {
+        "title": "Kitchen renovation price",
+        "text": "Compare cabinet lengths, worktop material and appliance positions. Separate new plumbing and electrical routes from the cabinet price."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for kitchen renovation. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Kitchen Redesign in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "villa-renovation": {
+    "title": "Villa Renovation in Dubai",
+    "seoTitle": "Villa Renovation in Dubai | Home Rescue",
+    "description": "Villa Renovation in Dubai. Can I renovate a villa in phases while living there? Review the scope and request an AED quote from Home Rescue.",
+    "intro": "Can I renovate a villa in phases while living there? Plan usable rooms, temporary access and utility interruptions by phase. Agree which areas need to be vacant before setting dates.",
+    "image": "/images/services/subs/villa-renovation.jpg",
+    "fallback": "/images/services/subs/villa-painting.jpg",
+    "specs": [
+      "Materials",
+      "Specification",
+      "Expertise",
+      "Renovation"
+    ],
+    "detail": {
+      "scopeTitle": "Villa Renovation · Scope of Work",
+      "scope": [
+        {
+          "title": "Initial assessment",
+          "text": "Review floor plans and occupancy requirements."
+        },
+        {
+          "title": "Planning & preparation",
+          "text": "Agree room phases and approval responsibilities."
+        },
+        {
+          "title": "Completion & handover",
+          "text": "Review zone inspections and snag closure. Record any follow-up work separately."
+        }
+      ],
+      "options": [
+        {
+          "title": "Villa refurbishment",
+          "text": "For villa refurbishment, send photos of the area and details of floor plans and occupancy requirements. Mention any previous work that may affect the visit."
+        },
+        {
+          "title": "Options & supply",
+          "text": "Agree room phases and approval responsibilities. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "What is quoted separately",
+          "text": "Unapproved variations. Confirm additions separately."
+        }
+      ],
+      "visit": [
+        {
+          "title": "Property requirements",
+          "text": "Agree contractor passes, waste removal routes and any required fit-out approvals."
+        },
+        {
+          "title": "Access & timing",
+          "text": "Check contractor registration, delivery routes and permitted work hours with management. Ask whether owner approval is needed for this scope."
+        },
+        {
+          "title": "Before the visit",
+          "text": "Share dimensions and photos. Confirm who supplies materials, which items must be moved and how the work area can be reached."
+        }
+      ],
+      "steps": [
+        "Review floor plans and occupancy requirements.",
+        "Agree room phases and approval responsibilities.",
+        "Complete the agreed scope. Confirm any extra labour or materials with the customer before proceeding.",
+        "Review zone inspections and snag closure."
+      ],
+      "handover": "Review zone inspections and snag closure. Record outstanding items and ask for care instructions.",
+      "faq": [
+        {
+          "title": "What details should I send about the villa renovation?",
+          "text": "Start with floor plans and occupancy requirements. Include the location and a clear photo if accessible."
+        },
+        {
+          "title": "What needs to be decided before booking?",
+          "text": "Agree room phases and approval responsibilities. Confirm the proposed specification and who supplies each item before booking."
+        },
+        {
+          "title": "Does the quote cover unapproved variations?",
+          "text": "Only if listed in writing. Ask for a separate line for unapproved variations before approving the estimate."
+        },
+        {
+          "title": "What access should I arrange?",
+          "text": "Agree contractor passes, waste removal routes and any required fit-out approvals."
+        },
+        {
+          "title": "How do I compare quotes for villa renovation in Dubai?",
+          "text": "Use the same scope for every estimate. Break the budget down by floor and trade. Ask for any call-out fee and applicable VAT in writing."
+        },
+        {
+          "title": "What should I check at handover?",
+          "text": "Review zone inspections and snag closure. Ask for outstanding items and any warranty terms in writing."
+        }
+      ],
+      "related": [
+        {
+          "label": "Washroom Remodeling",
+          "path": "/services/washroom-remodeling"
+        },
+        {
+          "label": "Kitchen Redesign",
+          "path": "/services/kitchen-redesign"
+        },
+        {
+          "label": "Explore Renovation →",
+          "path": "/services/renovation-remodeling"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Site Visit & BOQ",
+        "price": "From AED 150",
+        "features": [
+          "Full villa walkthrough",
+          "Scope & material advice",
+          "Itemised fixed quote (BOQ)"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Villa Refresh",
+        "price": "From AED 50,000",
+        "features": [
+          "Interior & exterior painting",
+          "Minor repairs & touch-ups",
+          "Lighting & fixture updates",
+          "Finishing & handover clean"
+        ],
+        "featured": true
+      },
+      {
+        "name": "Full Villa Renovation",
+        "price": "From AED 150,000",
+        "features": [
+          "Kitchen & bathroom upgrades",
+          "Flooring & false ceilings",
+          "Electrical & plumbing works",
+          "Painting & complete finishing"
+        ],
+        "featured": false
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of villa renovation?",
+    "quote": [
+      {
+        "title": "Villa renovation cost",
+        "text": "Break the budget down by floor and trade. Confirm the quantities, material allowances and process for approving changes."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for villa renovation. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please quote for Villa Renovation in Dubai.\nCommunity: \nDimensions: \nSurface condition: \nAccess: \nPreferred dates: "
+  },
+  "renovation-remodeling": {
+    "title": "Home Renovation in Dubai",
+    "seoTitle": "Home Renovation in Dubai | Home Rescue",
+    "description": "Home Renovation in Dubai. Which part of your property needs renovating? Compare 3 services, check scope and request an AED estimate.",
+    "intro": "Choose a bathroom remodel for waterproofing and fixture changes, a kitchen redesign for layout and cabinetry or a phased villa renovation for work across several rooms.",
+    "image": "/images/services/subs/villa-painting.jpg",
+    "fallback": "/images/services/subs/villa-painting.jpg",
+    "specs": [
+      "Services",
+      "3 options",
+      "Category",
+      "Renovation"
+    ],
+    "directory": {
+      "title": "Which part of your property needs renovating?",
+      "question": "How do I compare renovation proposals?",
+      "answer": "Use the same drawings, quantities and finish allowances. Identify exclusions, variation approvals and handover requirements before signing.",
+      "items": [
+        {
+          "label": "Bathroom Renovation →",
+          "path": "/services/washroom-remodeling",
+          "image": "/images/services/subs/bathroom-plumbing.jpg"
+        },
+        {
+          "label": "Kitchen Renovation →",
+          "path": "/services/kitchen-redesign",
+          "image": "/images/services/subs/kitchen-plumbing.jpg"
+        },
+        {
+          "label": "Villa Renovation →",
+          "path": "/services/villa-renovation",
+          "image": "/images/services/subs/villa-renovation.jpg"
+        }
+      ]
+    },
+    "packages": [
+      {
+        "name": "Site Visit & Quote",
+        "price": "From AED 150",
+        "features": [
+          "On-site measurement",
+          "Design & material advice",
+          "Itemised fixed quote"
+        ],
+        "featured": false
+      },
+      {
+        "name": "Renovation Projects",
+        "price": "From AED 7,500",
+        "features": [
+          "Washroom, kitchen or full villa",
+          "One project team"
+        ],
+        "featured": true
+      }
+    ],
+    "quoteOnly": false,
+    "quoteTitle": "What affects the cost of home renovation?",
+    "quote": [
+      {
+        "title": "Home renovation prices",
+        "text": "Review demolition, labour, materials and waste removal separately. Ask for a breakdown by trade and room."
+      },
+      {
+        "title": "What to confirm before booking",
+        "text": "Confirm the written AED total, whether applicable VAT is included, material supply, exclusions and expected start and finish. Any warranty is agreed in writing for your scope."
+      }
+    ],
+    "cta": "Request a quote for home renovation. Share your Dubai community, property type and photos of the area.",
+    "whatsapp": "Hi Home Rescue, please confirm the price, scope, availability and VAT for Home Renovation in Dubai.\nArea: \nProperty type: "
+  }
+}
