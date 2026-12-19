@@ -139,7 +139,7 @@ const Services = () => {
                   </Link>
                   <button 
                     onClick={() => openBooking(cat.name)}
-                    className="btn-outline min-w-[180px] bg-brand-navy text-white hover:bg-brand-gold border-brand-navy hover:border-brand-gold"
+                    className="btn-outline min-w-[180px] bg-brand-navy text-white! hover:bg-brand-gold border-brand-navy hover:border-brand-gold"
                   >
                     BOOK NOW
                   </button>
