@@ -2,67 +2,110 @@ import React from 'react';
 import {Helmet} from 'react-helmet-async';
 import {motion} from 'motion/react';
 import {TopBar, Navbar, Footer} from './components/Navigation';
-import {useLanguage} from './context/LanguageContext';
 import {useBooking} from './components/BookingModal';
 import {
-  ChevronRight, 
   ShieldCheck, 
   Clock, 
   Award, 
   MapPin,
-  Star,
-  Quote,
   Phone,
   MessageCircle,
   ArrowRight,
-  BadgeCheck,
   Building2,
   Users,
-  CircleCheck,
 } from 'lucide-react';
 import {Link} from 'react-router-dom';
 import {cn} from './lib/utils';
-import VerifiedProjects from './components/VerifiedProjects';
 import { serviceCategories } from './data/servicesData';
 import { trackWhatsAppConversion, trackPhoneConversion } from './utils/trackConversion';
+import './Home.css';
 
-
-// EDIT: replace with real customer reviews
-const testimonials = [
-  {name: 'Sarah Johnson', loc: 'Palm Jumeirah, Dubai', text: 'Home Rescue completely transformed my villa. The wall painting was flawless and the technicians were extremely professional.'},
-  {name: 'Ahmed Al Mansoori', loc: 'Khalifa City, Abu Dhabi', text: 'Had a major AC leakage in the middle of the night. Their emergency team arrived within 45 minutes. Superb service!'},
-  {name: 'Michael Brown', loc: 'Al Majaz, Sharjah', text: 'High quality tile works for my bathroom. They were very clean and finished on time. Highly recommended.'}
+const banners = [
+  { title: "Professional Technical Services for", accent: "Every Property", text: "Reliable technical solutions for homes, villas, hotels, and commercial properties across the UAE." },
+  { title: "Repairs and Upkeep for", accent: "Your Villa", text: "Painting, AC, plumbing, electrical and renovation work for villas and townhouses." },
+  { title: "Serving All", accent: "Seven Emirates", text: "Based in Al Nahda 1, Dubai, working with homes and businesses across the UAE." },
+  { title: "Renovation and", accent: "Interior Work", text: "Kitchen redesign, washroom remodeling, ceilings, tiling and joinery from one team." },
 ];
 
+const homeServices = [
+  { id: "paint-work", title: "Painting Services", subtitle: "Interior and exterior painting solutions", icon: "fa-solid fa-paint-roller" },
+  { id: "ac-maintenance", title: "AC Repair & Maintenance", subtitle: "Repair, installation and maintenance for every AC type", icon: "fa-solid fa-snowflake" },
+  { id: "plumbing-services", title: "Plumbing Services", subtitle: "Installation, repair and maintenance", icon: "fa-solid fa-droplet" },
+  { id: "electrical-services", title: "Electrical Services", subtitle: "Wiring, installation and electrical solutions", icon: "fa-solid fa-bolt" },
+  { id: "ceiling-work", title: "Ceiling & Gypsum Works", subtitle: "Gypsum, POP and false ceiling solutions", icon: "fa-solid fa-layer-group" },
+  { id: "handyman-more", title: "Handyman Services", subtitle: "Home repair and installation work", icon: "fa-solid fa-screwdriver-wrench" },
+  { id: "lighting-work", title: "Lighting Works", subtitle: "Indoor, outdoor and decorative lighting", icon: "fa-solid fa-lightbulb" },
+  { id: "home-general-maintenance", title: "Home General Maintenance", subtitle: "Routine maintenance and general repairs", icon: "fa-solid fa-house-circle-check" },
+  { id: "wooden-work", title: "Wooden Work", subtitle: "Custom carpentry and joinery", icon: "fa-solid fa-hammer" },
+  { id: "tile-wooden", title: "Tiles, Stone & Outdoor Works", subtitle: "Marble, granite, tiles, paving and outdoor structures", icon: "fa-solid fa-border-all" },
+  { id: "renovation-remodeling", title: "Renovation & Remodeling", subtitle: "Washrooms, kitchens and full villa renovation", icon: "fa-solid fa-trowel" },
+].map(service => ({
+  ...service,
+  image: serviceCategories.find(category => category.id === service.id)!.image,
+}));
+
+const reasons = [
+  { title: "Professional technical team", desc: "Technicians across painting, AC, plumbing, electrical and more.", icon: "fa-solid fa-user-gear" },
+  { title: "Residential and commercial experience", desc: "Apartments, villas, hotels, offices and retail premises.", icon: "fa-solid fa-building" },
+  { title: "Wide range of technical services", desc: "Eleven categories so one company can handle many jobs.", icon: "fa-solid fa-screwdriver-wrench" },
+  { title: "Customer-focused approach", desc: "We listen to your requirements and explain the work clearly.", icon: "fa-solid fa-comments" },
+  { title: "Professional service coordination", desc: "A single point of contact for multi-trade requests.", icon: "fa-solid fa-clipboard-check" },
+  { title: "UAE service coverage", desc: "Serving clients across all seven emirates.", icon: "fa-solid fa-location-dot" },
+];
+
+const projects = [
+  { name: "Park Inn by Radisson", location: "Dubai Motor City" },
+  { name: "M Gallery by Sofitel", location: "Palm Jumeirah, Dubai" },
+  { name: "Ramada by Wyndham Downtown Dubai", location: "Downtown Dubai" },
+];
+
+const questions = [
+  { q: "What services does Home Rescue offer?", a: "We offer painting, AC repair and maintenance, plumbing, electrical, ceiling and gypsum works, handyman, lighting, home maintenance, wooden work, tiles and outdoor works and renovation services." },
+  { q: "Which areas do you cover?", a: "Home Rescue serves residential and commercial clients across all seven emirates: Dubai, Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Fujairah and Umm Al Quwain." },
+  { q: "How do I book a service?", a: "Call +971 52 452 4295, message us on WhatsApp, or send the contact form with your service, location and a short description. Our team will respond to confirm the details." },
+  { q: "Do you work on both residential and commercial properties?", a: "Yes. We work with homeowners, landlords, hotels, offices and other commercial clients." },
+  { q: "Do you offer emergency service?", a: "You can contact the team by phone or WhatsApp at any time to report an urgent issue such as an AC failure or a leak. Please call to confirm availability for your location." },
+  { q: "What payment methods do you accept?", a: "We accept cash, card payments and bank transfer. Payment details are confirmed with your quotation or invoice." },
+  { q: "How do estimates and quotations work?", a: "Costs depend on the scope of work. Share the details with our team and we will confirm the quotation process for your request." },
+];
+
+const additionalQuestions = [
+  { q: "Are you licensed and insured?", a: "Yes, Home Rescue is fully legally registered and licensed under the Dubai Department of Economy and Tourism (DET), and we hold comprehensive public liability insurance so your property is 100% covered." },
+  { q: "Do you bring your own tools and materials?", a: "Yes, our maintenance specialists arrive in fully-equipped service vehicles stocked with professional tools and standard consumables. We can also procure high-quality materials and parts with full manufacturer warranties on your behalf." },
+  { q: "Is there any warranty or guarantee on your work?", a: "Absolutely. All our services are backed by a robust 100% quality guarantee. If you encounter any issues with the completed work, contact our 24/7 helpline and we will resolve it promptly at zero additional cost." },
+];
+
+function HomeQuestion({item}: {item: {q: string; a: string}}) {
+  const [isOpen, setOpen] = React.useState(false);
+  const answerId = React.useId();
+  return (
+    <div className="border border-gray-100 rounded-[24px] overflow-hidden bg-[#fafafa]">
+      <button
+        type="button"
+        aria-expanded={isOpen}
+        aria-controls={answerId}
+        onClick={() => setOpen(!isOpen)}
+        className="w-full flex items-center justify-between p-6 text-left font-black text-brand-navy text-sm md:text-base tracking-tight hover:text-brand-gold transition-colors duration-200 cursor-pointer"
+      >
+        <span className="uppercase">{item.q}</span>
+        <span aria-hidden="true" className="text-brand-gold text-lg md:text-xl font-black shrink-0 ml-4">
+          {isOpen ? "−" : "+"}
+        </span>
+      </button>
+      <div id={answerId} hidden={!isOpen}>
+        <div className="p-6 text-xs md:text-sm text-gray-500 leading-relaxed font-bold bg-white">{item.a}</div>
+      </div>
+    </div>
+  );
+}
+
 const Home = () => {
-  const {t} = useLanguage();
-  const { openBooking, callNow, askExpert, openConsultation, openLicense } = useBooking();
-  const [openFaq, setOpenFaq] = React.useState<number | null>(null);
-
-  const stats = [
-    {label: 'Projects Completed', value: '1000+', icon: <Building2 className="w-6 h-6" />},
-    {label: 'Happy Customers', value: '500+', icon: <Users className="w-6 h-6" />},
-    {label: 'Years Experience', value: '10+', icon: <Award className="w-6 h-6" />},
-    {label: 'Emirates Covered', value: '7', icon: <MapPin className="w-6 h-6" />},
-  ];
-
-  // Homepage focused services (8 main ones)
-  const homeServices = [
-    { id: 'paint-work', title: 'Painting Services', subtitle: 'Interior & Exterior Painting Solutions', icon: 'fa-solid fa-paint-roller' },
-    { id: 'ac-maintenance', title: 'AC Maintenance', subtitle: 'Repair, Installation & Maintenance', icon: 'fa-solid fa-snowflake' },
-    { id: 'plumbing-services', title: 'Plumbing Services', subtitle: 'Installation, Repair & Maintenance', icon: 'fa-solid fa-droplet' },
-    { id: 'electrical-services', title: 'Electrical Services', subtitle: 'Wiring, Installation & Electrical Solutions', icon: 'fa-solid fa-bolt' },
-    { id: 'ceiling-work', title: 'Ceiling Works', subtitle: 'Gypsum, POP & False Ceiling Solutions', icon: 'fa-solid fa-layer-group' },
-    { id: 'handyman-more', title: 'Handyman Services', subtitle: 'All Home Repair & Installation Work', icon: 'fa-solid fa-screwdriver-wrench' },
-    { id: 'lighting-work', title: 'Lighting Work', subtitle: 'Indoor, Outdoor & Decorative Lighting', icon: 'fa-solid fa-lightbulb' },
-    { id: 'home-general-maintenance', title: 'Home Maintenance', subtitle: 'Routine Maintenance & General Repairs', icon: 'fa-solid fa-house-circle-check' },
-  ].map(s => ({
-    ...s,
-    image: serviceCategories.find(c => c.id === s.id)?.image || ''
-  }));
+  const { openBooking } = useBooking();
+  const [activeBanner, setActiveBanner] = React.useState(0);
+  const banner = banners[activeBanner];
 
   return (
-    <div className="flex flex-col bg-white">
+    <div className="resq-home flex flex-col bg-white">
       <Helmet>
         <title>Home Maintenance Services in Dubai & UAE | Resqhome</title>
         <meta name="description" content="Premium home maintenance across all 7 Emirates — AC, plumbing, electrical, painting, ceiling & handyman. Licensed, insured, 24/7. Book a free inspection." />
@@ -71,56 +114,11 @@ const Home = () => {
           {JSON.stringify({
             "@context": "https://schema.org",
             "@type": "FAQPage",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "What is your response time for emergencies?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "For emergency bookings, our certified technicians are dispatched instantly and typically arrive at your doorstep anywhere in Dubai within 1 to 2 hours."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Which areas in the UAE do you cover?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "We proudly serve residential and commercial clients across all 7 Emirates of the UAE, including Dubai, Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Fujairah, and Umm Al Quwain."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Are you licensed and insured?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Yes, Home Rescue is fully legally registered and licensed under the Dubai Department of Economy and Tourism (DET), and we hold comprehensive public liability insurance so your property is 100% covered."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Do you bring your own tools and materials?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Yes, our maintenance specialists arrive in fully-equipped service vehicles stocked with professional tools and standard consumables. We can also procure high-quality materials and parts with full manufacturer warranties on your behalf."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "What payment methods do you accept?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "We offer flexible, convenient payment options including Cash, credit/debit Card payments, and direct online Bank Transfers. All invoices are provided digitally with transparent breakdowns."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Is there any warranty or guarantee on your work?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Absolutely. All our services are backed by a robust 100% quality guarantee. If you encounter any issues with the completed work, contact our 24/7 helpline and we will resolve it promptly at zero additional cost."
-                }
-              }
-            ]
+            "mainEntity": [...questions, ...additionalQuestions].map(({q, a}) => ({
+              "@type": "Question",
+              "name": q,
+              "acceptedAnswer": { "@type": "Answer", "text": a }
+            }))
           })}
         </script>
       </Helmet>
@@ -128,7 +126,7 @@ const Home = () => {
       <Navbar />
 
       {/* Hero Section */}
-      <section className="relative min-h-[500px] md:min-h-[600px] flex items-center overflow-hidden bg-[#08264B]">
+      <section id="banner" className="relative min-h-[500px] md:min-h-[600px] flex items-center overflow-hidden bg-[#08264B]">
         {/* Background Image */}
         <div className="absolute inset-0 z-0">
           <img 
@@ -154,15 +152,28 @@ const Home = () => {
           >
             <div className="space-y-3 md:space-y-4">
               <span className="text-brand-gold font-black tracking-[0.25em] uppercase text-[11px] md:text-[11px] block opacity-95 drop-shadow">Premium Technical Services</span>
-              <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-serif font-black leading-[1.1] text-white tracking-tighter drop-shadow-xl">
-                Premium Technical <br className="hidden sm:block" />
-                Solutions Across <span className="text-brand-gold">UAE</span>
+              <h1 aria-live="polite" className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-serif font-black leading-[1.1] text-white tracking-tighter drop-shadow-xl">
+                {banner.title} <span className="text-brand-gold">{banner.accent}</span>
               </h1>
             </div>
 
             <p className="text-sm md:text-lg text-gray-200 max-w-lg mx-auto lg:mx-0 leading-relaxed font-bold drop-shadow-sm">
-              Trusted by Villas, Homes, Hotels & Commercial Properties Across Dubai and All Emirates.
+              {banner.text}
             </p>
+            <div className="bannerTools" role="group" aria-label="Homepage banners">
+              {banners.map((item, index) => (
+                <button
+                  type="button"
+                  key={item.title}
+                  aria-label={`Banner ${index + 1}: ${item.title} ${item.accent}`}
+                  aria-pressed={activeBanner === index}
+                  onClick={() => setActiveBanner(index)}
+                >
+                  {String(index + 1).padStart(2, '0')}
+                </button>
+              ))}
+              <a href="#services">Explore Our Services <span aria-hidden="true">↓</span></a>
+            </div>
 
             <div className="flex flex-col sm:flex-row flex-wrap justify-center lg:justify-start gap-4 md:gap-5 pt-2">
               <button 
@@ -224,20 +235,13 @@ const Home = () => {
             transition={{duration: 0.8, delay: 0.2}}
             className="hidden lg:grid flex-1 grid-cols-2 sm:grid-cols-3 lg:grid-cols-2 xl:grid-cols-3 gap-4 md:gap-6 w-full"
           >
-            {[
-              {title: 'Painting Services', icon: 'fa-solid fa-paint-roller', img: '/images/services/service-paint.jpg', link: '/services/paint-work'},
-              {title: 'AC Maintenance', icon: 'fa-solid fa-snowflake', img: '/images/services/service-ac.jpg', link: '/services/ac-maintenance'},
-              {title: 'Plumbing Services', icon: 'fa-solid fa-droplet', img: '/images/services/service-plumbing.jpg', link: '/services/plumbing-services'},
-              {title: 'Electrical Services', icon: 'fa-solid fa-bolt', img: '/images/services/service-electrical.jpg', link: '/services/electrical-services'},
-              {title: 'Ceiling Works', icon: 'fa-solid fa-layer-group', img: '/images/services/service-ceiling.jpg', link: '/services/ceiling-work'},
-              {title: 'Handyman Services', icon: 'fa-solid fa-screwdriver-wrench', img: '/images/services/service-handyman.jpg', link: '/services/handyman-more'},
-            ].map((s, i) => (
+            {homeServices.slice(0, 6).map(s => (
               <Link 
-                key={i} 
-                to={s.link}
+                key={s.id}
+                to={`/services/${s.id}`}
                 className="group relative aspect-square rounded-2xl md:rounded-[28px] overflow-hidden shadow-2xl border border-white/5 bg-brand-navy block transform hover:-translate-y-1 transition-all duration-300"
               >
-                <img src={s.img} alt={s.title} className="w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-700 opacity-80" />
+                <img src={s.image} alt={s.title} className="w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-700 opacity-80" />
                 <div className="absolute inset-0 bg-[#08264B]/40 group-hover:bg-transparent transition-colors" />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#08264B] via-[#08264B]/20 to-transparent opacity-90" />
                 <div className="absolute bottom-0 left-0 right-0 p-3 md:p-5 flex items-center gap-2 md:gap-3">
@@ -253,14 +257,14 @@ const Home = () => {
       </section>
 
       {/* Stats Banner (Overlapping) */}
-      <div className="relative -mt-16 md:-mt-24 lg:-mt-20 left-0 right-0 z-30 px-4 md:px-8">
+      <div id="figures" className="relative -mt-16 md:-mt-24 lg:-mt-20 left-0 right-0 z-30 px-4 md:px-8">
         <div className="max-w-7xl mx-auto bg-white rounded-[32px] md:rounded-[40px] p-5 md:p-8 lg:p-10 shadow-[0_30px_60px_-15px_rgba(0,0,0,0.15)] border border-gray-100/50">
            <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8 lg:divide-x divide-gray-100">
              {[
-               {label: 'Projects Done', val: '1000+', icon: <Building2 />},
+               {label: 'Projects Completed', val: '1,000+', icon: <Building2 />},
                {label: 'Happy Clients', val: '500+', icon: <Users />},
-               {label: 'Years Exp', val: '10+', icon: <Award />},
-               {label: 'Emirates', val: '7', icon: <MapPin />},
+               {label: 'Years of Experience', val: '10+', icon: <Award />},
+               {label: 'Coverage', val: 'UAE', icon: <MapPin />},
              ].map((st, i) => (
                <div key={i} className="flex flex-col sm:flex-row items-center gap-2 md:gap-6 group lg:px-4 xl:px-8 text-center sm:text-left">
                  <div className="w-10 h-10 sm:w-16 sm:h-16 lg:w-20 lg:h-20 rounded-xl md:rounded-[28px] bg-brand-gold/5 flex items-center justify-center text-brand-gold group-hover:bg-brand-gold group-hover:text-brand-navy transition-all duration-300 shrink-0 border border-brand-gold/5">
@@ -277,12 +281,12 @@ const Home = () => {
       </div>
 
       {/* How It Works Section */}
-      <section className="py-12 md:py-12 px-6 md:px-8 bg-[#faf9f6]/30 border-b border-gray-50 relative">
+      <section id="process" className="py-12 md:py-12 px-6 md:px-8 bg-[#faf9f6]/30 border-b border-gray-50 relative">
         <div className="max-w-7xl mx-auto pt-10 md:pt-14 relative z-10">
           <div className="text-center space-y-2 md:space-y-3 mb-8 md:mb-10">
-            <span className="text-brand-gold font-black tracking-[0.4em] uppercase text-[11px] md:text-[11px] block">3 SIMPLE STEPS</span>
+            <span className="text-brand-gold font-black tracking-[0.4em] uppercase text-[11px] md:text-[11px] block">How it works</span>
             <h2 className="text-3xl sm:text-4xl md:text-5xl text-brand-navy font-serif font-black uppercase tracking-tight">
-              How It <span className="text-brand-gold italic">Works</span>
+              Our working <span className="text-brand-gold italic">process</span>
             </h2>
             <div className="w-16 h-1 bg-brand-gold mx-auto"></div>
           </div>
@@ -296,9 +300,9 @@ const Home = () => {
               <div className="w-16 h-16 rounded-2xl bg-brand-gold/5 flex items-center justify-center text-brand-gold mb-6 group-hover:bg-brand-gold group-hover:text-brand-navy transition-all duration-300">
                 <MessageCircle className="w-8 h-8" />
               </div>
-              <h3 className="text-lg font-black text-brand-navy mb-4 uppercase">Book online or WhatsApp</h3>
+              <h3 className="text-lg font-black text-brand-navy mb-4 uppercase">Contact Our Team</h3>
               <p className="text-sm text-gray-500 leading-relaxed font-bold opacity-70 mb-6 flex-1">
-                Fill out our quick form or instantly chat with our team on WhatsApp to schedule your visit.
+                Call, WhatsApp or submit the contact form with a short description of the work.
               </p>
               <div className="flex gap-2 w-full mt-auto">
                 <button 
@@ -329,9 +333,9 @@ const Home = () => {
               <div className="w-16 h-16 rounded-2xl bg-brand-gold/5 flex items-center justify-center text-brand-gold mb-6 group-hover:bg-brand-gold group-hover:text-brand-navy transition-all duration-300">
                 <Clock className="w-8 h-8" />
               </div>
-              <h3 className="text-lg font-black text-brand-navy mb-4 uppercase">Verified Tech Arrives</h3>
+              <h3 className="text-lg font-black text-brand-navy mb-4 uppercase">Discuss Your Requirements</h3>
               <p className="text-sm text-gray-500 leading-relaxed font-bold opacity-70 mb-6 flex-1">
-                Our certified specialist arrives at your doorstep in 1–2 hours with all necessary tools.
+                We confirm the scope, location and the best way to proceed.
               </p>
               <button 
                 onClick={() => openBooking()} 
@@ -350,9 +354,9 @@ const Home = () => {
               <div className="w-16 h-16 rounded-2xl bg-brand-gold/5 flex items-center justify-center text-brand-gold mb-6 group-hover:bg-brand-gold group-hover:text-brand-navy transition-all duration-300">
                 <ShieldCheck className="w-8 h-8" />
               </div>
-              <h3 className="text-lg font-black text-brand-navy mb-4 uppercase">Job done & Guaranteed</h3>
+              <h3 className="text-lg font-black text-brand-navy mb-4 uppercase">Receive Technical Service</h3>
               <p className="text-sm text-gray-500 leading-relaxed font-bold opacity-70 mb-6 flex-1">
-                We complete the job efficiently, leave your space pristine, backed by our 100% guarantee.
+                Our technicians carry out the agreed work to a professional standard.
               </p>
               <a 
                 href="tel:+971524524295"
@@ -368,7 +372,7 @@ const Home = () => {
       </section>
 
       {/* Services Section */}
-      <section className="py-12 md:py-12 px-3 sm:px-6 md:px-8 bg-white relative overflow-hidden">
+      <section id="services" className="py-12 md:py-12 px-3 sm:px-6 md:px-8 bg-white relative overflow-hidden">
         <div className="max-w-7xl mx-auto relative z-10 pt-8 md:pt-0">
           <div className="text-center space-y-2 md:space-y-3 mb-8 md:mb-10">
             <motion.div 
@@ -380,13 +384,14 @@ const Home = () => {
               <span className="text-brand-gold font-black tracking-[0.4em] uppercase text-[11px] md:text-[11px]">Our Services</span>
               <div className="w-8 md:w-10 h-px bg-brand-gold"></div>
             </motion.div>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl text-brand-navy font-serif tracking-tight leading-tight">Complete Solutions <br className="hidden sm:block" /> <span className="text-brand-gold italic">For Every Need</span></h2>
+            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl text-brand-navy font-serif tracking-tight leading-tight">Complete technical solutions <span className="text-brand-gold italic">for every need</span></h2>
+            <p className="serviceLine">Eleven service categories, each with dedicated sub-service pages describing what is included.</p>
           </div>
 
           <div className="grid grid-cols-3 sm:grid-cols-3 md:grid-cols-2 lg:grid-cols-4 gap-2 sm:gap-4 md:gap-6">
             {homeServices.map((service, i) => (
               <motion.div 
-                key={i}
+                key={service.id}
                 initial={{opacity: 0, y: 30}}
                 whileInView={{opacity: 1, y: 0}}
                 transition={{delay: i * 0.1}}
@@ -423,6 +428,34 @@ const Home = () => {
             <Link to="/services" className="bg-brand-navy text-white px-9 py-4 rounded-2xl font-black text-xs uppercase tracking-[0.2em] hover:bg-brand-gold hover:text-brand-navy transition-all shadow-xl shadow-brand-navy/10 flex items-center gap-4 mx-auto w-fit active:scale-95">
               VIEW ALL SERVICES <ArrowRight className="w-4 h-4" />
             </Link>
+          </div>
+        </div>
+      </section>
+
+      <section id="about">
+        <div className="inside">
+          <div className="photo">
+            <img
+              src="/images/home/about-renovation.jpg"
+              alt="Interior renovation work in progress"
+              width={2400}
+              height={1600}
+              loading="lazy"
+            />
+            <div><strong>10+</strong>Years of Experience</div>
+          </div>
+          <div>
+            <div className="cap">About Home Rescue</div>
+            <h2>A technical services company serving the UAE</h2>
+            <p>HOME RESCUE TECHNICAL SERVICES is a Dubai-based technical services and property maintenance company. Our teams handle painting, AC, plumbing, electrical, ceiling, joinery, lighting and general maintenance work.</p>
+            <p>We work with homeowners, landlords, hotels and commercial clients, and our focus is professional workmanship, clear communication and a service that is easy to book.</p>
+            <ul>
+              <li>Apartments, villas and townhouses</li>
+              <li>Hotels and hospitality properties</li>
+              <li>Offices and retail premises</li>
+              <li>Landlords and property managers</li>
+            </ul>
+            <Link to="/about" className="home-link">Learn More About Us <span aria-hidden="true">→</span></Link>
           </div>
         </div>
       </section>
@@ -473,7 +506,7 @@ const Home = () => {
       </section>
 
       {/* WHY CHOOSE & PROOF SECTION (New Unified Layout) */}
-      <section className="py-12 md:py-12 px-6 md:px-8 bg-white overflow-hidden">
+      <section id="why" className="py-12 md:py-12 px-6 md:px-8 bg-white overflow-hidden">
         <div className="max-w-7xl mx-auto space-y-6 md:space-y-10">
           
           {/* Why Choose Banner */}
@@ -484,29 +517,15 @@ const Home = () => {
               </h2>
             </div>
             
-            <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-5 gap-6 md:gap-8 items-start">
-              {[
-                { title: 'Dubai Licensed', desc: 'Legally Registered', icon: BadgeCheck, onClick: openLicense },
-                { title: 'Fully Insured', desc: 'Complete Coverage', icon: ShieldCheck, onClick: openLicense },
-                { title: 'Expert Team', desc: 'Skilled & Experience', icon: Users },
-                { title: 'Quality Pro', desc: '100% Guaranteed', icon: Award },
-                { title: 'Always Ready', desc: '24/7 Availability', icon: Clock },
-              ].map((item, i) => (
-                <div 
-                  key={i}
-                  onClick={item.onClick}
-                  className={cn(
-                    "flex flex-col items-center text-center gap-4 md:gap-6 group transition-all",
-                    item.onClick && "cursor-pointer hover:scale-105"
-                  )}
-                >
+            <div className="grid reasons gap-6 md:gap-8 items-start">
+              {reasons.map(item => (
+                <div key={item.title} className="flex flex-col items-center text-center gap-4 md:gap-6 group transition-all">
                   <div className="w-12 h-12 md:w-16 md:h-16 bg-brand-gold/10 border border-brand-gold/20 rounded-2xl md:rounded-3xl flex items-center justify-center text-brand-gold group-hover:bg-brand-gold group-hover:text-brand-navy transition-all duration-300">
-                    <item.icon className="w-6 h-6 md:w-9 md:h-9" />
+                    <i aria-hidden="true" className={item.icon} />
                   </div>
                   <div className="space-y-1 md:space-y-2">
                     <h3 className="text-white font-black text-sm md:text-lg tracking-tight leading-tight flex flex-col items-center">
-                      <span>{item.title}</span>
-                      {item.onClick && <span className="text-[11px] text-brand-gold font-bold italic tracking-wider uppercase mt-1">(View Proof)</span>}
+                      {item.title}
                     </h3>
                     <p className="text-[11px] md:text-[11px] text-gray-400 font-bold uppercase tracking-wider leading-relaxed">{item.desc}</p>
                   </div>
@@ -556,35 +575,25 @@ const Home = () => {
               </Link>
             </div>
 
-            {/* Verified Corporate Projects */}
-            <div className="bg-white rounded-[60px] p-5 md:p-8 border border-gray-100 shadow-sm flex flex-col items-center h-full">
+            {/* Featured projects */}
+            <div id="projects" className="bg-white rounded-[60px] p-5 md:p-8 border border-gray-100 shadow-sm flex flex-col items-center h-full">
               <h3 className="text-brand-navy text-2xl md:text-3xl font-serif font-black mb-6 md:mb-8 uppercase tracking-tighter text-center">
-                Corporate Portfolio
+                Featured projects
               </h3>
-              
-              <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6 w-full mb-6 md:mb-8 flex-1">
-                {[
-                  { title: 'Radisson Blu', sub: 'Dubai Deira', img: '/park-inn-po-1.webp' },
-                  { title: 'M Gallery', sub: 'Palm Jumeirah', img: '/m-gallery-po-1.webp' },
-                  { title: 'Emaar Villas', sub: 'Dubai Hills', img: 'https://images.unsplash.com/photo-1512453979798-5ea266f8880c?q=80&w=600&fit=crop' },
-                  { title: 'Nakheel Mall', sub: 'Palm Jumeirah', img: 'https://images.unsplash.com/photo-1518684079-3c830dcef090?q=80&w=600&fit=crop' }
-                ].map((proj, i) => (
-                  <div key={i} className="space-y-4">
-                    <div className="aspect-[4/5.5] rounded-[24px] md:rounded-[32px] overflow-hidden relative shadow-lg group">
-                      <img src={proj.img} alt={proj.title} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" 
-                        onError={(e) => { (e.target as HTMLImageElement).src = `https://placehold.co/400x550/08264B/D9A520?text=${encodeURIComponent(proj.title)}` }}
-                        loading="lazy"
-                      />
-                      <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
-                      <div className="absolute bottom-2 left-2 right-2 md:bottom-3 md:left-3 md:right-3 flex flex-col gap-0.5">
-                        <span className="text-white text-[11px] md:text-[11px] font-black uppercase tracking-wider leading-none">{proj.title}</span>
-                        <span className="text-brand-gold text-[11px] md:text-[11px] font-bold uppercase tracking-widest">{proj.sub}</span>
-                      </div>
+              <div className="home-projects">
+                <p>Hospitality projects referenced by Home Rescue. Full details are published once documentation is confirmed.</p>
+                {projects.map(project => (
+                  <article key={project.name}>
+                    <i aria-hidden="true" className="fa-solid fa-hotel" />
+                    <div>
+                      <small>Hospitality technical services</small>
+                      <h4>{project.name}</h4>
+                      <p>{project.location}</p>
                     </div>
-                  </div>
+                  </article>
                 ))}
               </div>
-              
+
               <Link to="/portfolio" className="bg-brand-navy text-white px-10 py-4 md:px-12 md:py-5 rounded-2xl font-black text-xs uppercase tracking-widest hover:bg-brand-gold hover:text-brand-navy transition-all flex items-center gap-4 shadow-xl shadow-brand-navy/10 mt-auto">
                 VIEW ALL PROJECTS <ArrowRight className="w-4 h-4 md:w-5 md:h-5 text-brand-gold" />
               </Link>
@@ -595,154 +604,50 @@ const Home = () => {
       </section>
 
       {/* Reviews Section */}
-      <section className="py-12 md:py-12 bg-white px-6 md:px-8 overflow-hidden">
-        <div className="max-w-7xl mx-auto">
-          <div className="flex flex-col md:flex-row justify-between items-center mb-8 md:mb-10 gap-4 md:gap-6">
-            <div className="hidden md:flex flex-1"></div>
-            <h2 className="text-xl sm:text-2xl md:text-4xl text-brand-navy font-serif font-black uppercase tracking-widest text-center flex-1">
-              Client Testimonials
-            </h2>
-            <div className="flex-1 flex justify-center md:justify-end">
-              <div className="flex items-center gap-2.5">
-                <div className="flex gap-0.5 text-brand-gold">
-                  {[1,2,3,4,5].map(s => <Star key={s} className="w-3 h-3 md:w-4 md:h-4 fill-current" />)}
-                </div>
-                <span className="font-black text-brand-navy text-[11px] md:text-[11px] uppercase tracking-wider">4.9/5 Rating</span>
-              </div>
-            </div>
-          </div>
-
-          <div className="relative">
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              {testimonials.map((review, i) => (
-                <motion.div 
-                  key={i}
-                  initial={{opacity: 0, y: 20}}
-                  whileInView={{opacity: 1, y: 0}}
-                  transition={{delay: i * 0.1}}
-                  className="bg-white p-5 md:p-8 rounded-[40px] shadow-sm border border-gray-100 flex flex-col h-full gap-4"
-                >
-                  <div className="flex items-center gap-4">
-                    <span aria-hidden="true" className="w-14 h-14 rounded-2xl bg-brand-navy text-white flex items-center justify-center">{review.name.charAt(0)}</span>
-                    <div className="flex gap-0.5 text-brand-gold">
-                      {[1, 2, 3, 4, 5].map(s => <Star key={s} className="w-3 h-3 fill-current" />)}
-                    </div>
-                  </div>
-                  <p className="text-gray-600 text-[14px] leading-relaxed font-medium flex-1 italic opacity-90">"{review.text}"</p>
-                  <div className="pt-4 border-t border-gray-50">
-                    <div className="font-black text-brand-navy text-sm uppercase tracking-tight">{review.name}</div>
-                    <div className="text-[11px] text-gray-400 font-black uppercase tracking-[0.15em] pt-0.5">{review.loc}</div>
-                  </div>
-                </motion.div>
-              ))}
-            </div>
-            {/* Carousel Controls */}
-            <div className="absolute top-1/2 -left-12 -translate-y-1/2 hidden xl:block">
-               <button className="w-10 h-10 rounded-full border border-gray-200 flex items-center justify-center text-brand-navy hover:bg-brand-navy hover:text-white transition-all">
-                 <i className="fa-solid fa-chevron-left"></i>
-               </button>
-            </div>
-            <div className="absolute top-1/2 -right-12 -translate-y-1/2 hidden xl:block">
-               <button className="w-10 h-10 rounded-full border border-gray-200 flex items-center justify-center text-brand-navy hover:bg-brand-navy hover:text-white transition-all">
-                 <i className="fa-solid fa-chevron-right"></i>
-               </button>
-            </div>
-            {/* Dots */}
-            <div className="flex justify-center gap-2 mt-12">
-               <div className="w-2 h-2 rounded-full bg-brand-gold"></div>
-               <div className="w-2 h-2 rounded-full bg-gray-200"></div>
-               <div className="w-2 h-2 rounded-full bg-gray-200"></div>
-            </div>
-
-            <div className="mt-12 text-center">
-              <a 
-                href="https://www.google.com/search?q=Resqhome+UAE+Dubai" 
-                target="_blank" 
-                referrerPolicy="no-referrer"
-                className="inline-flex items-center gap-3 bg-white border border-gray-200 hover:border-brand-gold text-brand-navy hover:text-brand-gold px-6 py-3 rounded-2xl font-black text-xs uppercase tracking-widest transition-all shadow-sm hover:shadow-md cursor-pointer active:scale-95"
-              >
-                <i className="fa-brands fa-google text-brand-gold"></i>
-                Read all reviews on Google
-              </a>
-            </div>
+      <section id="reviews" className="py-12 md:py-12 bg-white px-6 md:px-8 overflow-hidden">
+        <div className="home-feedback">
+          <div className="cap">Client feedback</div>
+          <h2>Client reviews</h2>
+          <p>We only publish verified customer reviews. Read what clients say about Home Rescue on Google, or contact us to speak with the team directly.</p>
+          <div className="home-actions">
+            <a className="home-link" href="https://www.google.com/search?q=HOME+RESCUE+TECHNICAL+SERVICES+Dubai+reviews" target="_blank" rel="noopener noreferrer">
+              <i className="fa-brands fa-google" aria-hidden="true" />Google Reviews
+            </a>
+            <Link className="home-link secondary" to="/contact">Contact us →</Link>
           </div>
         </div>
       </section>
 
       {/* FAQ Accordion Section */}
-      <section className="py-12 md:py-12 px-6 md:px-8 bg-[#faf9f6]/35 border-t border-b border-gray-100">
+      <section id="faq" className="py-12 md:py-12 px-6 md:px-8 bg-[#faf9f6]/35 border-t border-b border-gray-100">
         <div className="max-w-4xl mx-auto">
           <div className="text-center space-y-2 md:space-y-3 mb-8 md:mb-10">
-            <span className="text-brand-gold font-black tracking-[0.4em] uppercase text-[11px] md:text-[11px] block">GOT QUESTIONS?</span>
+            <span className="text-brand-gold font-black tracking-[0.4em] uppercase text-[11px] md:text-[11px] block">FAQ</span>
             <h2 className="text-2xl sm:text-3xl md:text-4xl text-brand-navy font-serif font-black uppercase tracking-tight">
-              Frequently Asked <span className="text-brand-gold italic">Questions</span>
+              Frequently asked <span className="text-brand-gold italic">questions</span>
             </h2>
             <div className="w-16 h-1 bg-brand-gold mx-auto"></div>
           </div>
 
           <div className="space-y-4">
-            {[
-              {
-                q: "What is your response time for emergencies?",
-                a: "For emergency bookings, our certified technicians are dispatched instantly and typically arrive at your doorstep anywhere in Dubai within 1 to 2 hours."
-              },
-              {
-                q: "Which areas in the UAE do you cover?",
-                a: "We proudly serve residential and commercial clients across all 7 Emirates of the UAE, including Dubai, Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Fujairah, and Umm Al Quwain."
-              },
-              {
-                q: "Are you licensed and insured?",
-                a: "Yes, Home Rescue is fully legally registered and licensed under the Dubai Department of Economy and Tourism (DET), and we hold comprehensive public liability insurance so your property is 100% covered."
-              },
-              {
-                q: "Do you bring your own tools and materials?",
-                a: "Yes, our maintenance specialists arrive in fully-equipped service vehicles stocked with professional tools and standard consumables. We can also procure high-quality materials and parts with full manufacturer warranties on your behalf."
-              },
-              {
-                q: "What payment methods do you accept?",
-                a: "We offer flexible, convenient payment options including Cash, credit/debit Card payments, and direct online Bank Transfers. All invoices are provided digitally with transparent breakdowns."
-              },
-              {
-                q: "Is there any warranty or guarantee on your work?",
-                a: "Absolutely. All our services are backed by a robust 100% quality guarantee. If you encounter any issues with the completed work, contact our 24/7 helpline and we will resolve it promptly at zero additional cost."
-              }
-            ].map((item, idx) => {
-              const isOpen = openFaq === idx;
-              return (
-                <div key={idx} className="border border-gray-100 rounded-[24px] overflow-hidden bg-[#fafafa]">
-                  <button
-                    onClick={() => setOpenFaq(isOpen ? null : idx)}
-                    className="w-full flex items-center justify-between p-6 text-left font-black text-brand-navy text-sm md:text-base tracking-tight hover:text-brand-gold transition-colors duration-200 outline-none cursor-pointer"
-                  >
-                    <span className="uppercase">{item.q}</span>
-                    <span className="text-brand-gold text-lg md:text-xl font-black shrink-0 ml-4">
-                      {isOpen ? "−" : "+"}
-                    </span>
-                  </button>
-                  <div
-                    className={cn(
-                      "transition-all duration-300 ease-in-out overflow-hidden",
-                      isOpen ? "max-h-[300px] border-t border-gray-100/50" : "max-h-0"
-                    )}
-                  >
-                    <div className="p-6 text-xs md:text-sm text-gray-500 leading-relaxed font-bold bg-white">
-                      {item.a}
-                    </div>
-                  </div>
-                </div>
-              );
-            })}
+            {questions.map(item => <React.Fragment key={item.q}><HomeQuestion item={item} /></React.Fragment>)}
+            <details id="more-questions">
+              <summary>More about insurance, materials and warranties</summary>
+              <div className="space-y-4">
+                {additionalQuestions.map(item => <React.Fragment key={item.q}><HomeQuestion item={item} /></React.Fragment>)}
+              </div>
+            </details>
           </div>
         </div>
       </section>
 
       {/* Unified UAE & CTA Section */}
-      <section className="px-6 md:px-8 pb-10 md:pb-14">
+      <section id="coverage" className="px-6 md:px-8 pb-10 md:pb-14">
         <div className="max-w-7xl mx-auto flex flex-col lg:flex-row rounded-3xl md:rounded-[50px] overflow-hidden shadow-2xl border border-gray-100/10">
           {/* Left: UAE Coverage */}
           <div className="lg:w-1/2 bg-[#08264B] p-5 md:p-8 lg:p-10 text-center flex flex-col justify-center gap-6 md:gap-8">
             <h2 className="text-white text-2xl md:text-3xl font-serif font-black uppercase tracking-widest leading-tight">
-              Proudly Serving <br className="hidden sm:block" /> All 7 Emirates
+              Serving the seven emirates
             </h2>
             <div className="grid grid-cols-4 sm:grid-cols-7 lg:grid-cols-4 xl:grid-cols-7 gap-y-6 md:gap-y-10 gap-x-4 md:gap-x-6 justify-center">
               {[
@@ -750,9 +655,10 @@ const Home = () => {
                 {name: 'Abu Dhabi', icon: 'fa-solid fa-mosque'},
                 {name: 'Sharjah', icon: 'fa-solid fa-landmark'},
                 {name: 'Ajman', icon: 'fa-solid fa-ship'},
-                {name: 'RAK', icon: 'fa-solid fa-mountain-sun'},
+                {name: 'Ras Al Khaimah', icon: 'fa-solid fa-mountain-sun'},
                 {name: 'Fujairah', icon: 'fa-solid fa-umbrella-beach'},
-                {name: 'UAE', icon: 'fa-solid fa-globe'}
+                {name: 'Umm Al Quwain', icon: 'fa-solid fa-water'},
+                {name: 'UAE · Coverage', icon: 'fa-solid fa-globe'}
               ].map((emirate) => (
                 <div key={emirate.name} className="flex flex-col items-center gap-3 md:gap-4 transition-transform hover:scale-110">
                   <div className="w-10 h-10 md:w-14 md:h-14 bg-white/5 rounded-xl md:rounded-2xl flex items-center justify-center text-white/30 border border-white/5 shrink-0">
@@ -764,14 +670,14 @@ const Home = () => {
             </div>
           </div>
 
-          {/* Right: GET FREE QUOTE */}
-          <div className="lg:w-1/2 bg-brand-gold p-5 md:p-8 lg:p-10 text-center flex flex-col justify-center gap-6 md:gap-8">
+          {/* Contact */}
+          <div id="contact" className="lg:w-1/2 bg-brand-gold p-5 md:p-8 lg:p-10 text-center flex flex-col justify-center gap-6 md:gap-8">
             <div className="space-y-2 md:space-y-3">
               <h2 className="text-white text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-serif font-black uppercase tracking-tighter leading-none">
-                Get Your Free <br className="hidden sm:block" /> Quote Today!
+                Need Professional Technical Assistance?
               </h2>
               <p className="text-white font-bold text-sm md:text-lg max-w-md mx-auto opacity-90">
-                Professional technical services at your doorstep across UAE.
+                Get in touch with Home Rescue Technical Services for professional property maintenance and technical solutions.
               </p>
             </div>
             <div className="flex flex-col sm:flex-row gap-4 md:gap-5 pt-2 md:pt-4 justify-center">

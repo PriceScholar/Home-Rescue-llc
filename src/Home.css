@@ -1,0 +1,91 @@
+:where(.resq-home) #faq button[aria-expanded=true]+div { max-height: none; }
+:where(.resq-home) #faq button[aria-expanded=true] span:last-child { color: #0b294a; }
+:where(.resq-home) #more-questions>summary { padding: 21px 22px; color: #09284b; list-style: inside disclosure-closed; font-size: 14px; font-weight: 800; }
+:where(.resq-home) #more-questions[open]>summary { list-style: inside disclosure-open; }
+.resq-home #banner h1 { text-wrap: balance; letter-spacing: -.04em; }
+:where(.resq-home) .bannerTools { display: flex; align-items: center; gap: 9px; flex-wrap: wrap; margin-block: 20px !important; }
+:where(.resq-home) .bannerTools button { font-size: 11px; width: 35px; height: 35px; border-radius: 50%; font-weight: 800; border: 1px solid #ffffff69; color: white; }
+:where(.resq-home) .bannerTools button[aria-pressed=true] { background: #d9a520; color: #08264b; border-color: #d9a520; }
+:where(.resq-home) .bannerTools a { color: white; font-size: 13px; font-weight: 700; margin-left: 10px; }
+:where(.resq-home) .bannerTools a span { color: #edbd45; padding-left: 5px; }
+:where(.resq-home) .serviceLine { color: #536477; font-size: 15px; line-height: 1.6; margin: 14px auto 0; max-width: 640px; }
+:where(.resq-home) #about { padding: 62px 32px; background: #f6f8fb; }
+:where(.resq-home) .inside { max-width: 1216px; margin: auto; display: grid; grid-template-columns: 43fr 57fr; gap: 6%; align-items: center; }
+:where(.resq-home) .inside .photo { position: relative; height: 100%; min-height: 410px; }
+:where(.resq-home) .inside .photo img { width: 100%; height: 100%; object-fit: cover; position: absolute; inset: 0; border-radius: 36px; }
+:where(.resq-home) .inside .photo div { position: absolute; bottom: 20px; left: 20px; background: #09284b; color: white; border-radius: 22px; padding: 18px 24px; font-size: 12px; font-weight: 800; }
+:where(.resq-home) .inside .photo strong { display: block; font: 700 38px 'Playfair Display',Georgia; color: #e6b231; }
+:where(.resq-home) .cap { color: #a87905; letter-spacing: .31em; font-size: 11px; font-weight: 900; text-transform: uppercase; }
+:where(.resq-home) .inside h2,:where(.resq-home) .home-feedback h2 { font: 700 clamp(30px,3.6vw,46px)/1.13 'Playfair Display',Georgia; color: #08264b; letter-spacing: -.025em; margin: 12px 0 20px; }
+:where(.resq-home) .inside p,:where(.resq-home) .home-feedback p,:where(.resq-home) .home-projects p { font-size: 15px; color: #536477; line-height: 1.7; margin: 12px 0; }
+:where(.resq-home) .inside ul { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 16px; margin: 22px 0; }
+:where(.resq-home) .inside li { font-size: 13px; font-weight: 700; color: #09284b; display: flex; gap: 10px; }
+:where(.resq-home) .inside li:before { content: '✓'; color: #b48711; }
+:where(.resq-home) .home-link { display: inline-flex; border-radius: 16px; color: white; background: #08264b; align-items: center; justify-content: center; gap: 12px; padding: 16px 24px; font-size: 11px; text-transform: uppercase; font-weight: 900; letter-spacing: .12em; }
+:where(.resq-home) .home-link span,:where(.resq-home) .home-link i { color: #e9b437; }
+:where(.resq-home) .home-link:hover { background: #123d6c; }
+:where(.resq-home) .home-link.secondary { background: white; border: 1px solid #e2e7ed; color: #08264b; }
+:where(.resq-home) .home-link.secondary:hover { background: #f5f7fb; }
+:where(.resq-home) .reasons { grid-template-columns: repeat(3,1fr); margin: 32px auto 0; max-width: 1100px; }
+:where(.resq-home) .reasons>div { gap: 12px; cursor: default; }
+:where(.resq-home) .reasons i { font-size: 23px; }
+:where(.resq-home) .reasons p { color: #c0ccda; font-size: 14px; line-height: 1.5; letter-spacing: 0; text-transform: none; max-width: 265px; font-weight: 500; }
+:where(.resq-home) .home-projects { width: 100%; margin-bottom: 20px; }
+:where(.resq-home) .home-projects>p { margin: 0 0 12px; font-size: 14px; }
+:where(.resq-home) .home-projects article { display: flex; gap: 18px; align-items: center; border-top: 1px solid #e4eaf0; padding: 16px 0; }
+:where(.resq-home) .home-projects i { display: grid; place-items: center; color: #926905; background: #fff5db; border-radius: 16px; width: 50px; height: 50px; flex-shrink: 0; font-size: 19px; }
+:where(.resq-home) .home-projects small { font-size: 10px; color: #8b6710; letter-spacing: .15em; text-transform: uppercase; font-weight: bold; }
+:where(.resq-home) .home-projects h4 { font: 700 21px/1.3 'Playfair Display',Georgia; color: #09284b; margin: 3px 0; }
+:where(.resq-home) .home-projects article p { margin: 0; font-size: 13px; }
+.resq-home #reviews { background: #f7f9fc; }
+:where(.resq-home) .home-feedback { max-width: 660px; text-align: center; margin: auto; }
+:where(.resq-home) .home-actions { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-top: 24px; }
+.resq-home #coverage .grid { grid-template-columns: repeat(4,1fr); gap: 18px 8px; }
+.resq-home #coverage .grid span { font-size: 10px; letter-spacing: .05em; color: #d9e2ed; }
+.resq-home #contact h2 { font-size: clamp(25px,3vw,41px); line-height: 1.1; text-transform: none; letter-spacing: -.02em; }
+.resq-home #contact p { font-size: 16px; line-height: 1.55; }
+.resq-home #contact h2,.resq-home #contact p { color: #08264b; }
+.resq-home #figures .space-y-0>div:last-child { letter-spacing: .11em; line-height: 1.4; }
+.resq-home #services h3 { overflow-wrap: anywhere; }
+@media (max-width:1023px) {
+  :where(.resq-home) .bannerTools { justify-content: center; }
+  :where(.resq-home) .inside { grid-template-columns: 1fr; gap: 24px; }
+  :where(.resq-home) .inside .photo { min-height: 300px; }
+  .resq-home #banner p { max-width: 560px; }
+}
+@media (max-width:767px) {
+  :where(.resq-home) .reasons { grid-template-columns: 1fr 1fr; gap: 24px 15px; }
+  :where(.resq-home) .reasons p { font-size: 12px; }
+  :where(.resq-home) .reasons i { font-size: 18px; }
+  :where(.resq-home) #about { padding: 36px 22px; }
+  :where(.resq-home) .inside .photo { min-height: 230px; }
+  :where(.resq-home) .inside .photo img { border-radius: 26px; }
+  :where(.resq-home) .inside .photo div { padding: 11px 15px; bottom: 14px; left: 14px; }
+  :where(.resq-home) .inside .photo strong { font-size: 26px; }
+  :where(.resq-home) .inside ul { grid-template-columns: 1fr; }
+  :where(.resq-home) .serviceLine { font-size: 13px; margin: 12px 12px 0; }
+  :where(.resq-home) .home-projects h4 { font-size: 18px; }
+  :where(.resq-home) .home-projects i { width: 40px; height: 40px; }
+  :where(.resq-home) .home-projects article { gap: 12px; }
+  :where(.resq-home) .home-projects small { font-size: 9px; }
+  :where(.resq-home) .bannerTools { gap: 6px; }
+  :where(.resq-home) .bannerTools a { margin-left: 3px; font-size: 11px; }
+  :where(.resq-home) .bannerTools button { width: 31px; height: 31px; }
+  .resq-home #services .grid p { display: block; font-size: 11px; line-height: 1.4; }
+  .resq-home #coverage .grid span { font-size: 9px; letter-spacing: 0; }
+}
+@media (max-width:767px) {
+  .resq-home #services .grid { gap: 8px; }
+  .resq-home #services .grid h3 { font-size: 11px; }
+  .resq-home #services .grid>div { min-width: 0; }
+  .resq-home #services .grid>div a>div:last-child>div { letter-spacing: .04em; }
+}
+.resq-home #banner h1 { font-size: clamp(30px,5vw,72px); }
+@media (min-width:1024px) {
+  .resq-home #banner h1 { font-size: clamp(46px,4.65vw,67px); }
+  .resq-home #banner .bannerTools { margin-block: 16px !important; }
+  .resq-home #banner .bannerTools+div { margin-bottom: 24px; }
+}
+:where(.resq-home) #services { scroll-margin-top: 76px; }
+:where(.resq-home) .bannerTools button,:where(.resq-home) #more-questions summary { cursor: pointer; }
+:where(.resq-home) #faq button:focus-visible,:where(.resq-home) .bannerTools button:focus-visible,:where(.resq-home) .bannerTools a:focus-visible { outline: 3px solid #238eea; outline-offset: 2px; }
