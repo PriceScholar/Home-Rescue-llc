@@ -26,6 +26,8 @@ import { useBooking } from './components/BookingModal';
 import { trackWhatsAppConversion, trackPhoneConversion } from './utils/trackConversion';
 import { AcCleaningLanding } from './components/AcCleaningLanding';
 import { servicePages, ServiceSections, ServiceEnquiry, CustomerReviews, messageUrl, fallbackImage } from './servicePages/ServiceSections';
+import { serviceCopy, copyForPath } from './servicePages/ServiceAdditions';
+import { ServiceFooter } from './servicePages/ServiceFooter';
 import AcBrandsSection from './components/AcBrandsSection';
 
 const AC_BRAND_SERVICE_IDS = [
@@ -146,6 +148,7 @@ const ServiceDetail: React.FC<ServiceDetailProps> = ({ serviceIdOverride }) => {
     return <ExistingLanding serviceIdOverride={serviceIdOverride} />;
   }
 
+  const copy = serviceCopy[effectiveId];
   const data = servicesData[effectiveId];
   const isWoodenWorkCategory = effectiveId === 'wooden-work';
   const isWoodenWorkSub = WOODEN_WORK_SUBS.includes(effectiveId);
@@ -330,7 +333,7 @@ const ServiceDetail: React.FC<ServiceDetailProps> = ({ serviceIdOverride }) => {
                 >
                   <div className="w-8 h-[1px] bg-brand-red"></div>
                   <span className="text-brand-red font-bold text-[11px] md:text-[11px] uppercase tracking-[0.3em] rounded">
-                    {page.directory ? 'Home Rescue · Dubai' : 'Bespoke Technical Solution'}
+                    {copy?.parent ? copyForPath(copy.parent).label : page.directory ? 'Home Rescue · Dubai' : 'Bespoke Technical Solution'}
                   </span>
                 </motion.div>
                 <motion.h1 
@@ -339,7 +342,7 @@ const ServiceDetail: React.FC<ServiceDetailProps> = ({ serviceIdOverride }) => {
                   transition={{delay: 0.1}}
                   className="text-4xl sm:text-5xl md:text-7xl font-serif text-brand-navy leading-tight font-bold"
                 >
-                  {page.title}
+                  {copy?.title ?? page.title}
                 </motion.h1>
                 <motion.p 
                   initial={false}
@@ -347,7 +350,7 @@ const ServiceDetail: React.FC<ServiceDetailProps> = ({ serviceIdOverride }) => {
                   transition={{delay: 0.2}}
                   className="text-gray-500 leading-relaxed text-lg md:text-xl font-light"
                 >
-                  {page.intro}
+                  {copy?.intro ?? page.intro}
                 </motion.p>
               </div>
 
@@ -405,15 +408,15 @@ const ServiceDetail: React.FC<ServiceDetailProps> = ({ serviceIdOverride }) => {
         </div>
       </section>
 
-      <ServiceSections page={page} />
+      <ServiceSections page={page} copy={copy} />
       <VerifiedProjects servicePage />
       {/* Final CTA */}
       <section className="py-12 md:py-12 px-6 md:px-8">
         <div className="max-w-6xl mx-auto bg-brand-navy rounded-3xl md:rounded-[4rem] p-6 md:p-12 text-center text-white relative overflow-hidden shadow-2xl">
           <div className="absolute inset-0 bg-brand-gold/5 blur-3xl rounded-full scale-150"></div>
           <div className="relative z-10 max-w-3xl mx-auto space-y-8 md:space-y-10">
-            <h2 className="text-3xl md:text-7xl font-serif font-bold leading-tight">Elite Support for Premier Properties</h2>
-            <p className="text-lg md:text-xl text-white/60">Contact Home Rescue to confirm availability in your Dubai community.</p>
+            <h2 className="text-3xl md:text-7xl font-serif font-bold leading-tight">{copy ? 'Discuss this service with our team' : 'Elite Support for Premier Properties'}</h2>
+            <p className="text-lg md:text-xl text-white/60">{copy ? 'Share your requirements by phone, WhatsApp or the contact form.' : 'Contact Home Rescue to confirm availability in your Dubai community.'}</p>
             <div className="flex flex-wrap justify-center gap-4 md:gap-6 pt-4 md:pt-6">
               <a 
                 href="tel:+971524524295"
@@ -430,7 +433,7 @@ const ServiceDetail: React.FC<ServiceDetailProps> = ({ serviceIdOverride }) => {
       </section>
 
       <CustomerReviews />
-      <Footer />
+      {copy ? <ServiceFooter /> : <Footer />}
     </div>
   );
 };

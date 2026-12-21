@@ -1,0 +1,4950 @@
+{
+  "paint-work": {
+    "title": "Painting Services in Dubai & the UAE",
+    "label": "Painting Services",
+    "intro": "Interior and exterior painting solutions",
+    "steps": [
+      "Share the rooms, surfaces and finish you have in mind",
+      "Surfaces are checked and the preparation scope is agreed",
+      "Furniture and floors are protected before work starts",
+      "Coats are applied and the finish is checked with you"
+    ],
+    "benefits": [
+      "Preparation-led finishes that last",
+      "Residential, villa and commercial experience",
+      "Tidy site practices and protected furnishings"
+    ],
+    "faq": [
+      [
+        "Do I need to choose the paint myself?",
+        "You can specify a brand and colour, or discuss options with the team. Share your preferences when you contact us."
+      ],
+      [
+        "Do you paint both homes and offices?",
+        "Yes. Home Rescue works on residential and commercial properties."
+      ]
+    ],
+    "overview": [
+      "From a single feature wall to a complete villa, Home Rescue provides painting for homes, offices and commercial properties across the UAE. Good painting is mostly preparation, so every job starts with the surface.",
+      "Strong sun, dust and coastal humidity are tough on paint in Dubai. Exteriors fade, bathrooms develop damp marks and rental turnovers need quick refreshes. Home Rescue plans painting around these conditions for apartments, villas and offices."
+    ],
+    "related": [
+      "/services/ac-maintenance",
+      "/services/plumbing-services",
+      "/services/electrical-services"
+    ]
+  },
+  "wall-painting": {
+    "title": "Wall Painting in Dubai",
+    "label": "Wall Painting",
+    "intro": "Wall painting refreshes tired rooms and protects plaster from everyday wear. Home Rescue prepares the surface, applies the agreed colour and leaves a clean, even finish in apartments, villas and offices.",
+    "steps": [
+      "Share the rooms, surfaces and finish you have in mind",
+      "Surfaces are checked and the preparation scope is agreed",
+      "Furniture and floors are protected before work starts",
+      "Coats are applied and the finish is checked with you"
+    ],
+    "benefits": [
+      "Preparation-led finishes that last",
+      "Residential, villa and commercial experience",
+      "Tidy site practices and protected furnishings"
+    ],
+    "faq": [
+      [
+        "Can you match an existing wall colour?",
+        "Colour matching is possible from a paint code or sample, but ageing can cause small differences. Share the details when you contact the team."
+      ],
+      [
+        "Do I need to choose the paint myself?",
+        "You can specify a brand and colour, or discuss options with the team. Share your preferences when you contact us."
+      ]
+    ],
+    "parent": "/services/paint-work",
+    "issueTitle": "When you need wall painting",
+    "issues": [
+      "Faded, stained or scuffed walls",
+      "Hairline cracks and uneven plaster",
+      "A colour change after a tenancy or move-in"
+    ],
+    "scope": [
+      "Surface cleaning, filling and sanding",
+      "Primer or sealer where the wall needs it",
+      "Two-coat application with edges masked and furniture protected"
+    ],
+    "related": [
+      "/services/interior-painting",
+      "/services/exterior-painting",
+      "/services/texture-painting",
+      "/services/enamel-painting"
+    ]
+  },
+  "interior-painting": {
+    "title": "Interior Painting in Dubai",
+    "label": "Interior Painting",
+    "intro": "Interior painting covers whole rooms or entire homes, including walls, ceilings, doors and trim. The work is planned room by room so you can keep living or operating around it.",
+    "steps": [
+      "Share the rooms, surfaces and finish you have in mind",
+      "Surfaces are checked and the preparation scope is agreed",
+      "Furniture and floors are protected before work starts",
+      "Coats are applied and the finish is checked with you"
+    ],
+    "benefits": [
+      "Preparation-led finishes that last",
+      "Residential, villa and commercial experience",
+      "Tidy site practices and protected furnishings"
+    ],
+    "faq": [
+      [
+        "Do I need to move out during interior painting?",
+        "Usually not, but furniture may need to be grouped or covered. The team can advise on the best sequence for your property."
+      ],
+      [
+        "Do I need to choose the paint myself?",
+        "You can specify a brand and colour, or discuss options with the team. Share your preferences when you contact us."
+      ]
+    ],
+    "parent": "/services/paint-work",
+    "issueTitle": "When you need interior painting",
+    "issues": [
+      "Humidity marks and peeling paint in bathrooms or kitchens",
+      "Dated colour schemes before moving in or selling",
+      "Ceilings and woodwork that no longer match the walls"
+    ],
+    "scope": [
+      "Room-by-room scope and colour planning",
+      "Protection of floors, fixtures and furniture",
+      "Finishing of walls, ceilings and joinery as agreed"
+    ],
+    "related": [
+      "/services/exterior-painting",
+      "/services/texture-painting",
+      "/services/enamel-painting",
+      "/services/protective-coating"
+    ]
+  },
+  "exterior-painting": {
+    "title": "Exterior Painting in Dubai",
+    "label": "Exterior Painting",
+    "intro": "Exterior painting protects building facades, boundary walls and external joinery from strong sun, dust and humidity. Surface preparation matters as much as the paint itself.",
+    "steps": [
+      "Share the rooms, surfaces and finish you have in mind",
+      "Surfaces are checked and the preparation scope is agreed",
+      "Furniture and floors are protected before work starts",
+      "Coats are applied and the finish is checked with you"
+    ],
+    "benefits": [
+      "Preparation-led finishes that last",
+      "Residential, villa and commercial experience",
+      "Tidy site practices and protected furnishings"
+    ],
+    "faq": [
+      [
+        "Is exterior painting affected by weather?",
+        "Work is best planned for dry conditions. The team schedules around the weather and the access your building requires."
+      ],
+      [
+        "Do I need to choose the paint myself?",
+        "You can specify a brand and colour, or discuss options with the team. Share your preferences when you contact us."
+      ]
+    ],
+    "parent": "/services/paint-work",
+    "issueTitle": "When you need exterior painting",
+    "issues": [
+      "Sun-faded or chalking facades",
+      "Cracks, flaking paint and dirt build-up",
+      "Boundary walls and gates in need of refinishing"
+    ],
+    "scope": [
+      "Pressure cleaning and crack repair as scoped",
+      "Exterior-grade primer and weather-resistant paint",
+      "Access arrangements suited to villas and low-rise buildings"
+    ],
+    "related": [
+      "/services/texture-painting",
+      "/services/enamel-painting",
+      "/services/protective-coating",
+      "/services/villa-painting"
+    ]
+  },
+  "texture-painting": {
+    "title": "Texture Painting in Dubai",
+    "label": "Texture Painting",
+    "intro": "Texture painting adds depth to feature walls, majlis areas, reception walls and exteriors. Finishes range from subtle sand effects to bolder patterns, chosen to suit the room.",
+    "steps": [
+      "Share the rooms, surfaces and finish you have in mind",
+      "Surfaces are checked and the preparation scope is agreed",
+      "Furniture and floors are protected before work starts",
+      "Coats are applied and the finish is checked with you"
+    ],
+    "benefits": [
+      "Preparation-led finishes that last",
+      "Residential, villa and commercial experience",
+      "Tidy site practices and protected furnishings"
+    ],
+    "faq": [
+      [
+        "Can texture paint be applied over existing paint?",
+        "In most cases yes, after the existing surface is checked, cleaned and primed. The team will assess your wall first."
+      ],
+      [
+        "Do I need to choose the paint myself?",
+        "You can specify a brand and colour, or discuss options with the team. Share your preferences when you contact us."
+      ]
+    ],
+    "parent": "/services/paint-work",
+    "issueTitle": "When you need texture painting",
+    "issues": [
+      "Plain walls that lack character",
+      "Imperfect plaster that needs a finish that hides it",
+      "Feature walls behind TVs, beds or reception desks"
+    ],
+    "scope": [
+      "Sample patch to approve the finish",
+      "Base coat and textured coat application",
+      "Protective topcoat where required"
+    ],
+    "related": [
+      "/services/enamel-painting",
+      "/services/protective-coating",
+      "/services/villa-painting",
+      "/services/office-painting"
+    ]
+  },
+  "enamel-painting": {
+    "title": "Enamel Painting in Dubai",
+    "label": "Enamel Painting",
+    "intro": "Enamel gives a hard-wearing, easy-to-clean finish for doors, frames, railings, cabinets and metalwork. It suits high-touch surfaces that standard emulsion cannot protect.",
+    "steps": [
+      "Share the rooms, surfaces and finish you have in mind",
+      "Surfaces are checked and the preparation scope is agreed",
+      "Furniture and floors are protected before work starts",
+      "Coats are applied and the finish is checked with you"
+    ],
+    "benefits": [
+      "Preparation-led finishes that last",
+      "Residential, villa and commercial experience",
+      "Tidy site practices and protected furnishings"
+    ],
+    "faq": [
+      [
+        "What surfaces can be enamel painted?",
+        "Wood, metal and previously painted joinery are common. The team confirms the right system after seeing the surface."
+      ],
+      [
+        "Do I need to choose the paint myself?",
+        "You can specify a brand and colour, or discuss options with the team. Share your preferences when you contact us."
+      ]
+    ],
+    "parent": "/services/paint-work",
+    "issueTitle": "When you need enamel painting",
+    "issues": [
+      "Chipped or yellowing doors and frames",
+      "Rusting gates, grilles and railings",
+      "Worn cabinets and skirting"
+    ],
+    "scope": [
+      "Sanding, degreasing and rust treatment",
+      "Suitable primer for wood or metal",
+      "Brush or spray enamel finish in the agreed sheen"
+    ],
+    "related": [
+      "/services/protective-coating",
+      "/services/villa-painting",
+      "/services/office-painting",
+      "/services/wall-painting"
+    ]
+  },
+  "protective-coating": {
+    "title": "Protective Coatings in Dubai",
+    "label": "Protective Coatings",
+    "intro": "Protective coatings add a functional layer to walls, floors, roofs and metal surfaces that face moisture, heat or wear. The right system depends on the substrate and exposure.",
+    "steps": [
+      "Share the rooms, surfaces and finish you have in mind",
+      "Surfaces are checked and the preparation scope is agreed",
+      "Furniture and floors are protected before work starts",
+      "Coats are applied and the finish is checked with you"
+    ],
+    "benefits": [
+      "Preparation-led finishes that last",
+      "Residential, villa and commercial experience",
+      "Tidy site practices and protected furnishings"
+    ],
+    "faq": [
+      [
+        "Are protective coatings only for exteriors?",
+        "No. They are also used indoors on wet areas, utility rooms and metal fittings, depending on the product used."
+      ],
+      [
+        "Do I need to choose the paint myself?",
+        "You can specify a brand and colour, or discuss options with the team. Share your preferences when you contact us."
+      ]
+    ],
+    "parent": "/services/paint-work",
+    "issueTitle": "When you need protective coatings",
+    "issues": [
+      "Damp-prone walls and basements",
+      "Metal surfaces exposed to humidity",
+      "Roofs and terraces that weather quickly"
+    ],
+    "scope": [
+      "Substrate inspection and preparation",
+      "Selection of a suitable coating system",
+      "Even application and curing as per product guidance"
+    ],
+    "related": [
+      "/services/villa-painting",
+      "/services/office-painting",
+      "/services/wall-painting",
+      "/services/interior-painting"
+    ]
+  },
+  "villa-painting": {
+    "title": "Villa Painting in Dubai",
+    "label": "Villa Painting",
+    "intro": "Villa painting is planned as a complete project: facade, boundary wall, interiors, ceilings, doors and outdoor features. A single coordinated team keeps colours and finishes consistent.",
+    "steps": [
+      "Share the rooms, surfaces and finish you have in mind",
+      "Surfaces are checked and the preparation scope is agreed",
+      "Furniture and floors are protected before work starts",
+      "Coats are applied and the finish is checked with you"
+    ],
+    "benefits": [
+      "Preparation-led finishes that last",
+      "Residential, villa and commercial experience",
+      "Tidy site practices and protected furnishings"
+    ],
+    "faq": [
+      [
+        "Can the villa be painted in phases?",
+        "Yes. Many owners split interior and exterior work or paint floor by floor. Discuss your preference with the team."
+      ],
+      [
+        "Do I need to choose the paint myself?",
+        "You can specify a brand and colour, or discuss options with the team. Share your preferences when you contact us."
+      ]
+    ],
+    "parent": "/services/paint-work",
+    "issueTitle": "When you need villa painting",
+    "issues": [
+      "Large surface areas that need planning",
+      "Different exposure inside and out",
+      "Pre-handover or tenancy repainting"
+    ],
+    "scope": [
+      "Walk-through to define interior and exterior scope",
+      "Colour consultation and phased work plan",
+      "Final snag check with you before completion"
+    ],
+    "related": [
+      "/services/office-painting",
+      "/services/wall-painting",
+      "/services/interior-painting",
+      "/services/exterior-painting"
+    ]
+  },
+  "office-painting": {
+    "title": "Office Painting in Dubai",
+    "label": "Office Painting",
+    "intro": "Office painting is scheduled to limit disruption to staff and customers. Neutral and branded colour schemes are both possible, with clean edges and tidy site practices.",
+    "steps": [
+      "Share the rooms, surfaces and finish you have in mind",
+      "Surfaces are checked and the preparation scope is agreed",
+      "Furniture and floors are protected before work starts",
+      "Coats are applied and the finish is checked with you"
+    ],
+    "benefits": [
+      "Preparation-led finishes that last",
+      "Residential, villa and commercial experience",
+      "Tidy site practices and protected furnishings"
+    ],
+    "faq": [
+      [
+        "Can office painting be done outside working hours?",
+        "Scheduling is arranged with the team based on your building rules and the size of the space."
+      ],
+      [
+        "Do I need to choose the paint myself?",
+        "You can specify a brand and colour, or discuss options with the team. Share your preferences when you contact us."
+      ]
+    ],
+    "parent": "/services/paint-work",
+    "issueTitle": "When you need office painting",
+    "issues": [
+      "Scuffed corridors and meeting rooms",
+      "Refresh before a lease handover or fit-out",
+      "Brand colours for reception areas"
+    ],
+    "scope": [
+      "Out-of-hours or phased scheduling by agreement",
+      "Protection of desks, equipment and flooring",
+      "Walls, ceilings and joinery finished to the agreed scope"
+    ],
+    "related": [
+      "/services/wall-painting",
+      "/services/interior-painting",
+      "/services/exterior-painting",
+      "/services/texture-painting"
+    ]
+  },
+  "ac-maintenance": {
+    "title": "AC Repair & Maintenance in Dubai & the UAE",
+    "label": "AC Repair & Maintenance",
+    "intro": "Repair, installation and maintenance for every AC type",
+    "steps": [
+      "Describe the AC type, symptoms and location",
+      "A technician checks the unit and explains the fault",
+      "The repair, cleaning or installation is carried out",
+      "Operation is tested and care advice is given"
+    ],
+    "benefits": [
+      "Experience with split, ducted, central and chilled water units",
+      "Fault diagnosis explained before repairs continue",
+      "Planned maintenance options for multiple units"
+    ],
+    "faq": [
+      [
+        "Which AC systems do you work on?",
+        "Split units, ducted and central systems and chilled water fan coil units are all covered by this service category."
+      ],
+      [
+        "Can I get a maintenance plan for several units?",
+        "Yes. Ask about annual maintenance contracts and the team will discuss visit frequency and scope."
+      ]
+    ],
+    "overview": [
+      "Air conditioning is essential in the UAE. Home Rescue repairs, installs, cleans and maintains split, ducted, central and chilled water systems for homes, offices and hospitality properties.",
+      "AC units in Dubai run for much of the year, so dust, humidity and heavy use take a toll. Villas often have several units and towers rely on chilled water fan coils. Home Rescue services each of these setups across Dubai."
+    ],
+    "related": [
+      "/services/plumbing-services",
+      "/services/electrical-services",
+      "/services/ceiling-work"
+    ]
+  },
+  "emergency-ac-repair": {
+    "title": "Emergency AC Repair in Dubai",
+    "label": "Emergency AC Repair",
+    "intro": "When an AC stops cooling in UAE summer heat, it needs attention quickly. Contact the Home Rescue team by phone or WhatsApp to describe the problem and arrange a technician.",
+    "steps": [
+      "Describe the AC type, symptoms and location",
+      "A technician checks the unit and explains the fault",
+      "The repair, cleaning or installation is carried out",
+      "Operation is tested and care advice is given"
+    ],
+    "benefits": [
+      "Experience with split, ducted, central and chilled water units",
+      "Fault diagnosis explained before repairs continue",
+      "Planned maintenance options for multiple units"
+    ],
+    "faq": [
+      [
+        "How do I request urgent AC help?",
+        "Call +971 52 452 4295 or send a WhatsApp message with the AC type, location and a short description of the fault. Availability depends on your location."
+      ],
+      [
+        "Which AC systems do you work on?",
+        "Split units, ducted and central systems and chilled water fan coil units are all covered by this service category."
+      ]
+    ],
+    "parent": "/services/ac-maintenance",
+    "issueTitle": "When you need emergency ac repair",
+    "issues": [
+      "AC not cooling or blowing warm air",
+      "Water leaking from the indoor unit",
+      "Unit tripping, making noise or not starting"
+    ],
+    "scope": [
+      "Fault diagnosis on split, ducted or central systems",
+      "Repairs such as capacitor, fan, sensor or drain issues",
+      "Clear explanation of the fault and the options before work continues"
+    ],
+    "related": [
+      "/services/new-ac-installation",
+      "/services/ac-ducting",
+      "/services/central-ac",
+      "/services/ac-gas-refilling"
+    ]
+  },
+  "new-ac-installation": {
+    "title": "AC Installation in Dubai",
+    "label": "AC Installation",
+    "intro": "Correct installation affects efficiency, noise and the lifespan of an AC. Home Rescue installs split and other units with attention to positioning, piping, drainage and electrical supply.",
+    "steps": [
+      "Describe the AC type, symptoms and location",
+      "A technician checks the unit and explains the fault",
+      "The repair, cleaning or installation is carried out",
+      "Operation is tested and care advice is given"
+    ],
+    "benefits": [
+      "Experience with split, ducted, central and chilled water units",
+      "Fault diagnosis explained before repairs continue",
+      "Planned maintenance options for multiple units"
+    ],
+    "faq": [
+      [
+        "Can you install an AC I have already bought?",
+        "Often yes. Share the model and installation location so the team can confirm requirements."
+      ],
+      [
+        "Which AC systems do you work on?",
+        "Split units, ducted and central systems and chilled water fan coil units are all covered by this service category."
+      ]
+    ],
+    "parent": "/services/ac-maintenance",
+    "issueTitle": "When you need ac installation",
+    "issues": [
+      "New rooms, extensions or villa fit-outs",
+      "Replacing an old, failing unit",
+      "Poorly installed units that drip or vibrate"
+    ],
+    "scope": [
+      "Site check for indoor and outdoor unit positions",
+      "Copper piping, drain line and wiring connections",
+      "Testing and handover with operating guidance"
+    ],
+    "related": [
+      "/services/ac-ducting",
+      "/services/central-ac",
+      "/services/ac-gas-refilling",
+      "/services/ac-filter-replacement"
+    ]
+  },
+  "ac-ducting": {
+    "title": "AC Duct Installation in Dubai",
+    "label": "AC Duct Installation",
+    "intro": "Ductwork carries cooled air across the property, so layout, sizing and sealing are critical. This service focuses on the duct network itself, whether for new spaces or alterations.",
+    "steps": [
+      "Describe the AC type, symptoms and location",
+      "A technician checks the unit and explains the fault",
+      "The repair, cleaning or installation is carried out",
+      "Operation is tested and care advice is given"
+    ],
+    "benefits": [
+      "Experience with split, ducted, central and chilled water units",
+      "Fault diagnosis explained before repairs continue",
+      "Planned maintenance options for multiple units"
+    ],
+    "faq": [
+      [
+        "How is duct installation different from ducted AC installation?",
+        "Duct installation covers the air distribution network. Ducted AC installation covers the full system including the AC unit."
+      ],
+      [
+        "Which AC systems do you work on?",
+        "Split units, ducted and central systems and chilled water fan coil units are all covered by this service category."
+      ]
+    ],
+    "parent": "/services/ac-maintenance",
+    "issueTitle": "When you need ac duct installation",
+    "issues": [
+      "Uneven cooling between rooms",
+      "Altered layouts after renovation",
+      "Leaking or poorly insulated ducts"
+    ],
+    "scope": [
+      "Duct routing and sizing review",
+      "Fabrication and fitting of ducts and grilles",
+      "Insulation and joint sealing"
+    ],
+    "related": [
+      "/services/central-ac",
+      "/services/ac-gas-refilling",
+      "/services/ac-filter-replacement",
+      "/services/duct-type-ac-install"
+    ]
+  },
+  "central-ac": {
+    "title": "Central AC Repair in Dubai",
+    "label": "Central AC Repair",
+    "intro": "Central AC systems serve entire villas, buildings or floors, so faults can affect many rooms at once. Technicians trace the problem across units, controls, ducts and drainage.",
+    "steps": [
+      "Describe the AC type, symptoms and location",
+      "A technician checks the unit and explains the fault",
+      "The repair, cleaning or installation is carried out",
+      "Operation is tested and care advice is given"
+    ],
+    "benefits": [
+      "Experience with split, ducted, central and chilled water units",
+      "Fault diagnosis explained before repairs continue",
+      "Planned maintenance options for multiple units"
+    ],
+    "faq": [
+      [
+        "Do you repair all central AC brands?",
+        "The team works on common systems used in UAE properties. Share the make and model when you enquire."
+      ],
+      [
+        "Which AC systems do you work on?",
+        "Split units, ducted and central systems and chilled water fan coil units are all covered by this service category."
+      ]
+    ],
+    "parent": "/services/ac-maintenance",
+    "issueTitle": "When you need central ac repair",
+    "issues": [
+      "Some rooms warm while others are cool",
+      "System short-cycling or shutting down",
+      "Water or ice forming at the air handler"
+    ],
+    "scope": [
+      "System-level diagnosis",
+      "Repair or replacement of failed components",
+      "Operating checks after the repair"
+    ],
+    "related": [
+      "/services/ac-gas-refilling",
+      "/services/ac-filter-replacement",
+      "/services/duct-type-ac-install",
+      "/services/chilled-water-ac"
+    ]
+  },
+  "ac-gas-refilling": {
+    "title": "AC Gas Refilling in Dubai",
+    "label": "AC Gas Refilling",
+    "intro": "Low refrigerant is a common reason an AC loses cooling. A responsible gas top-up starts with finding why the gas is low, not just adding more.",
+    "steps": [
+      "Describe the AC type, symptoms and location",
+      "A technician checks the unit and explains the fault",
+      "The repair, cleaning or installation is carried out",
+      "Operation is tested and care advice is given"
+    ],
+    "benefits": [
+      "Experience with split, ducted, central and chilled water units",
+      "Fault diagnosis explained before repairs continue",
+      "Planned maintenance options for multiple units"
+    ],
+    "faq": [
+      [
+        "Why does an AC lose gas?",
+        "Gas does not get used up. A loss normally points to a leak at a joint, coil or valve that should be located and fixed."
+      ],
+      [
+        "Which AC systems do you work on?",
+        "Split units, ducted and central systems and chilled water fan coil units are all covered by this service category."
+      ]
+    ],
+    "parent": "/services/ac-maintenance",
+    "issueTitle": "When you need ac gas refilling",
+    "issues": [
+      "Weak cooling and long run times",
+      "Ice on the indoor coil or pipes",
+      "Hissing sounds or oily marks at joints"
+    ],
+    "scope": [
+      "Pressure and leak check",
+      "Repair of accessible leaks where possible",
+      "Refrigerant charge to the unit specification"
+    ],
+    "related": [
+      "/services/ac-filter-replacement",
+      "/services/duct-type-ac-install",
+      "/services/chilled-water-ac",
+      "/services/ac-contracts"
+    ]
+  },
+  "ac-filter-replacement": {
+    "title": "AC Filter Replacement in Dubai",
+    "label": "AC Filter Replacement",
+    "intro": "Clogged filters restrict airflow, reduce comfort and make the AC work harder. Replacement filters are fitted correctly for the type of unit in your home or office.",
+    "steps": [
+      "Describe the AC type, symptoms and location",
+      "A technician checks the unit and explains the fault",
+      "The repair, cleaning or installation is carried out",
+      "Operation is tested and care advice is given"
+    ],
+    "benefits": [
+      "Experience with split, ducted, central and chilled water units",
+      "Fault diagnosis explained before repairs continue",
+      "Planned maintenance options for multiple units"
+    ],
+    "faq": [
+      [
+        "How often should AC filters be changed?",
+        "It depends on use and dust levels. Many properties clean or replace filters regularly; the team can advise for your unit."
+      ],
+      [
+        "Which AC systems do you work on?",
+        "Split units, ducted and central systems and chilled water fan coil units are all covered by this service category."
+      ]
+    ],
+    "parent": "/services/ac-maintenance",
+    "issueTitle": "When you need ac filter replacement",
+    "issues": [
+      "Dusty air and allergy complaints",
+      "Reduced airflow from vents",
+      "Frozen coils caused by blocked filters"
+    ],
+    "scope": [
+      "Filter size and type check",
+      "Removal of old filters and surrounding dust",
+      "Fitting and a quick airflow check"
+    ],
+    "related": [
+      "/services/duct-type-ac-install",
+      "/services/chilled-water-ac",
+      "/services/ac-contracts",
+      "/services/ac-cleaning"
+    ]
+  },
+  "duct-type-ac-install": {
+    "title": "Ducted AC Installation in Dubai",
+    "label": "Ducted AC Installation",
+    "intro": "Ducted AC hides the equipment above ceilings and delivers air through discreet grilles, ideal for villas and renovated interiors that need a clean look.",
+    "steps": [
+      "Describe the AC type, symptoms and location",
+      "A technician checks the unit and explains the fault",
+      "The repair, cleaning or installation is carried out",
+      "Operation is tested and care advice is given"
+    ],
+    "benefits": [
+      "Experience with split, ducted, central and chilled water units",
+      "Fault diagnosis explained before repairs continue",
+      "Planned maintenance options for multiple units"
+    ],
+    "faq": [
+      [
+        "Is ducted AC suitable for every property?",
+        "It needs ceiling void space and planning. The team checks the layout before recommending it."
+      ],
+      [
+        "Which AC systems do you work on?",
+        "Split units, ducted and central systems and chilled water fan coil units are all covered by this service category."
+      ]
+    ],
+    "parent": "/services/ac-maintenance",
+    "issueTitle": "When you need ducted ac installation",
+    "issues": [
+      "Homes where visible split units are unwanted",
+      "Large open-plan spaces",
+      "Renovations with false ceilings"
+    ],
+    "scope": [
+      "Selection and sizing guidance",
+      "Installation of the unit, ductwork, grilles and controls",
+      "Coordination with ceiling works where needed"
+    ],
+    "related": [
+      "/services/chilled-water-ac",
+      "/services/ac-contracts",
+      "/services/ac-cleaning",
+      "/services/ac-cleaning-dubai"
+    ]
+  },
+  "chilled-water-ac": {
+    "title": "Chilled Water AC Service in Dubai",
+    "label": "Chilled Water AC Service",
+    "intro": "Many towers and hotels use chilled water systems serving fan coil units. Service focuses on those units, valves, drains and controls inside the apartment or unit.",
+    "steps": [
+      "Describe the AC type, symptoms and location",
+      "A technician checks the unit and explains the fault",
+      "The repair, cleaning or installation is carried out",
+      "Operation is tested and care advice is given"
+    ],
+    "benefits": [
+      "Experience with split, ducted, central and chilled water units",
+      "Fault diagnosis explained before repairs continue",
+      "Planned maintenance options for multiple units"
+    ],
+    "faq": [
+      [
+        "Can you service the central chiller plant?",
+        "This service covers in-unit equipment such as fan coils. Discuss plant-level needs with the team."
+      ],
+      [
+        "Which AC systems do you work on?",
+        "Split units, ducted and central systems and chilled water fan coil units are all covered by this service category."
+      ]
+    ],
+    "parent": "/services/ac-maintenance",
+    "issueTitle": "When you need chilled water ac service",
+    "issues": [
+      "Fan coil units not cooling",
+      "Water leaks from drain pans",
+      "Noisy fan motors and failing thermostats"
+    ],
+    "scope": [
+      "Fan coil unit inspection and cleaning",
+      "Drain line and valve checks",
+      "Thermostat and control testing"
+    ],
+    "related": [
+      "/services/ac-contracts",
+      "/services/ac-cleaning",
+      "/services/ac-cleaning-dubai",
+      "/services/emergency-ac-repair"
+    ]
+  },
+  "ac-contracts": {
+    "title": "Annual AC Maintenance Contracts in Dubai",
+    "label": "Annual AC Maintenance Contracts",
+    "intro": "A maintenance contract plans regular servicing across the year for homes, offices and buildings with several AC units, so faults are caught before peak season.",
+    "steps": [
+      "Describe the AC type, symptoms and location",
+      "A technician checks the unit and explains the fault",
+      "The repair, cleaning or installation is carried out",
+      "Operation is tested and care advice is given"
+    ],
+    "benefits": [
+      "Experience with split, ducted, central and chilled water units",
+      "Fault diagnosis explained before repairs continue",
+      "Planned maintenance options for multiple units"
+    ],
+    "faq": [
+      [
+        "What is included in a contract?",
+        "Scope depends on the number and type of units. Contact the team to discuss visit frequency and terms."
+      ],
+      [
+        "Which AC systems do you work on?",
+        "Split units, ducted and central systems and chilled water fan coil units are all covered by this service category."
+      ]
+    ],
+    "parent": "/services/ac-maintenance",
+    "issueTitle": "When you need annual ac maintenance contracts",
+    "issues": [
+      "Multiple units with no service schedule",
+      "Repeated breakdowns in summer",
+      "Businesses that need predictable upkeep"
+    ],
+    "scope": [
+      "Planned inspection visits",
+      "Cleaning and checks as agreed in the contract",
+      "Record of units and work carried out"
+    ],
+    "related": [
+      "/services/ac-cleaning",
+      "/services/ac-cleaning-dubai",
+      "/services/emergency-ac-repair",
+      "/services/new-ac-installation"
+    ]
+  },
+  "ac-cleaning": {
+    "title": "AC Cleaning Services in Dubai",
+    "label": "AC Cleaning Services",
+    "intro": "Routine AC cleaning keeps coils, filters and drains clear so the unit runs more efficiently and the air stays fresher.",
+    "steps": [
+      "Describe the AC type, symptoms and location",
+      "A technician checks the unit and explains the fault",
+      "The repair, cleaning or installation is carried out",
+      "Operation is tested and care advice is given"
+    ],
+    "benefits": [
+      "Experience with split, ducted, central and chilled water units",
+      "Fault diagnosis explained before repairs continue",
+      "Planned maintenance options for multiple units"
+    ],
+    "faq": [
+      [
+        "Is AC cleaning the same as deep cleaning?",
+        "No. Routine cleaning is lighter. Deep cleaning dismantles more of the unit and is suited to units with heavy build-up."
+      ],
+      [
+        "Which AC systems do you work on?",
+        "Split units, ducted and central systems and chilled water fan coil units are all covered by this service category."
+      ]
+    ],
+    "parent": "/services/ac-maintenance",
+    "issueTitle": "When you need ac cleaning services",
+    "issues": [
+      "Musty smell when the AC starts",
+      "Dust blowing from the vents",
+      "Drain blockages causing drips"
+    ],
+    "scope": [
+      "Cleaning of filters, indoor coil and drain tray",
+      "Drain line clearing",
+      "Reassembly and operating test"
+    ],
+    "related": [
+      "/services/ac-cleaning-dubai",
+      "/services/emergency-ac-repair",
+      "/services/new-ac-installation",
+      "/services/ac-ducting"
+    ]
+  },
+  "ac-cleaning-dubai": {
+    "title": "AC Deep Cleaning in Dubai",
+    "label": "AC Deep Cleaning",
+    "intro": "Deep cleaning is a thorough clean for units with heavy dust, odours or reduced airflow. Components are dismantled where appropriate and washed before reassembly.",
+    "steps": [
+      "Describe the AC type, symptoms and location",
+      "A technician checks the unit and explains the fault",
+      "The repair, cleaning or installation is carried out",
+      "Operation is tested and care advice is given"
+    ],
+    "benefits": [
+      "Experience with split, ducted, central and chilled water units",
+      "Fault diagnosis explained before repairs continue",
+      "Planned maintenance options for multiple units"
+    ],
+    "faq": [
+      [
+        "How long should the AC stay off afterwards?",
+        "The technician will explain drying and restart steps for your specific unit."
+      ],
+      [
+        "Which AC systems do you work on?",
+        "Split units, ducted and central systems and chilled water fan coil units are all covered by this service category."
+      ]
+    ],
+    "parent": "/services/ac-maintenance",
+    "issueTitle": "When you need ac deep cleaning",
+    "issues": [
+      "Persistent odours and visible mould",
+      "Very weak airflow",
+      "Units not cleaned for a long time"
+    ],
+    "scope": [
+      "Dismantling of covers, fan and coil access",
+      "Washing of coils, blower and drain pan",
+      "Sanitising and performance check"
+    ],
+    "related": [
+      "/services/emergency-ac-repair",
+      "/services/new-ac-installation",
+      "/services/ac-ducting",
+      "/services/central-ac"
+    ]
+  },
+  "plumbing-services": {
+    "title": "Plumbing Services in Dubai & the UAE",
+    "label": "Plumbing Services",
+    "intro": "Installation, repair and maintenance",
+    "steps": [
+      "Tell us what is leaking, blocked or needs installing",
+      "The plumber inspects and confirms the cause",
+      "Repairs or installation are completed",
+      "The system is tested for leaks and flow"
+    ],
+    "benefits": [
+      "Wide range from small repairs to drain surveys",
+      "Cause-focused repairs, not quick patches",
+      "Residential and commercial plumbing experience"
+    ],
+    "faq": [
+      [
+        "Do you handle plumbing emergencies?",
+        "Call or WhatsApp the team to describe the problem and arrange a plumber. Availability depends on your location."
+      ],
+      [
+        "Can you find a leak without damaging finishes?",
+        "Leak detection is designed to locate the source with minimal opening up. Any breaking out is discussed first."
+      ]
+    ],
+    "overview": [
+      "Home Rescue handles plumbing installation, repairs, drainage and inspection for residential and commercial properties, from a dripping tap to a CCTV survey of a drainage network.",
+      "Plumbing problems in Dubai range from leaks in high-rise apartments to blocked drains in villas and heavy-use commercial kitchens. Home Rescue covers these with leak detection, drain services and installation for properties across the city."
+    ],
+    "related": [
+      "/services/electrical-services",
+      "/services/ceiling-work",
+      "/services/handyman-more"
+    ]
+  },
+  "sanitary-services": {
+    "title": "Sanitary Ware Installation in Dubai",
+    "label": "Sanitary Ware Installation",
+    "intro": "Basins, toilets, bidets and shower fittings need accurate fixing and sealing to avoid leaks. Home Rescue installs and replaces sanitary ware in homes, hotels and offices.",
+    "steps": [
+      "Tell us what is leaking, blocked or needs installing",
+      "The plumber inspects and confirms the cause",
+      "Repairs or installation are completed",
+      "The system is tested for leaks and flow"
+    ],
+    "benefits": [
+      "Wide range from small repairs to drain surveys",
+      "Cause-focused repairs, not quick patches",
+      "Residential and commercial plumbing experience"
+    ],
+    "faq": [
+      [
+        "Can you install sanitary ware I purchase myself?",
+        "Yes in most cases. Share the product details so the team can confirm the connections needed."
+      ],
+      [
+        "Do you handle plumbing emergencies?",
+        "Call or WhatsApp the team to describe the problem and arrange a plumber. Availability depends on your location."
+      ]
+    ],
+    "parent": "/services/plumbing-services",
+    "issueTitle": "When you need sanitary ware installation",
+    "issues": [
+      "New bathrooms or renovated washrooms",
+      "Cracked or loose toilets and basins",
+      "Replacing outdated fittings"
+    ],
+    "scope": [
+      "Positioning and fixing of sanitary ware",
+      "Connections to water supply and waste",
+      "Silicone sealing and leak testing"
+    ],
+    "related": [
+      "/services/drainage-cleaning",
+      "/services/leakage-repair",
+      "/services/water-heaters",
+      "/services/bathroom-plumbing"
+    ]
+  },
+  "drainage-cleaning": {
+    "title": "Drain Cleaning Services in Dubai",
+    "label": "Drain Cleaning Services",
+    "intro": "Regular drain cleaning removes grease, soap and debris before they cause slow drainage or odours. It suits kitchens, bathrooms, balconies and shared building lines.",
+    "steps": [
+      "Tell us what is leaking, blocked or needs installing",
+      "The plumber inspects and confirms the cause",
+      "Repairs or installation are completed",
+      "The system is tested for leaks and flow"
+    ],
+    "benefits": [
+      "Wide range from small repairs to drain surveys",
+      "Cause-focused repairs, not quick patches",
+      "Residential and commercial plumbing experience"
+    ],
+    "faq": [
+      [
+        "How is drain cleaning different from unblocking?",
+        "Cleaning is preventive or for partial slowdowns. Unblocking clears a line that is already blocked."
+      ],
+      [
+        "Do you handle plumbing emergencies?",
+        "Call or WhatsApp the team to describe the problem and arrange a plumber. Availability depends on your location."
+      ]
+    ],
+    "parent": "/services/plumbing-services",
+    "issueTitle": "When you need drain cleaning services",
+    "issues": [
+      "Slow-draining sinks and showers",
+      "Bad smells from floor drains",
+      "Recurring minor blockages"
+    ],
+    "scope": [
+      "Mechanical or pressure cleaning of lines",
+      "Cleaning of traps and gullies",
+      "Flow test after the work"
+    ],
+    "related": [
+      "/services/leakage-repair",
+      "/services/water-heaters",
+      "/services/bathroom-plumbing",
+      "/services/kitchen-plumbing"
+    ]
+  },
+  "leakage-repair": {
+    "title": "Water Leak Detection & Repair in Dubai",
+    "label": "Water Leak Detection & Repair",
+    "intro": "Hidden leaks cause damp patches, high bills and damage to finishes. Detection narrows down the source so repairs are targeted rather than destructive.",
+    "steps": [
+      "Tell us what is leaking, blocked or needs installing",
+      "The plumber inspects and confirms the cause",
+      "Repairs or installation are completed",
+      "The system is tested for leaks and flow"
+    ],
+    "benefits": [
+      "Wide range from small repairs to drain surveys",
+      "Cause-focused repairs, not quick patches",
+      "Residential and commercial plumbing experience"
+    ],
+    "faq": [
+      [
+        "Will detection require breaking walls?",
+        "The aim is to locate the source with minimal opening up. Any breaking is discussed before it happens."
+      ],
+      [
+        "Do you handle plumbing emergencies?",
+        "Call or WhatsApp the team to describe the problem and arrange a plumber. Availability depends on your location."
+      ]
+    ],
+    "parent": "/services/plumbing-services",
+    "issueTitle": "When you need water leak detection & repair",
+    "issues": [
+      "Damp patches on walls or ceilings",
+      "Unexplained rise in water consumption",
+      "Water stains below bathrooms"
+    ],
+    "scope": [
+      "Inspection and leak tracing",
+      "Repair of accessible pipe, joint or fitting faults",
+      "Advice on making good affected finishes"
+    ],
+    "related": [
+      "/services/water-heaters",
+      "/services/bathroom-plumbing",
+      "/services/kitchen-plumbing",
+      "/services/pipe-installation"
+    ]
+  },
+  "water-heaters": {
+    "title": "Water Heater Repair in Dubai",
+    "label": "Water Heater Repair",
+    "intro": "A failing water heater can mean no hot water, tripping power or leaks from the tank. Technicians diagnose electric storage heaters and common household types.",
+    "steps": [
+      "Tell us what is leaking, blocked or needs installing",
+      "The plumber inspects and confirms the cause",
+      "Repairs or installation are completed",
+      "The system is tested for leaks and flow"
+    ],
+    "benefits": [
+      "Wide range from small repairs to drain surveys",
+      "Cause-focused repairs, not quick patches",
+      "Residential and commercial plumbing experience"
+    ],
+    "faq": [
+      [
+        "Should I repair or replace an old heater?",
+        "It depends on age, condition and cost. The technician will explain what makes sense for your heater."
+      ],
+      [
+        "Do you handle plumbing emergencies?",
+        "Call or WhatsApp the team to describe the problem and arrange a plumber. Availability depends on your location."
+      ]
+    ],
+    "parent": "/services/plumbing-services",
+    "issueTitle": "When you need water heater repair",
+    "issues": [
+      "No hot water or lukewarm water",
+      "Leaks from the tank or connections",
+      "Heater tripping the breaker"
+    ],
+    "scope": [
+      "Thermostat, element and wiring checks",
+      "Valve and connection repair",
+      "Replacement advice if repair is not practical"
+    ],
+    "related": [
+      "/services/bathroom-plumbing",
+      "/services/kitchen-plumbing",
+      "/services/pipe-installation",
+      "/services/emergency-plumbing"
+    ]
+  },
+  "bathroom-plumbing": {
+    "title": "Bathroom Plumbing Services in Dubai",
+    "label": "Bathroom Plumbing Services",
+    "intro": "Bathroom plumbing covers showers, mixers, cisterns, concealed pipework and waste connections, whether you are repairing a fault or finishing a renovation.",
+    "steps": [
+      "Tell us what is leaking, blocked or needs installing",
+      "The plumber inspects and confirms the cause",
+      "Repairs or installation are completed",
+      "The system is tested for leaks and flow"
+    ],
+    "benefits": [
+      "Wide range from small repairs to drain surveys",
+      "Cause-focused repairs, not quick patches",
+      "Residential and commercial plumbing experience"
+    ],
+    "faq": [
+      [
+        "Can bathroom plumbing be done during a renovation?",
+        "Yes. The team can coordinate first-fix and second-fix plumbing with the rest of your fit-out."
+      ],
+      [
+        "Do you handle plumbing emergencies?",
+        "Call or WhatsApp the team to describe the problem and arrange a plumber. Availability depends on your location."
+      ]
+    ],
+    "parent": "/services/plumbing-services",
+    "issueTitle": "When you need bathroom plumbing services",
+    "issues": [
+      "Shower mixers that drip or lose pressure",
+      "Cistern leaks and constant running",
+      "Slow floor drains in wet areas"
+    ],
+    "scope": [
+      "Mixer, cartridge and shower repair",
+      "Cistern and flush mechanism work",
+      "Pipe and waste connection repairs"
+    ],
+    "related": [
+      "/services/kitchen-plumbing",
+      "/services/pipe-installation",
+      "/services/emergency-plumbing",
+      "/services/drain-unblock"
+    ]
+  },
+  "kitchen-plumbing": {
+    "title": "Kitchen Plumbing Services in Dubai",
+    "label": "Kitchen Plumbing Services",
+    "intro": "Kitchen plumbing involves sinks, taps, dishwashers and waste lines that handle grease and food waste. Correct set-up prevents leaks and blockages.",
+    "steps": [
+      "Tell us what is leaking, blocked or needs installing",
+      "The plumber inspects and confirms the cause",
+      "Repairs or installation are completed",
+      "The system is tested for leaks and flow"
+    ],
+    "benefits": [
+      "Wide range from small repairs to drain surveys",
+      "Cause-focused repairs, not quick patches",
+      "Residential and commercial plumbing experience"
+    ],
+    "faq": [
+      [
+        "Can you connect a dishwasher or water filter?",
+        "Yes. Tell the team the appliance model and sink layout when you enquire."
+      ],
+      [
+        "Do you handle plumbing emergencies?",
+        "Call or WhatsApp the team to describe the problem and arrange a plumber. Availability depends on your location."
+      ]
+    ],
+    "parent": "/services/plumbing-services",
+    "issueTitle": "When you need kitchen plumbing services",
+    "issues": [
+      "Leaking taps and under-sink pipes",
+      "Blocked kitchen sinks",
+      "Connecting a dishwasher or filter"
+    ],
+    "scope": [
+      "Tap and sink installation or repair",
+      "Waste trap and pipe work",
+      "Appliance water connections"
+    ],
+    "related": [
+      "/services/pipe-installation",
+      "/services/emergency-plumbing",
+      "/services/drain-unblock",
+      "/services/cctv-drain"
+    ]
+  },
+  "pipe-installation": {
+    "title": "Water Pipe Installation in Dubai",
+    "label": "Water Pipe Installation",
+    "intro": "New or replacement water pipes need the right material, supports and pressure testing. This service covers supply lines for renovations, extensions and outdoor points.",
+    "steps": [
+      "Tell us what is leaking, blocked or needs installing",
+      "The plumber inspects and confirms the cause",
+      "Repairs or installation are completed",
+      "The system is tested for leaks and flow"
+    ],
+    "benefits": [
+      "Wide range from small repairs to drain surveys",
+      "Cause-focused repairs, not quick patches",
+      "Residential and commercial plumbing experience"
+    ],
+    "faq": [
+      [
+        "What pipe materials do you work with?",
+        "Common residential systems such as PPR and similar. The right choice is confirmed after seeing the job."
+      ],
+      [
+        "Do you handle plumbing emergencies?",
+        "Call or WhatsApp the team to describe the problem and arrange a plumber. Availability depends on your location."
+      ]
+    ],
+    "parent": "/services/plumbing-services",
+    "issueTitle": "When you need water pipe installation",
+    "issues": [
+      "Old pipes that corrode or leak",
+      "New kitchens, bathrooms or outdoor taps",
+      "Layout changes during renovation"
+    ],
+    "scope": [
+      "Route planning and pipe material selection",
+      "Installation with proper fixings",
+      "Pressure test before closing up"
+    ],
+    "related": [
+      "/services/emergency-plumbing",
+      "/services/drain-unblock",
+      "/services/cctv-drain",
+      "/services/drain-unblocking"
+    ]
+  },
+  "emergency-plumbing": {
+    "title": "Emergency Plumber in Dubai",
+    "label": "Emergency Plumber",
+    "intro": "Burst pipes, overflowing toilets and sudden leaks cannot wait. Call or WhatsApp the Home Rescue team to describe the problem and arrange a plumber.",
+    "steps": [
+      "Tell us what is leaking, blocked or needs installing",
+      "The plumber inspects and confirms the cause",
+      "Repairs or installation are completed",
+      "The system is tested for leaks and flow"
+    ],
+    "benefits": [
+      "Wide range from small repairs to drain surveys",
+      "Cause-focused repairs, not quick patches",
+      "Residential and commercial plumbing experience"
+    ],
+    "faq": [
+      [
+        "What should I do before the plumber arrives?",
+        "If safe, close the nearest isolation valve or the main water valve and move belongings away from the water."
+      ],
+      [
+        "Do you handle plumbing emergencies?",
+        "Call or WhatsApp the team to describe the problem and arrange a plumber. Availability depends on your location."
+      ]
+    ],
+    "parent": "/services/plumbing-services",
+    "issueTitle": "When you need emergency plumber",
+    "issues": [
+      "Burst or leaking pipe",
+      "Overflowing toilet or blocked main drain",
+      "Water running with no way to stop it"
+    ],
+    "scope": [
+      "Isolating the leak and stopping water damage",
+      "Temporary or permanent repair as appropriate",
+      "Advice on follow-up work"
+    ],
+    "related": [
+      "/services/drain-unblock",
+      "/services/cctv-drain",
+      "/services/drain-unblocking",
+      "/services/cctv-drain-check"
+    ]
+  },
+  "drain-unblock": {
+    "title": "Blocked Drain Services in Dubai",
+    "label": "Blocked Drain Services",
+    "intro": "Blocked drains can back up into bathrooms, kitchens and outdoor areas. This service tackles the blockage and looks for the underlying cause.",
+    "steps": [
+      "Tell us what is leaking, blocked or needs installing",
+      "The plumber inspects and confirms the cause",
+      "Repairs or installation are completed",
+      "The system is tested for leaks and flow"
+    ],
+    "benefits": [
+      "Wide range from small repairs to drain surveys",
+      "Cause-focused repairs, not quick patches",
+      "Residential and commercial plumbing experience"
+    ],
+    "faq": [
+      [
+        "Why do drains keep blocking?",
+        "Typical causes include grease, wipes, hair and damaged pipes. An inspection can help identify the cause."
+      ],
+      [
+        "Do you handle plumbing emergencies?",
+        "Call or WhatsApp the team to describe the problem and arrange a plumber. Availability depends on your location."
+      ]
+    ],
+    "parent": "/services/plumbing-services",
+    "issueTitle": "When you need blocked drain services",
+    "issues": [
+      "Water backing up in showers or sinks",
+      "Overflowing manholes or gullies",
+      "Sewage smells indoors"
+    ],
+    "scope": [
+      "Locating the blockage point",
+      "Clearing with suitable equipment",
+      "Checking for recurring causes such as grease or roots"
+    ],
+    "related": [
+      "/services/cctv-drain",
+      "/services/drain-unblocking",
+      "/services/cctv-drain-check",
+      "/services/sanitary-services"
+    ]
+  },
+  "cctv-drain": {
+    "title": "CCTV Drain Survey in Dubai",
+    "label": "CCTV Drain Survey",
+    "intro": "A CCTV drain survey uses a camera to record the inside of drainage lines for a full picture of their condition before repairs, purchases or renovations.",
+    "steps": [
+      "Tell us what is leaking, blocked or needs installing",
+      "The plumber inspects and confirms the cause",
+      "Repairs or installation are completed",
+      "The system is tested for leaks and flow"
+    ],
+    "benefits": [
+      "Wide range from small repairs to drain surveys",
+      "Cause-focused repairs, not quick patches",
+      "Residential and commercial plumbing experience"
+    ],
+    "faq": [
+      [
+        "Is a survey different from an inspection?",
+        "A survey is a more complete assessment of a drainage network, often to plan work. An inspection is usually a targeted check of a problem line."
+      ],
+      [
+        "Do you handle plumbing emergencies?",
+        "Call or WhatsApp the team to describe the problem and arrange a plumber. Availability depends on your location."
+      ]
+    ],
+    "parent": "/services/plumbing-services",
+    "issueTitle": "When you need cctv drain survey",
+    "issues": [
+      "Surveying lines before buying or renovating",
+      "Repeated blockages with no clear cause",
+      "Planning repair or relining work"
+    ],
+    "scope": [
+      "Camera run through accessible lines",
+      "Condition findings explained to you",
+      "Recommendations for next steps"
+    ],
+    "related": [
+      "/services/drain-unblocking",
+      "/services/cctv-drain-check",
+      "/services/sanitary-services",
+      "/services/drainage-cleaning"
+    ]
+  },
+  "drain-unblocking": {
+    "title": "Drain Unblocking in Dubai",
+    "label": "Drain Unblocking",
+    "intro": "Drain unblocking restores flow to a line that is fully or partly blocked, using equipment suited to the pipe and the type of blockage.",
+    "steps": [
+      "Tell us what is leaking, blocked or needs installing",
+      "The plumber inspects and confirms the cause",
+      "Repairs or installation are completed",
+      "The system is tested for leaks and flow"
+    ],
+    "benefits": [
+      "Wide range from small repairs to drain surveys",
+      "Cause-focused repairs, not quick patches",
+      "Residential and commercial plumbing experience"
+    ],
+    "faq": [
+      [
+        "Can unblocking damage my pipes?",
+        "Technicians choose a method to suit the pipe. Tell the team about old or fragile pipework when you call."
+      ],
+      [
+        "Do you handle plumbing emergencies?",
+        "Call or WhatsApp the team to describe the problem and arrange a plumber. Availability depends on your location."
+      ]
+    ],
+    "parent": "/services/plumbing-services",
+    "issueTitle": "When you need drain unblocking",
+    "issues": [
+      "Sinks or showers that will not drain",
+      "Toilets that will not flush away",
+      "Blocked external drains"
+    ],
+    "scope": [
+      "Assessment of the blocked line",
+      "Clearing by rods, jetting or other suitable method",
+      "Flow test and advice on prevention"
+    ],
+    "related": [
+      "/services/cctv-drain-check",
+      "/services/sanitary-services",
+      "/services/drainage-cleaning",
+      "/services/leakage-repair"
+    ]
+  },
+  "cctv-drain-check": {
+    "title": "CCTV Drain Inspection in Dubai",
+    "label": "CCTV Drain Inspection",
+    "intro": "A CCTV inspection sends a camera into a specific drain to see cracks, displacement, root intrusion or debris that cannot be seen from above ground.",
+    "steps": [
+      "Tell us what is leaking, blocked or needs installing",
+      "The plumber inspects and confirms the cause",
+      "Repairs or installation are completed",
+      "The system is tested for leaks and flow"
+    ],
+    "benefits": [
+      "Wide range from small repairs to drain surveys",
+      "Cause-focused repairs, not quick patches",
+      "Residential and commercial plumbing experience"
+    ],
+    "faq": [
+      [
+        "Do I get a record of the inspection?",
+        "Ask the team in advance what findings or footage can be shared for your records."
+      ],
+      [
+        "Do you handle plumbing emergencies?",
+        "Call or WhatsApp the team to describe the problem and arrange a plumber. Availability depends on your location."
+      ]
+    ],
+    "parent": "/services/plumbing-services",
+    "issueTitle": "When you need cctv drain inspection",
+    "issues": [
+      "Drains that block again soon after clearing",
+      "Suspected collapse or crack",
+      "Verifying the result of a repair"
+    ],
+    "scope": [
+      "Targeted camera inspection of the problem line",
+      "Identification of the fault location",
+      "Clear summary of what was found"
+    ],
+    "related": [
+      "/services/sanitary-services",
+      "/services/drainage-cleaning",
+      "/services/leakage-repair",
+      "/services/water-heaters"
+    ]
+  },
+  "electrical-services": {
+    "title": "Electrical Services in Dubai & the UAE",
+    "label": "Electrical Services",
+    "intro": "Wiring, installation and electrical solutions",
+    "steps": [
+      "Describe the fault or the installation you need",
+      "The electrician inspects and tests the circuit",
+      "Work is carried out with the supply safely isolated",
+      "Testing is completed and the result explained"
+    ],
+    "benefits": [
+      "Fault finding, not just resets",
+      "Residential and commercial installations",
+      "Smart home and lighting capability"
+    ],
+    "faq": [
+      [
+        "Are you able to carry out electrical work for offices?",
+        "Yes. Home Rescue handles residential and commercial electrical works."
+      ],
+      [
+        "Do I need to switch anything off before you arrive?",
+        "If you suspect a fault, switch off the affected circuit if it is safe to do so and tell the team."
+      ]
+    ],
+    "overview": [
+      "Electrical contracting, fault repair, lighting installation and smart home automation for homes and commercial properties, carried out with safety as the first concern.",
+      "Dubai homes and offices run heavy electrical loads, especially for cooling. Older villas may need circuit upgrades and new fit-outs need properly planned power. Home Rescue provides fault repair and installation across Dubai."
+    ],
+    "related": [
+      "/services/ceiling-work",
+      "/services/handyman-more",
+      "/services/lighting-work"
+    ]
+  },
+  "electrical-contracting": {
+    "title": "Electrical Contracting in Dubai",
+    "label": "Electrical Contracting",
+    "intro": "Electrical contracting covers installations and alterations for homes, offices and commercial fit-outs, from distribution boards to final connections.",
+    "steps": [
+      "Describe the fault or the installation you need",
+      "The electrician inspects and tests the circuit",
+      "Work is carried out with the supply safely isolated",
+      "Testing is completed and the result explained"
+    ],
+    "benefits": [
+      "Fault finding, not just resets",
+      "Residential and commercial installations",
+      "Smart home and lighting capability"
+    ],
+    "faq": [
+      [
+        "Do you handle commercial electrical work?",
+        "Yes, Home Rescue works on residential and commercial properties. Share the scope for a discussion of requirements."
+      ],
+      [
+        "Are you able to carry out electrical work for offices?",
+        "Yes. Home Rescue handles residential and commercial electrical works."
+      ]
+    ],
+    "parent": "/services/electrical-services",
+    "issueTitle": "When you need electrical contracting",
+    "issues": [
+      "Fit-outs needing new circuits",
+      "Alterations after layout changes",
+      "Upgrading outdated installations"
+    ],
+    "scope": [
+      "Scope and load discussion",
+      "Installation of wiring, points and distribution",
+      "Testing and handover"
+    ],
+    "related": [
+      "/services/smart-home-solutions",
+      "/services/home-wiring"
+    ]
+  },
+  "interior-exterior-light": {
+    "title": "Indoor & Outdoor Lighting in Dubai",
+    "label": "Indoor & Outdoor Lighting",
+    "intro": "Plan indoor lighting and outdoor lights together for a Dubai villa or apartment. See how the entrance, living room, balcony and garden will look after dark, and decide which lights should switch on together.",
+    "steps": [
+      "Mark the spots that feel too bright or too dark",
+      "Group fittings by room, route and switch",
+      "Check the agreed locations against doors and furniture",
+      "Test each group separately after dark"
+    ],
+    "benefits": [
+      "Clearer views through glass doors at night",
+      "Separate lighting for dining, relaxing and arriving home",
+      "A room-by-room list for comparing quotes"
+    ],
+    "faq": [
+      [
+        "Can the porch and hallway use the same style of light?",
+        "Yes, the finishes can match. Check the outdoor model separately for exposure to dust and rain. Bring a photo of the indoor fitting to compare sizes and colour."
+      ],
+      [
+        "How can I reduce reflections in the patio doors?",
+        "Photograph the glass from your usual seat after sunset. That view helps identify whether a nearby lamp, a ceiling light or a bright outdoor fitting is causing the reflection."
+      ]
+    ],
+    "parent": "/services/electrical-services",
+    "issueTitle": "When to plan indoor and outdoor lighting together",
+    "issues": [
+      "Glare on glass doors after sunset",
+      "Dark steps between the living room and terrace",
+      "One switch controls rooms and outdoor areas together"
+    ],
+    "scope": [
+      "A walk-through of the rooms, entrances and outdoor routes",
+      "A review of light positions and switching groups",
+      "A list of fittings to keep, move or replace"
+    ],
+    "related": [
+      "/services/outdoor-lighting",
+      "/services/spotlights",
+      "/services/led-light-installation",
+      "/services/home-wiring"
+    ]
+  },
+  "home-wiring": {
+    "title": "Home Wiring in Dubai",
+    "label": "Home Wiring",
+    "intro": "Home wiring services cover new circuits, extra sockets, rewiring of older areas and neat concealed cabling for renovated rooms.",
+    "steps": [
+      "Describe the fault or the installation you need",
+      "The electrician inspects and tests the circuit",
+      "Work is carried out with the supply safely isolated",
+      "Testing is completed and the result explained"
+    ],
+    "benefits": [
+      "Fault finding, not just resets",
+      "Residential and commercial installations",
+      "Smart home and lighting capability"
+    ],
+    "faq": [
+      [
+        "Can extra sockets be added without major disruption?",
+        "In many cases yes, depending on the wall construction. The technician will check before starting."
+      ],
+      [
+        "Are you able to carry out electrical work for offices?",
+        "Yes. Home Rescue handles residential and commercial electrical works."
+      ]
+    ],
+    "parent": "/services/electrical-services",
+    "issueTitle": "When you need home wiring",
+    "issues": [
+      "Not enough sockets for modern appliances",
+      "Old or damaged cabling",
+      "Extensions and new rooms"
+    ],
+    "scope": [
+      "Circuit design for the planned load",
+      "Cable installation and termination",
+      "Labelling and testing"
+    ],
+    "related": [
+      "/services/circuit-breakers",
+      "/services/office-electrical",
+      "/services/electrical-contracting"
+    ]
+  },
+  "circuit-breakers": {
+    "title": "Circuit Breaker Services in Dubai",
+    "label": "Circuit Breaker Services",
+    "intro": "Circuit breakers protect your wiring and appliances. This service covers replacing faulty breakers and tidying or upgrading distribution boards.",
+    "steps": [
+      "Describe the fault or the installation you need",
+      "The electrician inspects and tests the circuit",
+      "Work is carried out with the supply safely isolated",
+      "Testing is completed and the result explained"
+    ],
+    "benefits": [
+      "Fault finding, not just resets",
+      "Residential and commercial installations",
+      "Smart home and lighting capability"
+    ],
+    "faq": [
+      [
+        "Why does my breaker keep tripping?",
+        "Causes include overloaded circuits, faulty appliances or wiring faults. Diagnosis is needed to find which."
+      ],
+      [
+        "Are you able to carry out electrical work for offices?",
+        "Yes. Home Rescue handles residential and commercial electrical works."
+      ]
+    ],
+    "parent": "/services/electrical-services",
+    "issueTitle": "When you need circuit breaker services",
+    "issues": [
+      "Breakers that will not reset",
+      "Overloaded distribution boards",
+      "Missing or unclear circuit labels"
+    ],
+    "scope": [
+      "Breaker testing and replacement",
+      "Distribution board checks",
+      "Circuit labelling"
+    ],
+    "related": [
+      "/services/office-electrical",
+      "/services/electrical-contracting"
+    ]
+  },
+  "smart-home-solutions": {
+    "title": "Smart Home Automation in Dubai",
+    "label": "Smart Home Automation",
+    "intro": "Smart home automation links lighting, curtains, climate and security into controls you can use from a wall panel or phone, planned around how you live.",
+    "steps": [
+      "Describe the fault or the installation you need",
+      "The electrician inspects and tests the circuit",
+      "Work is carried out with the supply safely isolated",
+      "Testing is completed and the result explained"
+    ],
+    "benefits": [
+      "Fault finding, not just resets",
+      "Residential and commercial installations",
+      "Smart home and lighting capability"
+    ],
+    "faq": [
+      [
+        "Can an existing home be made smart?",
+        "Often yes, using retrofit switches and modules. The team will assess your wiring first."
+      ],
+      [
+        "Are you able to carry out electrical work for offices?",
+        "Yes. Home Rescue handles residential and commercial electrical works."
+      ]
+    ],
+    "parent": "/services/electrical-services",
+    "issueTitle": "When you need smart home automation",
+    "issues": [
+      "Wanting lighting scenes and remote control",
+      "Retrofitting smart switches",
+      "Integrating several systems"
+    ],
+    "scope": [
+      "Requirements discussion and system planning",
+      "Installation and wiring of smart devices",
+      "Configuration and a walkthrough of use"
+    ],
+    "related": [
+      "/services/home-wiring",
+      "/services/circuit-breakers",
+      "/services/office-electrical",
+      "/services/electrical-contracting"
+    ]
+  },
+  "chandelier-install": {
+    "title": "Chandelier Fixing & Rehanging in Dubai",
+    "label": "Chandelier Fixing & Rehanging",
+    "intro": "Moving a chandelier to a new apartment or replacing a dining table? Chandelier fixing in Dubai starts with the new ceiling point, the length of the drop and the parts that came with your fitting.",
+    "steps": [
+      "Share the model, dimensions and photos of the ceiling",
+      "Mark the table centre and preferred drop",
+      "Have the agreed support and fitting checked on site",
+      "Review the alignment with the chairs in place"
+    ],
+    "benefits": [
+      "A fitting centred over the furniture",
+      "A drop height checked against sightlines and headroom",
+      "Missing parts identified before the fitting visit"
+    ],
+    "faq": [
+      [
+        "Can a chandelier move with me to a new apartment?",
+        "Share a picture of the fitting before removal and a second picture of the new ceiling. Ask for removal, transport and rehanging to be listed separately so you can see who handles each part."
+      ],
+      [
+        "What if a few crystals are missing?",
+        "Photograph one matching crystal beside a ruler and include a photo of the full row. Ask about sourcing replacements separately from the fixing work."
+      ]
+    ],
+    "parent": "/services/electrical-services",
+    "issueTitle": "When a chandelier needs rehanging",
+    "issues": [
+      "The chandelier no longer lines up with the table",
+      "The original bracket or canopy is missing after a move",
+      "A lower ceiling changes the required hanging height"
+    ],
+    "scope": [
+      "Review of the existing chandelier and its mounting parts",
+      "A check of the new position, support and working access",
+      "Rehanging and alignment where the support is suitable"
+    ],
+    "related": [
+      "/services/chandelier-installation",
+      "/services/decorative-lighting",
+      "/services/light-repair",
+      "/services/interior-exterior-light"
+    ]
+  },
+  "office-electrical": {
+    "title": "Office Electrical Works in Dubai",
+    "label": "Office Electrical Works",
+    "intro": "Office electrical works include power, data-adjacent containment, lighting and distribution for new fit-outs and refurbishments.",
+    "steps": [
+      "Describe the fault or the installation you need",
+      "The electrician inspects and tests the circuit",
+      "Work is carried out with the supply safely isolated",
+      "Testing is completed and the result explained"
+    ],
+    "benefits": [
+      "Fault finding, not just resets",
+      "Residential and commercial installations",
+      "Smart home and lighting capability"
+    ],
+    "faq": [
+      [
+        "Can work be arranged around business hours?",
+        "Scheduling is discussed with the team based on your lease and building rules."
+      ],
+      [
+        "Are you able to carry out electrical work for offices?",
+        "Yes. Home Rescue handles residential and commercial electrical works."
+      ]
+    ],
+    "parent": "/services/electrical-services",
+    "issueTitle": "When you need office electrical works",
+    "issues": [
+      "New or relocated office layouts",
+      "Insufficient power at workstations",
+      "Lighting upgrades"
+    ],
+    "scope": [
+      "Power and lighting layouts",
+      "Installation and testing",
+      "Coordination with other fit-out trades where needed"
+    ],
+    "related": [
+      "/services/electrical-contracting",
+      "/services/smart-home-solutions"
+    ]
+  },
+  "dewa": {
+    "title": "DEWA Electrical Work Support in Dubai",
+    "label": "DEWA Electrical Work Support",
+    "intro": "Planning a Dubai shop fit-out or adding equipment to a villa? Organise the details of your proposed electrical changes, from existing supply information to new appliance loads, before discussing the DEWA application route.",
+    "steps": [
+      "Describe the property and the proposed alterations",
+      "List existing equipment and proposed additions separately",
+      "Compare the documents with the agreed site scope",
+      "Record outstanding documents and the responsible contact"
+    ],
+    "benefits": [
+      "A clearer brief for the person handling the application",
+      "Fewer discrepancies between drawings and equipment lists",
+      "A record of outstanding items and who will supply them"
+    ],
+    "faq": [
+      [
+        "What information helps with an electrical load enquiry?",
+        "List the equipment you plan to add or remove. Include model numbers and photographs of the rating labels if available. Note which items will operate at the same time."
+      ],
+      [
+        "Does a site visit include a DEWA application?",
+        "A visit and an application are separate items. Check the written scope for the applicant, required documents and any authority fees. The relevant authority decides the outcome."
+      ]
+    ],
+    "parent": "/services/electrical-services",
+    "issueTitle": "When you need help with a DEWA electrical enquiry",
+    "issues": [
+      "A fit-out contractor has asked for an equipment list",
+      "A new appliance may change the power required",
+      "The tenant and building manager have different drawings"
+    ],
+    "scope": [
+      "A review of the proposed change and available records",
+      "A list of missing equipment details and drawings",
+      "A breakdown of site work, application support and separate fees"
+    ],
+    "related": [
+      "/services/electrical-contracting",
+      "/services/office-electrical",
+      "/services/home-wiring",
+      "/services/circuit-breakers"
+    ]
+  },
+  "tile-wooden": {
+    "title": "Tiles, Stone & Outdoor Works in Dubai & the UAE",
+    "label": "Tiles, Stone & Outdoor Works",
+    "intro": "Marble, granite, tiles, paving and outdoor structures",
+    "steps": [
+      "Share the area, materials and look you want",
+      "Surfaces are checked and the layout agreed",
+      "Materials are installed or structures built",
+      "Finishing, cleaning and a final check"
+    ],
+    "benefits": [
+      "Interior and exterior surface expertise",
+      "Preparation that keeps surfaces level",
+      "One team for floors, paving and structures"
+    ],
+    "faq": [
+      [
+        "Do you work on both indoor and outdoor surfaces?",
+        "Yes, from marble flooring inside to interlock paving and pergolas outside."
+      ],
+      [
+        "Can you supply the materials?",
+        "Discuss material supply with the team when you share your project details."
+      ]
+    ],
+    "overview": [
+      "Stone, tile and outdoor works for floors, walls, driveways and gardens: marble, granite, porcelain, interlock paving, pergolas, gazebos, outdoor kitchens and wooden doors.",
+      "Villa gardens, terraces and driveways are central to Dubai living, and marble and porcelain remain popular indoors. Home Rescue provides stone, tile and outdoor works for properties across Dubai."
+    ],
+    "related": [
+      "/services/renovation-remodeling",
+      "/services/paint-work",
+      "/services/ac-maintenance"
+    ]
+  },
+  "marble": {
+    "title": "Marble Flooring in Dubai",
+    "label": "Marble Flooring",
+    "intro": "Choosing marble flooring in Dubai starts with how the room is used. Compare polished and honed samples in the actual light, then plan how the veining will run across entrances, living rooms and connecting halls.",
+    "steps": [
+      "Mark the main sightline from the entrance",
+      "Compare the selected stone in daylight and evening light",
+      "Lay out the proposed slab sequence for review",
+      "Confirm the direction of the veins at each transition"
+    ],
+    "benefits": [
+      "A clearer picture of the floor before cutting",
+      "Fewer surprises at the most visible doorways",
+      "A finish selected for everyday use and upkeep"
+    ],
+    "faq": [
+      [
+        "Can the marble pattern continue from the hall into the lounge?",
+        "It depends on slab sizes and the position of the doorway. Ask to see a marked layout across both rooms before any stone is cut."
+      ],
+      [
+        "Why does a floor sample look darker by the entrance?",
+        "Light direction, artificial lighting and the surface finish change what you see. Compare the same sample in both places and view it from standing height."
+      ]
+    ],
+    "parent": "/services/tile-wooden",
+    "issueTitle": "When you need marble flooring",
+    "issues": [
+      "Small samples look different beside the windows",
+      "A doorway cuts across a strong vein",
+      "The entrance and living room need different finishes"
+    ],
+    "scope": [
+      "Room measurements and a review of transitions",
+      "Comparison of slab colour, sheen and veining",
+      "A proposed layout with visible joints marked"
+    ],
+    "related": [
+      "/services/marble-installation",
+      "/services/porcelain",
+      "/services/granite",
+      "/services/porcelain-tiles"
+    ]
+  },
+  "granite": {
+    "title": "Granite Kitchen Countertops in Dubai",
+    "label": "Granite Kitchen Countertops",
+    "intro": "For granite kitchen countertops in Dubai, start with the slab, the sink and the way you use the worktop. Compare seam positions, edge profiles and the overhang at your breakfast bar before fabrication.",
+    "steps": [
+      "Share a plan or a photo of each counter run",
+      "Select a slab and mark the areas you want on display",
+      "Confirm appliance templates against the agreed layout",
+      "Review joints, exposed edges and tap clearance"
+    ],
+    "benefits": [
+      "Space for taps and accessories planned together",
+      "A more consistent stone pattern across visible joints",
+      "Separate costs for worktops, cut-outs and optional finishes"
+    ],
+    "faq": [
+      [
+        "Should I choose the sink before the granite?",
+        "You can choose the stone first, but settle on the exact sink model before the cut-out is approved. Two sinks with the same overall width can need different openings."
+      ],
+      [
+        "Can the splashback come from the same slab?",
+        "Ask for it to be shown on the cutting plan. The answer depends on slab dimensions, vein direction and how much usable material remains after the countertop pieces are placed."
+      ]
+    ],
+    "parent": "/services/tile-wooden",
+    "issueTitle": "When you need granite kitchen countertops",
+    "issues": [
+      "The new sink does not match the old opening",
+      "A visible joint crosses the main preparation area",
+      "An island overhang leaves little space for seating"
+    ],
+    "scope": [
+      "Review of worktop dimensions and cabinet positions",
+      "A check of sink, hob and tap specifications",
+      "A proposed seam layout, edge profile and splashback height"
+    ],
+    "related": [
+      "/services/granite-work",
+      "/services/kitchen-redesign",
+      "/wooden-work/kitchen-carpentry",
+      "/services/outdoor-kitchen"
+    ]
+  },
+  "porcelain": {
+    "title": "Porcelain Floor Tiles in Dubai",
+    "label": "Porcelain Floor Tiles",
+    "intro": "Selecting porcelain floor tiles for a Dubai apartment or villa? Compare tile sizes, grout colours and surface finishes against the room plan, especially where open-plan spaces meet narrow hallways or balcony doors.",
+    "steps": [
+      "Identify the longest clear view across the floor",
+      "Compare two tile sizes on the same room plan",
+      "Mark the first row and the cuts beside door frames",
+      "Check joint alignment where the rooms connect"
+    ],
+    "benefits": [
+      "A layout that follows the main view into the room",
+      "More predictable cut quantities for the order",
+      "A clearer choice between matching and contrasting grout"
+    ],
+    "faq": [
+      [
+        "Can wood-look porcelain run in one direction throughout the flat?",
+        "Often it can. Mark the plank direction on a plan of the whole flat and check where the joins land at corridors and bedroom doors."
+      ],
+      [
+        "Should I match the grout to the lightest shade in the tile?",
+        "Try two samples across the edges of adjacent tiles. A close match softens the grid, while a stronger contrast makes the layout more visible."
+      ]
+    ],
+    "parent": "/services/tile-wooden",
+    "issueTitle": "When you need porcelain floor tiles",
+    "issues": [
+      "Narrow cuts appear beside a doorway",
+      "The sample looks too reflective under ceiling lights",
+      "Several rooms need one continuous floor pattern"
+    ],
+    "scope": [
+      "Room dimensions and proposed starting lines",
+      "A comparison of tile formats and grout samples",
+      "A review of thresholds, skirting and exposed cuts"
+    ],
+    "related": [
+      "/services/porcelain-tiles",
+      "/services/marble",
+      "/services/marble-installation",
+      "/services/granite-work"
+    ]
+  },
+  "interlock": {
+    "title": "Interlock Paving in Dubai",
+    "label": "Interlock Paving",
+    "intro": "Plan interlock paving for a Dubai villa driveway, garden path or entrance. Start with vehicle turning space, gate clearance and where rainwater collects before comparing paver colours and patterns.",
+    "steps": [
+      "Mark low spots and the normal route of each vehicle",
+      "Choose a pattern and agree which blocks can be reused",
+      "Check the agreed edges, levels and drain positions",
+      "Review the entrance with the gate fully open"
+    ],
+    "benefits": [
+      "Vehicle and walking routes considered separately",
+      "A border that follows the gate and entrance",
+      "Clear quantities for repairs and new paving"
+    ],
+    "faq": [
+      [
+        "Can a sunken strip of interlock be repaired on its own?",
+        "A local repair may be possible. The inspection needs to check why the strip settled and whether the adjoining blocks and edges are stable."
+      ],
+      [
+        "Will a new batch of pavers match the existing driveway?",
+        "Older pavers may have faded. Compare a dry sample outdoors beside the existing area. A contrasting border can make a change of batch look intentional."
+      ]
+    ],
+    "parent": "/services/tile-wooden",
+    "issueTitle": "When you need interlock paving",
+    "issues": [
+      "Pavers dip along the wheel tracks",
+      "Water collects at the garage entrance",
+      "The driveway and garden path meet at different levels"
+    ],
+    "scope": [
+      "A review of traffic routes, levels and low spots",
+      "Comparison of paver patterns, borders and restraints",
+      "A marked plan for lifting, reusing or replacing blocks"
+    ],
+    "related": [
+      "/services/interlock-stones",
+      "/services/outdoor-kitchen",
+      "/services/pergola",
+      "/services/gazebo"
+    ]
+  },
+  "pergola": {
+    "title": "Pergolas for Villas & Terraces in Dubai",
+    "label": "Pergolas for Villas & Terraces",
+    "intro": "Where will the shade fall at four in the afternoon? For a pergola in Dubai, start with the seats you use most. Compare roof spacing, side shade and post positions for a garden, poolside area or terrace.",
+    "steps": [
+      "Photograph the seating area at the hottest time you use it",
+      "Choose the shade direction and preferred roof style",
+      "Mark the posts against doors and paths on site",
+      "Review the agreed footprint and access clearances"
+    ],
+    "benefits": [
+      "Shade planned around the hours you sit outside",
+      "Clear routes from the house to the garden",
+      "An outline to discuss with community management"
+    ],
+    "faq": [
+      [
+        "Can a pergola shade a west-facing balcony in the evening?",
+        "Overhead slats may leave the seating exposed to low sun. Check the view towards the sunset and discuss side shading, subject to the building’s requirements."
+      ],
+      [
+        "Can I put the dining table beside the pool under a pergola?",
+        "Include chairs pulled out from the table when marking the footprint. Leave a clear walking route between the pool and the house, then review mounting and access with the site team."
+      ]
+    ],
+    "parent": "/services/tile-wooden",
+    "issueTitle": "When to consider a pergola for your villa or terrace",
+    "issues": [
+      "Low afternoon sun reaches the seating area",
+      "A planned post blocks a sliding door",
+      "The terrace has limited space for posts and furniture"
+    ],
+    "scope": [
+      "A review of sun direction and seating positions",
+      "Comparison of open slats, screened sides and roof options",
+      "A proposed footprint with posts and access routes marked"
+    ],
+    "related": [
+      "/services/pergola-design",
+      "/services/gazebo",
+      "/services/outdoor-kitchen",
+      "/services/outdoor-lighting"
+    ]
+  },
+  "gazebo": {
+    "title": "Garden Gazebos in Dubai",
+    "label": "Garden Gazebos",
+    "intro": "Plan a garden gazebo in Dubai around the people who will use it. A family dining area needs space for chairs and serving, while a quiet seating corner may benefit more from side screens and a view of the garden.",
+    "steps": [
+      "Choose the main use for the covered seating area",
+      "Mark out the table, chairs and walking space",
+      "Check panel sizes against the narrowest access point",
+      "Review the view and privacy from each seat"
+    ],
+    "benefits": [
+      "A layout based on furniture in use",
+      "Privacy considered alongside the garden view",
+      "Delivery constraints identified before ordering"
+    ],
+    "faq": [
+      [
+        "How do I choose between a gazebo and a pergola?",
+        "Start with the kind of cover you want. A gazebo usually has a more defined roof and seating area. A pergola can leave more of the sky open, depending on the roof design."
+      ],
+      [
+        "Can the gazebo be delivered through a narrow side gate?",
+        "Measure the narrowest opening and any tight turns. Compare these with the longest panel or frame section before you choose an assembled or modular design."
+      ]
+    ],
+    "parent": "/services/tile-wooden",
+    "issueTitle": "When a garden gazebo makes sense",
+    "issues": [
+      "The seating area is exposed to neighbours",
+      "A narrow side gate limits delivery access",
+      "A dining table fits on paper but leaves little walking space"
+    ],
+    "scope": [
+      "Review of seating capacity and furniture dimensions",
+      "A check of delivery routes and the proposed footprint",
+      "Comparison of roof, privacy and maintenance access options"
+    ],
+    "related": [
+      "/services/gazebo-construction",
+      "/services/pergola",
+      "/services/outdoor-kitchen",
+      "/services/interlock"
+    ]
+  },
+  "wooden-doors": {
+    "title": "Wooden Doors in Dubai",
+    "label": "Wooden Doors",
+    "intro": "Wooden doors for entrances and rooms can be supplied, fitted, adjusted or refinished, with attention to frame, hardware and finish.",
+    "steps": [
+      "Share the area, materials and look you want",
+      "Surfaces are checked and the layout agreed",
+      "Materials are installed or structures built",
+      "Finishing, cleaning and a final check"
+    ],
+    "benefits": [
+      "Interior and exterior surface expertise",
+      "Preparation that keeps surfaces level",
+      "One team for floors, paving and structures"
+    ],
+    "faq": [
+      [
+        "Can an existing door be refinished?",
+        "In many cases yes, depending on its condition."
+      ],
+      [
+        "Do you work on both indoor and outdoor surfaces?",
+        "Yes, from marble flooring inside to interlock paving and pergolas outside."
+      ]
+    ],
+    "parent": "/services/tile-wooden",
+    "issueTitle": "When you need wooden doors",
+    "issues": [
+      "Swollen, warped or sticking doors",
+      "New doors for renovated rooms",
+      "Worn finishes that need refreshing"
+    ],
+    "scope": [
+      "Measuring and fitting",
+      "Hardware installation and adjustment",
+      "Finishing or refinishing"
+    ],
+    "related": [
+      "/services/marble-installation",
+      "/services/granite-work",
+      "/services/porcelain-tiles",
+      "/services/interlock-stones"
+    ]
+  },
+  "outdoor-kitchen": {
+    "title": "Outdoor Kitchen in Dubai",
+    "label": "Outdoor Kitchen",
+    "intro": "An outdoor kitchen brings cooking to the terrace or garden, combining counters, storage, grill space and utilities in weather-resistant materials.",
+    "steps": [
+      "Share the area, materials and look you want",
+      "Surfaces are checked and the layout agreed",
+      "Materials are installed or structures built",
+      "Finishing, cleaning and a final check"
+    ],
+    "benefits": [
+      "Interior and exterior surface expertise",
+      "Preparation that keeps surfaces level",
+      "One team for floors, paving and structures"
+    ],
+    "faq": [
+      [
+        "Does an outdoor kitchen need water and power?",
+        "Usually, yes. These are planned as part of the layout."
+      ],
+      [
+        "Do you work on both indoor and outdoor surfaces?",
+        "Yes, from marble flooring inside to interlock paving and pergolas outside."
+      ]
+    ],
+    "parent": "/services/tile-wooden",
+    "issueTitle": "When you need outdoor kitchen",
+    "issues": [
+      "Terraces used for entertaining",
+      "Wanting a grill station",
+      "Poor use of an outdoor area"
+    ],
+    "scope": [
+      "Layout around utilities",
+      "Countertop and cabinet construction",
+      "Finishing suited to outdoor conditions"
+    ],
+    "related": [
+      "/services/wooden-doors",
+      "/services/marble-installation",
+      "/services/granite-work",
+      "/services/porcelain-tiles"
+    ]
+  },
+  "marble-installation": {
+    "title": "Marble Installation in Dubai",
+    "label": "Marble Installation",
+    "intro": "Marble installation requires flat substrates, careful handling and precise cutting to show off the stone and avoid lippage and staining.",
+    "steps": [
+      "Share the area, materials and look you want",
+      "Surfaces are checked and the layout agreed",
+      "Materials are installed or structures built",
+      "Finishing, cleaning and a final check"
+    ],
+    "benefits": [
+      "Interior and exterior surface expertise",
+      "Preparation that keeps surfaces level",
+      "One team for floors, paving and structures"
+    ],
+    "faq": [
+      [
+        "Does marble need sealing?",
+        "Marble is often sealed to resist staining. The team can advise on finishing for your stone."
+      ],
+      [
+        "Do you work on both indoor and outdoor surfaces?",
+        "Yes, from marble flooring inside to interlock paving and pergolas outside."
+      ]
+    ],
+    "parent": "/services/tile-wooden",
+    "issueTitle": "When you need marble installation",
+    "issues": [
+      "Floors, walls and vanity tops in marble",
+      "Lifting or uneven marble",
+      "Replacing damaged slabs"
+    ],
+    "scope": [
+      "Substrate checks and levelling",
+      "Setting, grouting and jointing",
+      "Cleaning and finishing"
+    ],
+    "related": [
+      "/services/granite-work",
+      "/services/porcelain-tiles",
+      "/services/interlock-stones",
+      "/services/pergola-design"
+    ]
+  },
+  "granite-work": {
+    "title": "Granite Work in Dubai",
+    "label": "Granite Work",
+    "intro": "Granite is used for worktops, stairs, entrances and exterior surfaces. Templating and cutting need accuracy for a clean fit.",
+    "steps": [
+      "Share the area, materials and look you want",
+      "Surfaces are checked and the layout agreed",
+      "Materials are installed or structures built",
+      "Finishing, cleaning and a final check"
+    ],
+    "benefits": [
+      "Interior and exterior surface expertise",
+      "Preparation that keeps surfaces level",
+      "One team for floors, paving and structures"
+    ],
+    "faq": [
+      [
+        "Can granite worktops be fitted over existing cabinets?",
+        "Often yes, if the cabinets are level and strong enough. The team will check."
+      ],
+      [
+        "Do you work on both indoor and outdoor surfaces?",
+        "Yes, from marble flooring inside to interlock paving and pergolas outside."
+      ]
+    ],
+    "parent": "/services/tile-wooden",
+    "issueTitle": "When you need granite work",
+    "issues": [
+      "Kitchen worktops",
+      "Stairs and entrances",
+      "Outdoor surfaces"
+    ],
+    "scope": [
+      "Measuring and templating",
+      "Cutting and installation",
+      "Edge finishing and sealing"
+    ],
+    "related": [
+      "/services/porcelain-tiles",
+      "/services/interlock-stones",
+      "/services/pergola-design",
+      "/services/gazebo-construction"
+    ]
+  },
+  "porcelain-tiles": {
+    "title": "Porcelain Tiles in Dubai",
+    "label": "Porcelain Tiles",
+    "intro": "Porcelain tiles are durable and available in many finishes, including large formats. Layout and substrate preparation drive the result.",
+    "steps": [
+      "Share the area, materials and look you want",
+      "Surfaces are checked and the layout agreed",
+      "Materials are installed or structures built",
+      "Finishing, cleaning and a final check"
+    ],
+    "benefits": [
+      "Interior and exterior surface expertise",
+      "Preparation that keeps surfaces level",
+      "One team for floors, paving and structures"
+    ],
+    "faq": [
+      [
+        "Can new tiles go over old ones?",
+        "Sometimes. The existing surface must be sound and the height change acceptable. The team will assess."
+      ],
+      [
+        "Do you work on both indoor and outdoor surfaces?",
+        "Yes, from marble flooring inside to interlock paving and pergolas outside."
+      ]
+    ],
+    "parent": "/services/tile-wooden",
+    "issueTitle": "When you need porcelain tiles",
+    "issues": [
+      "Floors and walls in homes and offices",
+      "Large format tiles needing flat surfaces",
+      "Replacing old tiles"
+    ],
+    "scope": [
+      "Surface preparation and layout",
+      "Tile fixing with the correct adhesive",
+      "Grouting and cleaning"
+    ],
+    "related": [
+      "/services/interlock-stones",
+      "/services/pergola-design",
+      "/services/gazebo-construction",
+      "/services/outdoor-kitchen"
+    ]
+  },
+  "interlock-stones": {
+    "title": "Interlock Stones in Dubai",
+    "label": "Interlock Stones",
+    "intro": "Interlock paving suits driveways, walkways, courtyards and gardens. The base preparation underneath is what keeps it level over time.",
+    "steps": [
+      "Share the area, materials and look you want",
+      "Surfaces are checked and the layout agreed",
+      "Materials are installed or structures built",
+      "Finishing, cleaning and a final check"
+    ],
+    "benefits": [
+      "Interior and exterior surface expertise",
+      "Preparation that keeps surfaces level",
+      "One team for floors, paving and structures"
+    ],
+    "faq": [
+      [
+        "Can existing interlock be re-laid?",
+        "Yes. Stones can be lifted, the base corrected and the paving re-laid."
+      ],
+      [
+        "Do you work on both indoor and outdoor surfaces?",
+        "Yes, from marble flooring inside to interlock paving and pergolas outside."
+      ]
+    ],
+    "parent": "/services/tile-wooden",
+    "issueTitle": "When you need interlock stones",
+    "issues": [
+      "Driveways and parking areas",
+      "Garden paths and patios",
+      "Sinking or uneven paving"
+    ],
+    "scope": [
+      "Excavation, base and bedding layers",
+      "Laying and edging",
+      "Sand filling and compaction"
+    ],
+    "related": [
+      "/services/pergola-design",
+      "/services/gazebo-construction",
+      "/services/outdoor-kitchen",
+      "/services/wooden-doors"
+    ]
+  },
+  "pergola-design": {
+    "title": "Pergola Design in Dubai",
+    "label": "Pergola Design",
+    "intro": "A pergola adds shade and structure to a garden, terrace or pool area. Design covers size, materials, orientation and finish.",
+    "steps": [
+      "Share the area, materials and look you want",
+      "Surfaces are checked and the layout agreed",
+      "Materials are installed or structures built",
+      "Finishing, cleaning and a final check"
+    ],
+    "benefits": [
+      "Interior and exterior surface expertise",
+      "Preparation that keeps surfaces level",
+      "One team for floors, paving and structures"
+    ],
+    "faq": [
+      [
+        "What materials can a pergola use?",
+        "Wood and metal are common. Your preference and site conditions guide the choice."
+      ],
+      [
+        "Do you work on both indoor and outdoor surfaces?",
+        "Yes, from marble flooring inside to interlock paving and pergolas outside."
+      ]
+    ],
+    "parent": "/services/tile-wooden",
+    "issueTitle": "When you need pergola design",
+    "issues": [
+      "Gardens without shade",
+      "Outdoor dining and seating areas",
+      "Defining a space beside the pool"
+    ],
+    "scope": [
+      "Design and sizing discussion",
+      "Fabrication and installation",
+      "Protective finishing"
+    ],
+    "related": [
+      "/services/gazebo-construction",
+      "/services/outdoor-kitchen",
+      "/services/wooden-doors",
+      "/services/marble-installation"
+    ]
+  },
+  "gazebo-construction": {
+    "title": "Gazebo Construction in Dubai",
+    "label": "Gazebo Construction",
+    "intro": "A gazebo gives a covered outdoor room for relaxing or entertaining. Construction involves foundations, framing, roofing and finishes.",
+    "steps": [
+      "Share the area, materials and look you want",
+      "Surfaces are checked and the layout agreed",
+      "Materials are installed or structures built",
+      "Finishing, cleaning and a final check"
+    ],
+    "benefits": [
+      "Interior and exterior surface expertise",
+      "Preparation that keeps surfaces level",
+      "One team for floors, paving and structures"
+    ],
+    "faq": [
+      [
+        "Does a gazebo need approval?",
+        "Requirements vary by community and developer. Check with your community management and discuss with the team."
+      ],
+      [
+        "Do you work on both indoor and outdoor surfaces?",
+        "Yes, from marble flooring inside to interlock paving and pergolas outside."
+      ]
+    ],
+    "parent": "/services/tile-wooden",
+    "issueTitle": "When you need gazebo construction",
+    "issues": [
+      "Large gardens needing a feature structure",
+      "Covered seating or dining",
+      "Replacing an old gazebo"
+    ],
+    "scope": [
+      "Layout and design",
+      "Foundation and structure",
+      "Roofing and finishing"
+    ],
+    "related": [
+      "/services/outdoor-kitchen",
+      "/services/wooden-doors",
+      "/services/marble-installation",
+      "/services/granite-work"
+    ]
+  },
+  "handyman-more": {
+    "title": "Handyman Services in Dubai & the UAE",
+    "label": "Handyman Services",
+    "intro": "Home repair and installation work",
+    "steps": [
+      "List the jobs you need done",
+      "The team confirms tools, fixings and any parts",
+      "Tasks are completed one by one",
+      "Work is checked with you before the visit ends"
+    ],
+    "benefits": [
+      "Several small jobs handled in one visit",
+      "Correct fixings for the wall type",
+      "Tidy cleanup after each task"
+    ],
+    "faq": [
+      [
+        "Can several small jobs be done in one visit?",
+        "Yes. Send the full list when you contact the team so the visit can be planned."
+      ],
+      [
+        "Do I need to provide the fittings?",
+        "Tell us what you already have. Discuss parts and fixings supply with the team."
+      ]
+    ],
+    "overview": [
+      "Everyday installation and repair jobs done properly: furniture assembly, TV mounting, drilling, curtains, locks and kitchen hoods for homes and offices.",
+      "Moving into a new apartment or villa in Dubai usually brings a list of small jobs: shelves, TVs, curtains, locks and assembly. Home Rescue handles these together across Dubai neighbourhoods."
+    ],
+    "related": [
+      "/services/lighting-work",
+      "/services/home-general-maintenance",
+      "/services/wooden-work"
+    ]
+  },
+  "furniture-install": {
+    "title": "Furniture Assembly in Dubai",
+    "label": "Furniture Assembly",
+    "intro": "Flat-pack wardrobes, beds, desks and shelving are assembled correctly and securely, including anchoring to walls where it matters for safety.",
+    "steps": [
+      "List the jobs you need done",
+      "The team confirms tools, fixings and any parts",
+      "Tasks are completed one by one",
+      "Work is checked with you before the visit ends"
+    ],
+    "benefits": [
+      "Several small jobs handled in one visit",
+      "Correct fixings for the wall type",
+      "Tidy cleanup after each task"
+    ],
+    "faq": [
+      [
+        "Do you assemble furniture from any shop?",
+        "Generally yes. Tell the team the items and quantities you have."
+      ],
+      [
+        "Can several small jobs be done in one visit?",
+        "Yes. Send the full list when you contact the team so the visit can be planned."
+      ]
+    ],
+    "parent": "/services/handyman-more",
+    "issueTitle": "When you need furniture assembly",
+    "issues": [
+      "Large wardrobes and bed frames",
+      "Office desks and storage in bulk",
+      "Moving into a new home"
+    ],
+    "scope": [
+      "Unpacking and checking parts",
+      "Assembly following the maker's instructions",
+      "Wall anchoring of tall items where suitable"
+    ],
+    "related": [
+      "/services/tv-install",
+      "/services/drilling",
+      "/services/curtains",
+      "/services/door-lock"
+    ]
+  },
+  "tv-install": {
+    "title": "TV Wall Mounting in Dubai",
+    "label": "TV Wall Mounting",
+    "intro": "TV wall mounting focuses on a firm fixing in the right wall type, at a comfortable viewing height, with cables kept tidy.",
+    "steps": [
+      "List the jobs you need done",
+      "The team confirms tools, fixings and any parts",
+      "Tasks are completed one by one",
+      "Work is checked with you before the visit ends"
+    ],
+    "benefits": [
+      "Several small jobs handled in one visit",
+      "Correct fixings for the wall type",
+      "Tidy cleanup after each task"
+    ],
+    "faq": [
+      [
+        "Can you hide TV cables inside the wall?",
+        "It can often be done with concealed routes. The team will check the wall construction first."
+      ],
+      [
+        "Can several small jobs be done in one visit?",
+        "Yes. Send the full list when you contact the team so the visit can be planned."
+      ]
+    ],
+    "parent": "/services/handyman-more",
+    "issueTitle": "When you need tv wall mounting",
+    "issues": [
+      "Large TVs needing strong fixings",
+      "Choosing the right height and angle",
+      "Visible cables ruining the look"
+    ],
+    "scope": [
+      "Bracket selection and wall check",
+      "Secure mounting and levelling",
+      "Cable tidying where possible"
+    ],
+    "related": [
+      "/services/drilling",
+      "/services/curtains",
+      "/services/door-lock",
+      "/services/kitchen-hood"
+    ]
+  },
+  "drilling": {
+    "title": "Wall Drilling Services in Dubai",
+    "label": "Wall Drilling Services",
+    "intro": "Drilling into concrete, block and gypsum walls needs the right bits and anchors, and a check for hidden pipes or cables.",
+    "steps": [
+      "List the jobs you need done",
+      "The team confirms tools, fixings and any parts",
+      "Tasks are completed one by one",
+      "Work is checked with you before the visit ends"
+    ],
+    "benefits": [
+      "Several small jobs handled in one visit",
+      "Correct fixings for the wall type",
+      "Tidy cleanup after each task"
+    ],
+    "faq": [
+      [
+        "Is drilling messy?",
+        "The team uses dust control methods and cleans up after the work."
+      ],
+      [
+        "Can several small jobs be done in one visit?",
+        "Yes. Send the full list when you contact the team so the visit can be planned."
+      ]
+    ],
+    "parent": "/services/handyman-more",
+    "issueTitle": "When you need wall drilling services",
+    "issues": [
+      "Fixing heavy items into hard walls",
+      "Unsure about what is behind the wall",
+      "Many holes needed across a property"
+    ],
+    "scope": [
+      "Marking and checking for services",
+      "Drilling with dust control",
+      "Correct plugs and anchors"
+    ],
+    "related": [
+      "/services/curtains",
+      "/services/door-lock",
+      "/services/kitchen-hood",
+      "/services/tv-installation"
+    ]
+  },
+  "curtains": {
+    "title": "Curtain Installation in Dubai",
+    "label": "Curtain Installation",
+    "intro": "Curtain installation includes fitting rails and tracks, hanging curtains and adjusting heights so they hang straight and move smoothly.",
+    "steps": [
+      "List the jobs you need done",
+      "The team confirms tools, fixings and any parts",
+      "Tasks are completed one by one",
+      "Work is checked with you before the visit ends"
+    ],
+    "benefits": [
+      "Several small jobs handled in one visit",
+      "Correct fixings for the wall type",
+      "Tidy cleanup after each task"
+    ],
+    "faq": [
+      [
+        "Do you supply the curtains?",
+        "This service is installation. Discuss any supply needs with the team."
+      ],
+      [
+        "Can several small jobs be done in one visit?",
+        "Yes. Send the full list when you contact the team so the visit can be planned."
+      ]
+    ],
+    "parent": "/services/handyman-more",
+    "issueTitle": "When you need curtain installation",
+    "issues": [
+      "New homes with bare windows",
+      "Heavy curtains needing strong fixings",
+      "Replacing broken rails"
+    ],
+    "scope": [
+      "Measuring and marking",
+      "Fixing of rails or tracks",
+      "Hanging and adjusting"
+    ],
+    "related": [
+      "/services/door-lock",
+      "/services/kitchen-hood",
+      "/services/tv-installation",
+      "/services/drilling-hanging"
+    ]
+  },
+  "door-lock": {
+    "title": "Door Lock Replacement in Dubai",
+    "label": "Door Lock Replacement",
+    "intro": "Replacing a door lock improves security after a move, a lost key or wear. The new lock is fitted to suit the door and tested.",
+    "steps": [
+      "List the jobs you need done",
+      "The team confirms tools, fixings and any parts",
+      "Tasks are completed one by one",
+      "Work is checked with you before the visit ends"
+    ],
+    "benefits": [
+      "Several small jobs handled in one visit",
+      "Correct fixings for the wall type",
+      "Tidy cleanup after each task"
+    ],
+    "faq": [
+      [
+        "Can you fit smart locks?",
+        "Share the lock model and door type when you enquire so the team can confirm."
+      ],
+      [
+        "Can several small jobs be done in one visit?",
+        "Yes. Send the full list when you contact the team so the visit can be planned."
+      ]
+    ],
+    "parent": "/services/handyman-more",
+    "issueTitle": "When you need door lock replacement",
+    "issues": [
+      "Lost or copied keys",
+      "Tenancy change",
+      "Old locks that stick or fail"
+    ],
+    "scope": [
+      "Lock type and size check",
+      "Removal and fitting of the new lock",
+      "Alignment and key testing"
+    ],
+    "related": [
+      "/services/kitchen-hood",
+      "/services/tv-installation",
+      "/services/drilling-hanging",
+      "/services/curtains-blinds"
+    ]
+  },
+  "kitchen-hood": {
+    "title": "Kitchen Hood Installation in Dubai",
+    "label": "Kitchen Hood Installation",
+    "intro": "A kitchen hood must be mounted at the right height, connected electrically and ducted or filtered correctly to remove smoke and cooking odours.",
+    "steps": [
+      "List the jobs you need done",
+      "The team confirms tools, fixings and any parts",
+      "Tasks are completed one by one",
+      "Work is checked with you before the visit ends"
+    ],
+    "benefits": [
+      "Several small jobs handled in one visit",
+      "Correct fixings for the wall type",
+      "Tidy cleanup after each task"
+    ],
+    "faq": [
+      [
+        "Can you install a hood I have bought?",
+        "Often yes. Provide the model and the cooker location."
+      ],
+      [
+        "Can several small jobs be done in one visit?",
+        "Yes. Send the full list when you contact the team so the visit can be planned."
+      ]
+    ],
+    "parent": "/services/handyman-more",
+    "issueTitle": "When you need kitchen hood installation",
+    "issues": [
+      "New kitchen or hob",
+      "Replacing a noisy or weak extractor",
+      "Hood needing external ducting"
+    ],
+    "scope": [
+      "Positioning and mounting",
+      "Electrical connection and ducting",
+      "Operation test"
+    ],
+    "related": [
+      "/services/tv-installation",
+      "/services/drilling-hanging",
+      "/services/curtains-blinds",
+      "/services/door-lock-repair"
+    ]
+  },
+  "tv-installation": {
+    "title": "TV Installation in Dubai",
+    "label": "TV Installation",
+    "intro": "TV installation covers positioning the TV, connecting devices and setting up the system so it is ready to watch, whether on a wall, stand or unit.",
+    "steps": [
+      "List the jobs you need done",
+      "The team confirms tools, fixings and any parts",
+      "Tasks are completed one by one",
+      "Work is checked with you before the visit ends"
+    ],
+    "benefits": [
+      "Several small jobs handled in one visit",
+      "Correct fixings for the wall type",
+      "Tidy cleanup after each task"
+    ],
+    "faq": [
+      [
+        "Is this different from wall mounting?",
+        "Wall mounting focuses on the bracket and fixings. Installation includes the connection and set-up of the whole TV area."
+      ],
+      [
+        "Can several small jobs be done in one visit?",
+        "Yes. Send the full list when you contact the team so the visit can be planned."
+      ]
+    ],
+    "parent": "/services/handyman-more",
+    "issueTitle": "When you need tv installation",
+    "issues": [
+      "New TV needing set-up",
+      "Connecting soundbars and consoles",
+      "Relocating a TV in the home"
+    ],
+    "scope": [
+      "Placement and mounting or stand setup",
+      "Connection of devices and cables",
+      "Basic set-up and demonstration"
+    ],
+    "related": [
+      "/services/drilling-hanging",
+      "/services/curtains-blinds",
+      "/services/door-lock-repair",
+      "/services/furniture-install"
+    ]
+  },
+  "drilling-hanging": {
+    "title": "Picture & Shelf Hanging in Dubai",
+    "label": "Picture & Shelf Hanging",
+    "intro": "Frames, mirrors and shelves are hung level and secure, with the right fixings for the wall type and weight.",
+    "steps": [
+      "List the jobs you need done",
+      "The team confirms tools, fixings and any parts",
+      "Tasks are completed one by one",
+      "Work is checked with you before the visit ends"
+    ],
+    "benefits": [
+      "Several small jobs handled in one visit",
+      "Correct fixings for the wall type",
+      "Tidy cleanup after each task"
+    ],
+    "faq": [
+      [
+        "Can you plan a gallery wall?",
+        "Yes. Share the items and the wall size, and the team will propose a layout."
+      ],
+      [
+        "Can several small jobs be done in one visit?",
+        "Yes. Send the full list when you contact the team so the visit can be planned."
+      ]
+    ],
+    "parent": "/services/handyman-more",
+    "issueTitle": "When you need picture & shelf hanging",
+    "issues": [
+      "Large mirrors and heavy frames",
+      "Floating shelves needing hidden brackets",
+      "Gallery wall arrangements"
+    ],
+    "scope": [
+      "Layout planning and levelling",
+      "Suitable anchors for the wall",
+      "Secure fixing and cleanup"
+    ],
+    "related": [
+      "/services/curtains-blinds",
+      "/services/door-lock-repair",
+      "/services/furniture-install",
+      "/services/tv-install"
+    ]
+  },
+  "curtains-blinds": {
+    "title": "Curtains & Blinds Installation in Dubai",
+    "label": "Curtains & Blinds Installation",
+    "intro": "Combined curtain and blind installation for rooms that need both light control and privacy, with measurements and fixings coordinated.",
+    "steps": [
+      "List the jobs you need done",
+      "The team confirms tools, fixings and any parts",
+      "Tasks are completed one by one",
+      "Work is checked with you before the visit ends"
+    ],
+    "benefits": [
+      "Several small jobs handled in one visit",
+      "Correct fixings for the wall type",
+      "Tidy cleanup after each task"
+    ],
+    "faq": [
+      [
+        "Can you install blinds on aluminium frames?",
+        "Often yes with suitable fixings. The team will check the frame type."
+      ],
+      [
+        "Can several small jobs be done in one visit?",
+        "Yes. Send the full list when you contact the team so the visit can be planned."
+      ]
+    ],
+    "parent": "/services/handyman-more",
+    "issueTitle": "When you need curtains & blinds installation",
+    "issues": [
+      "Roller, venetian or other blinds",
+      "Layering sheers and curtains",
+      "Whole-home window treatments"
+    ],
+    "scope": [
+      "Checking window frames and ceilings",
+      "Fitting blinds and rails together",
+      "Operation and alignment checks"
+    ],
+    "related": [
+      "/services/door-lock-repair",
+      "/services/furniture-install",
+      "/services/tv-install",
+      "/services/drilling"
+    ]
+  },
+  "door-lock-repair": {
+    "title": "Door Lock Repair in Dubai",
+    "label": "Door Lock Repair",
+    "intro": "Door lock repair fixes locks that stick, jam, turn loosely or no longer latch, avoiding a full replacement where possible.",
+    "steps": [
+      "List the jobs you need done",
+      "The team confirms tools, fixings and any parts",
+      "Tasks are completed one by one",
+      "Work is checked with you before the visit ends"
+    ],
+    "benefits": [
+      "Several small jobs handled in one visit",
+      "Correct fixings for the wall type",
+      "Tidy cleanup after each task"
+    ],
+    "faq": [
+      [
+        "When is replacement better than repair?",
+        "When the lock is badly worn or damaged, or no longer meets your security needs. The technician will tell you."
+      ],
+      [
+        "Can several small jobs be done in one visit?",
+        "Yes. Send the full list when you contact the team so the visit can be planned."
+      ]
+    ],
+    "parent": "/services/handyman-more",
+    "issueTitle": "When you need door lock repair",
+    "issues": [
+      "Stiff or jammed keys",
+      "Doors that do not latch properly",
+      "Handles that have come loose"
+    ],
+    "scope": [
+      "Diagnosis of the lock and door alignment",
+      "Cleaning, adjustment and part replacement",
+      "Operation and key testing"
+    ],
+    "related": [
+      "/services/furniture-install",
+      "/services/tv-install",
+      "/services/drilling",
+      "/services/curtains"
+    ]
+  },
+  "ceiling-work": {
+    "title": "Ceiling & Gypsum Works in Dubai & the UAE",
+    "label": "Ceiling & Gypsum Works",
+    "intro": "Gypsum, POP and false ceiling solutions",
+    "steps": [
+      "Share the room, ceiling height and the look you want",
+      "Layout and design are agreed, including lighting",
+      "Framing, boarding and detailing are installed",
+      "Jointing and finishing prepare the surface for paint"
+    ],
+    "benefits": [
+      "Design-led ceilings coordinated with lighting and AC",
+      "Gypsum, POP, grid and cove options",
+      "Repairs as well as new installations"
+    ],
+    "faq": [
+      [
+        "Can ceiling work be combined with lighting?",
+        "Yes. Cove and spotlight layouts are planned with the ceiling so wiring and openings are right first time."
+      ],
+      [
+        "Do you repair water-damaged ceilings?",
+        "Yes, once the source of moisture has been resolved. See our ceiling repair service."
+      ]
+    ],
+    "overview": [
+      "Ceilings and partitions shape how a room feels. Home Rescue designs and installs gypsum, POP, grid and cove ceilings as well as partitions and cornices for homes and commercial interiors.",
+      "Many Dubai apartments and villas hide ducts and services behind false ceilings, and cove lighting is popular in living rooms and majlis spaces. Home Rescue installs and repairs these ceilings across Dubai."
+    ],
+    "related": [
+      "/services/handyman-more",
+      "/services/lighting-work",
+      "/services/home-general-maintenance"
+    ]
+  },
+  "gypsum-board": {
+    "title": "Gypsum Board Installation in Dubai",
+    "label": "Gypsum Board Installation",
+    "intro": "Gypsum board is the base material for modern ceilings, partitions and wall linings. This service covers the framing and boarding that everything else is built on.",
+    "steps": [
+      "Share the room, ceiling height and the look you want",
+      "Layout and design are agreed, including lighting",
+      "Framing, boarding and detailing are installed",
+      "Jointing and finishing prepare the surface for paint"
+    ],
+    "benefits": [
+      "Design-led ceilings coordinated with lighting and AC",
+      "Gypsum, POP, grid and cove options",
+      "Repairs as well as new installations"
+    ],
+    "faq": [
+      [
+        "Is gypsum board suitable for wet areas?",
+        "Moisture-resistant boards exist for wet areas. The team will recommend the right type for the location."
+      ],
+      [
+        "Can ceiling work be combined with lighting?",
+        "Yes. Cove and spotlight layouts are planned with the ceiling so wiring and openings are right first time."
+      ]
+    ],
+    "parent": "/services/ceiling-work",
+    "issueTitle": "When you need gypsum board installation",
+    "issues": [
+      "New rooms or fit-outs with bare slabs",
+      "Bulkheads to hide services",
+      "Wall linings that need a smooth surface"
+    ],
+    "scope": [
+      "Metal framing set out to the plan",
+      "Board fixing, taping and jointing",
+      "A surface ready for paint"
+    ],
+    "related": [
+      "/services/grid-ceiling",
+      "/services/cove-lighting-design",
+      "/services/gypsum-partition",
+      "/services/cornice-work"
+    ]
+  },
+  "grid-ceiling": {
+    "title": "Grid Ceiling Installation in Dubai",
+    "label": "Grid Ceiling Installation",
+    "intro": "Grid ceilings use a suspended metal frame and lay-in tiles, a practical choice for offices, retail and service areas where access above the ceiling matters.",
+    "steps": [
+      "Share the room, ceiling height and the look you want",
+      "Layout and design are agreed, including lighting",
+      "Framing, boarding and detailing are installed",
+      "Jointing and finishing prepare the surface for paint"
+    ],
+    "benefits": [
+      "Design-led ceilings coordinated with lighting and AC",
+      "Gypsum, POP, grid and cove options",
+      "Repairs as well as new installations"
+    ],
+    "faq": [
+      [
+        "Can single tiles be replaced later?",
+        "Yes. That easy access is one of the main advantages of a grid ceiling."
+      ],
+      [
+        "Can ceiling work be combined with lighting?",
+        "Yes. Cove and spotlight layouts are planned with the ceiling so wiring and openings are right first time."
+      ]
+    ],
+    "parent": "/services/ceiling-work",
+    "issueTitle": "When you need grid ceiling installation",
+    "issues": [
+      "Offices that need access to services above",
+      "Replacing stained or damaged tiles",
+      "Acoustic or lighting requirements"
+    ],
+    "scope": [
+      "Grid layout and levelling",
+      "Fitting of tiles and integrated light panels",
+      "Tidy cutting around fixtures"
+    ],
+    "related": [
+      "/services/cove-lighting-design",
+      "/services/gypsum-partition",
+      "/services/cornice-work",
+      "/services/ceiling-repair"
+    ]
+  },
+  "cove-lighting-design": {
+    "title": "Cove Lighting Design in Dubai",
+    "label": "Cove Lighting Design",
+    "intro": "Cove lighting design plans how hidden light channels, dimensions and light colour work together in a room before any construction starts.",
+    "steps": [
+      "Share the room, ceiling height and the look you want",
+      "Layout and design are agreed, including lighting",
+      "Framing, boarding and detailing are installed",
+      "Jointing and finishing prepare the surface for paint"
+    ],
+    "benefits": [
+      "Design-led ceilings coordinated with lighting and AC",
+      "Gypsum, POP, grid and cove options",
+      "Repairs as well as new installations"
+    ],
+    "faq": [
+      [
+        "Is design a separate service from installation?",
+        "It can be. The team can plan the design on its own or carry it through to installation."
+      ],
+      [
+        "Can ceiling work be combined with lighting?",
+        "Yes. Cove and spotlight layouts are planned with the ceiling so wiring and openings are right first time."
+      ]
+    ],
+    "parent": "/services/ceiling-work",
+    "issueTitle": "When you need cove lighting design",
+    "issues": [
+      "Rooms where lighting feels flat",
+      "Unsure about cove size, depth or light colour",
+      "Planning a new ceiling with indirect lighting"
+    ],
+    "scope": [
+      "Review of room layout and ceiling height",
+      "Recommendations on cove profile and LED type",
+      "Coordination with ceiling and electrical works"
+    ],
+    "related": [
+      "/services/gypsum-partition",
+      "/services/cornice-work",
+      "/services/ceiling-repair",
+      "/services/gypsum-ceiling"
+    ]
+  },
+  "gypsum-partition": {
+    "title": "Gypsum Partition Installation in Dubai",
+    "label": "Gypsum Partition Installation",
+    "intro": "Gypsum partitions divide space quickly and cleanly with less weight than masonry. They suit offices, bedrooms, storage rooms and layout changes in apartments.",
+    "steps": [
+      "Share the room, ceiling height and the look you want",
+      "Layout and design are agreed, including lighting",
+      "Framing, boarding and detailing are installed",
+      "Jointing and finishing prepare the surface for paint"
+    ],
+    "benefits": [
+      "Design-led ceilings coordinated with lighting and AC",
+      "Gypsum, POP, grid and cove options",
+      "Repairs as well as new installations"
+    ],
+    "faq": [
+      [
+        "Can a partition be removed later?",
+        "Yes, gypsum partitions are easier to alter than blockwork, subject to building rules."
+      ],
+      [
+        "Can ceiling work be combined with lighting?",
+        "Yes. Cove and spotlight layouts are planned with the ceiling so wiring and openings are right first time."
+      ]
+    ],
+    "parent": "/services/ceiling-work",
+    "issueTitle": "When you need gypsum partition installation",
+    "issues": [
+      "Splitting one large room into two",
+      "New office rooms or meeting rooms",
+      "Sound and privacy needs"
+    ],
+    "scope": [
+      "Stud framing and board fixing",
+      "Insulation fill where specified",
+      "Door openings and finishing to paint"
+    ],
+    "related": [
+      "/services/cornice-work",
+      "/services/ceiling-repair",
+      "/services/gypsum-ceiling",
+      "/services/false-ceiling"
+    ]
+  },
+  "cornice-work": {
+    "title": "Cornice Installation in Dubai",
+    "label": "Cornice Installation",
+    "intro": "Cornices finish the junction between wall and ceiling and add a classic or contemporary detail. Profiles range from simple coves to ornate designs.",
+    "steps": [
+      "Share the room, ceiling height and the look you want",
+      "Layout and design are agreed, including lighting",
+      "Framing, boarding and detailing are installed",
+      "Jointing and finishing prepare the surface for paint"
+    ],
+    "benefits": [
+      "Design-led ceilings coordinated with lighting and AC",
+      "Gypsum, POP, grid and cove options",
+      "Repairs as well as new installations"
+    ],
+    "faq": [
+      [
+        "Can cornice be fitted in an existing room?",
+        "Yes. The existing finishes are protected and made good around the work."
+      ],
+      [
+        "Can ceiling work be combined with lighting?",
+        "Yes. Cove and spotlight layouts are planned with the ceiling so wiring and openings are right first time."
+      ]
+    ],
+    "parent": "/services/ceiling-work",
+    "issueTitle": "When you need cornice installation",
+    "issues": [
+      "Bare wall-ceiling joints",
+      "Classic interiors needing decorative detail",
+      "Replacing damaged cornice"
+    ],
+    "scope": [
+      "Profile selection to suit the room",
+      "Cutting, fixing and jointing",
+      "Finishing ready for paint"
+    ],
+    "related": [
+      "/services/ceiling-repair",
+      "/services/gypsum-ceiling",
+      "/services/false-ceiling",
+      "/services/pop-design"
+    ]
+  },
+  "ceiling-repair": {
+    "title": "Ceiling Repair in Dubai",
+    "label": "Ceiling Repair",
+    "intro": "Ceiling repair addresses cracks, sagging boards, water damage and failed joints. The cause is fixed first, then the surface is restored.",
+    "steps": [
+      "Share the room, ceiling height and the look you want",
+      "Layout and design are agreed, including lighting",
+      "Framing, boarding and detailing are installed",
+      "Jointing and finishing prepare the surface for paint"
+    ],
+    "benefits": [
+      "Design-led ceilings coordinated with lighting and AC",
+      "Gypsum, POP, grid and cove options",
+      "Repairs as well as new installations"
+    ],
+    "faq": [
+      [
+        "Should I fix the leak before the ceiling?",
+        "Yes. The source of moisture should be resolved first so the repair lasts."
+      ],
+      [
+        "Can ceiling work be combined with lighting?",
+        "Yes. Cove and spotlight layouts are planned with the ceiling so wiring and openings are right first time."
+      ]
+    ],
+    "parent": "/services/ceiling-work",
+    "issueTitle": "When you need ceiling repair",
+    "issues": [
+      "Water stains or sagging sections",
+      "Cracked joints and loose boards",
+      "Damage left after leak repairs or electrical work"
+    ],
+    "scope": [
+      "Inspection to find the cause",
+      "Replacing or re-fixing damaged boards",
+      "Jointing, patching and repainting as scoped"
+    ],
+    "related": [
+      "/services/gypsum-ceiling",
+      "/services/false-ceiling",
+      "/services/pop-design",
+      "/services/cove-ceiling"
+    ]
+  },
+  "gypsum-ceiling": {
+    "title": "Gypsum Ceiling Installation in Dubai",
+    "label": "Gypsum Ceiling Installation",
+    "intro": "Gypsum ceilings give a smooth, seamless look with space for lighting, AC outlets and services hidden above.",
+    "steps": [
+      "Share the room, ceiling height and the look you want",
+      "Layout and design are agreed, including lighting",
+      "Framing, boarding and detailing are installed",
+      "Jointing and finishing prepare the surface for paint"
+    ],
+    "benefits": [
+      "Design-led ceilings coordinated with lighting and AC",
+      "Gypsum, POP, grid and cove options",
+      "Repairs as well as new installations"
+    ],
+    "faq": [
+      [
+        "How is it different from a false ceiling?",
+        "A gypsum ceiling is one type of false ceiling. False ceilings can also use grid, wood or other materials."
+      ],
+      [
+        "Can ceiling work be combined with lighting?",
+        "Yes. Cove and spotlight layouts are planned with the ceiling so wiring and openings are right first time."
+      ]
+    ],
+    "parent": "/services/ceiling-work",
+    "issueTitle": "When you need gypsum ceiling installation",
+    "issues": [
+      "Exposed slabs and services",
+      "Rooms where a flat, clean finish is wanted",
+      "Integrating spotlights and AC grilles"
+    ],
+    "scope": [
+      "Suspended framework and board fixing",
+      "Openings for lights and grilles",
+      "Joint finishing ready for paint"
+    ],
+    "related": [
+      "/services/false-ceiling",
+      "/services/pop-design",
+      "/services/cove-ceiling",
+      "/services/ceiling-painting"
+    ]
+  },
+  "false-ceiling": {
+    "title": "False Ceiling Installation in Dubai",
+    "label": "False Ceiling Installation",
+    "intro": "A false ceiling is dropped below the structural slab to conceal ducts, wires and pipes and create space for lighting and acoustics.",
+    "steps": [
+      "Share the room, ceiling height and the look you want",
+      "Layout and design are agreed, including lighting",
+      "Framing, boarding and detailing are installed",
+      "Jointing and finishing prepare the surface for paint"
+    ],
+    "benefits": [
+      "Design-led ceilings coordinated with lighting and AC",
+      "Gypsum, POP, grid and cove options",
+      "Repairs as well as new installations"
+    ],
+    "faq": [
+      [
+        "How much ceiling height will I lose?",
+        "It depends on what is hidden above. The team confirms the drop before work begins."
+      ],
+      [
+        "Can ceiling work be combined with lighting?",
+        "Yes. Cove and spotlight layouts are planned with the ceiling so wiring and openings are right first time."
+      ]
+    ],
+    "parent": "/services/ceiling-work",
+    "issueTitle": "When you need false ceiling installation",
+    "issues": [
+      "Exposed pipes, cabling or ducts",
+      "High ceilings that need better proportion",
+      "Hiding AC ductwork"
+    ],
+    "scope": [
+      "Selection of ceiling type to suit the room",
+      "Suspension system and finishing",
+      "Coordination with lighting and AC"
+    ],
+    "related": [
+      "/services/pop-design",
+      "/services/cove-ceiling",
+      "/services/ceiling-painting",
+      "/services/partition-work"
+    ]
+  },
+  "pop-design": {
+    "title": "POP Ceiling Design in Dubai",
+    "label": "POP Ceiling Design",
+    "intro": "Plaster of Paris ceilings allow moulded details, curves and layered designs, suited to living rooms, majlis spaces and entrances.",
+    "steps": [
+      "Share the room, ceiling height and the look you want",
+      "Layout and design are agreed, including lighting",
+      "Framing, boarding and detailing are installed",
+      "Jointing and finishing prepare the surface for paint"
+    ],
+    "benefits": [
+      "Design-led ceilings coordinated with lighting and AC",
+      "Gypsum, POP, grid and cove options",
+      "Repairs as well as new installations"
+    ],
+    "faq": [
+      [
+        "Is POP different from gypsum board?",
+        "POP is applied and shaped as plaster, while gypsum board comes in prefabricated sheets. Each suits different designs."
+      ],
+      [
+        "Can ceiling work be combined with lighting?",
+        "Yes. Cove and spotlight layouts are planned with the ceiling so wiring and openings are right first time."
+      ]
+    ],
+    "parent": "/services/ceiling-work",
+    "issueTitle": "When you need pop ceiling design",
+    "issues": [
+      "Interiors that need decorative ceilings",
+      "Curves and layers not possible with flat board",
+      "Matching a classic design"
+    ],
+    "scope": [
+      "Design discussion and layout",
+      "Moulding and plaster application",
+      "Smooth finishing for painting"
+    ],
+    "related": [
+      "/services/cove-ceiling",
+      "/services/ceiling-painting",
+      "/services/partition-work",
+      "/services/custom-ceiling-design"
+    ]
+  },
+  "cove-ceiling": {
+    "title": "Cove Ceiling Installation in Dubai",
+    "label": "Cove Ceiling Installation",
+    "intro": "A cove ceiling hides LED strips in a recessed channel, so light washes across the ceiling instead of shining directly into the room.",
+    "steps": [
+      "Share the room, ceiling height and the look you want",
+      "Layout and design are agreed, including lighting",
+      "Framing, boarding and detailing are installed",
+      "Jointing and finishing prepare the surface for paint"
+    ],
+    "benefits": [
+      "Design-led ceilings coordinated with lighting and AC",
+      "Gypsum, POP, grid and cove options",
+      "Repairs as well as new installations"
+    ],
+    "faq": [
+      [
+        "Can I install LED strips later?",
+        "Yes. The channel is built with the lighting in mind, and lighting can be added at installation or afterwards."
+      ],
+      [
+        "Can ceiling work be combined with lighting?",
+        "Yes. Cove and spotlight layouts are planned with the ceiling so wiring and openings are right first time."
+      ]
+    ],
+    "parent": "/services/ceiling-work",
+    "issueTitle": "When you need cove ceiling installation",
+    "issues": [
+      "Rooms needing soft, indirect lighting",
+      "Bedrooms and living areas with plain ceilings",
+      "Adding ambience to dining rooms"
+    ],
+    "scope": [
+      "Building the recessed ceiling profile",
+      "Provision for LED strips and drivers",
+      "Finishing the edges neatly"
+    ],
+    "related": [
+      "/services/ceiling-painting",
+      "/services/partition-work",
+      "/services/custom-ceiling-design",
+      "/services/gypsum-board"
+    ]
+  },
+  "ceiling-painting": {
+    "title": "Ceiling Painting in Dubai",
+    "label": "Ceiling Painting",
+    "intro": "Ceiling painting needs careful prep and good technique to avoid streaks and roller marks, especially in rooms with strong daylight.",
+    "steps": [
+      "Share the room, ceiling height and the look you want",
+      "Layout and design are agreed, including lighting",
+      "Framing, boarding and detailing are installed",
+      "Jointing and finishing prepare the surface for paint"
+    ],
+    "benefits": [
+      "Design-led ceilings coordinated with lighting and AC",
+      "Gypsum, POP, grid and cove options",
+      "Repairs as well as new installations"
+    ],
+    "faq": [
+      [
+        "Can ceilings and walls be painted together?",
+        "Yes, and it is often more efficient. Ask for a combined scope."
+      ],
+      [
+        "Can ceiling work be combined with lighting?",
+        "Yes. Cove and spotlight layouts are planned with the ceiling so wiring and openings are right first time."
+      ]
+    ],
+    "parent": "/services/ceiling-work",
+    "issueTitle": "When you need ceiling painting",
+    "issues": [
+      "Stained or yellowing ceilings",
+      "Fresh gypsum needing its first coats",
+      "Repainted areas after repairs"
+    ],
+    "scope": [
+      "Stain blocking and filling",
+      "Primer and finishing coats",
+      "Floors and furniture protected"
+    ],
+    "related": [
+      "/services/partition-work",
+      "/services/custom-ceiling-design",
+      "/services/gypsum-board",
+      "/services/grid-ceiling"
+    ]
+  },
+  "partition-work": {
+    "title": "Room Partition Installation in Dubai",
+    "label": "Room Partition Installation",
+    "intro": "Room partitions create separate spaces within apartments, villas and workplaces. Materials and finishes are chosen for privacy, appearance and ease of change.",
+    "steps": [
+      "Share the room, ceiling height and the look you want",
+      "Layout and design are agreed, including lighting",
+      "Framing, boarding and detailing are installed",
+      "Jointing and finishing prepare the surface for paint"
+    ],
+    "benefits": [
+      "Design-led ceilings coordinated with lighting and AC",
+      "Gypsum, POP, grid and cove options",
+      "Repairs as well as new installations"
+    ],
+    "faq": [
+      [
+        "Does a partition need building approval?",
+        "Rules vary by community and building. Check with your property management and discuss with the team."
+      ],
+      [
+        "Can ceiling work be combined with lighting?",
+        "Yes. Cove and spotlight layouts are planned with the ceiling so wiring and openings are right first time."
+      ]
+    ],
+    "parent": "/services/ceiling-work",
+    "issueTitle": "When you need room partition installation",
+    "issues": [
+      "Creating extra bedrooms or offices",
+      "Separating dining and living areas",
+      "Dividing commercial space"
+    ],
+    "scope": [
+      "Layout marking and framing",
+      "Boarding, finishing and door provision",
+      "Electrical and AC coordination"
+    ],
+    "related": [
+      "/services/custom-ceiling-design",
+      "/services/gypsum-board",
+      "/services/grid-ceiling",
+      "/services/cove-lighting-design"
+    ]
+  },
+  "custom-ceiling-design": {
+    "title": "Custom Ceiling Design in Dubai",
+    "label": "Custom Ceiling Design",
+    "intro": "A custom ceiling is designed for a specific room, combining layers, curves, lighting and finishes into one coordinated feature.",
+    "steps": [
+      "Share the room, ceiling height and the look you want",
+      "Layout and design are agreed, including lighting",
+      "Framing, boarding and detailing are installed",
+      "Jointing and finishing prepare the surface for paint"
+    ],
+    "benefits": [
+      "Design-led ceilings coordinated with lighting and AC",
+      "Gypsum, POP, grid and cove options",
+      "Repairs as well as new installations"
+    ],
+    "faq": [
+      [
+        "Can you build from a reference image?",
+        "Share pictures and dimensions, and the team will advise what can be achieved."
+      ],
+      [
+        "Can ceiling work be combined with lighting?",
+        "Yes. Cove and spotlight layouts are planned with the ceiling so wiring and openings are right first time."
+      ]
+    ],
+    "parent": "/services/ceiling-work",
+    "issueTitle": "When you need custom ceiling design",
+    "issues": [
+      "Show spaces such as majlis or lobbies",
+      "Custom shapes and layered levels",
+      "Integrating lighting into the design"
+    ],
+    "scope": [
+      "Concept discussion and layout sketch",
+      "Fabrication and fixing",
+      "Lighting and finishing coordination"
+    ],
+    "related": [
+      "/services/gypsum-board",
+      "/services/grid-ceiling",
+      "/services/cove-lighting-design",
+      "/services/gypsum-partition"
+    ]
+  },
+  "lighting-work": {
+    "title": "Lighting Works in Dubai & the UAE",
+    "label": "Lighting Works",
+    "intro": "Indoor, outdoor and decorative lighting",
+    "steps": [
+      "Share the rooms and the mood you want",
+      "Fixtures, positions and controls are planned",
+      "Wiring and installation are carried out",
+      "Lighting is tested and adjusted"
+    ],
+    "benefits": [
+      "Design-aware installation",
+      "Indoor, outdoor and smart lighting capability",
+      "Safe wiring and driver compatibility checks"
+    ],
+    "faq": [
+      [
+        "Can you work with fixtures I have bought?",
+        "Usually yes. Share the fixture details so the team can confirm wiring and mounting needs."
+      ],
+      [
+        "Do you install smart lighting?",
+        "Yes. See our smart lighting installation service."
+      ]
+    ],
+    "overview": [
+      "Lighting transforms how a space looks and feels. Home Rescue installs LED, spotlights, chandeliers, cove, outdoor, decorative and smart lighting, and repairs existing fittings.",
+      "Dubai interiors often combine high ceilings, cove details and statement chandeliers, while villas use outdoor lighting for terraces and gardens. Home Rescue installs and repairs all of these across Dubai."
+    ],
+    "related": [
+      "/services/home-general-maintenance",
+      "/services/wooden-work",
+      "/services/tile-wooden"
+    ]
+  },
+  "led-light-installation": {
+    "title": "LED Light Installation in Dubai",
+    "label": "LED Light Installation",
+    "intro": "LED installation covers panels, downlights, strips and fittings in homes and workplaces, with attention to colour temperature and the right drivers.",
+    "steps": [
+      "Share the rooms and the mood you want",
+      "Fixtures, positions and controls are planned",
+      "Wiring and installation are carried out",
+      "Lighting is tested and adjusted"
+    ],
+    "benefits": [
+      "Design-aware installation",
+      "Indoor, outdoor and smart lighting capability",
+      "Safe wiring and driver compatibility checks"
+    ],
+    "faq": [
+      [
+        "What colour temperature should I choose?",
+        "Warm light is common for living areas and cooler light for work areas. The team can advise on your rooms."
+      ],
+      [
+        "Can you work with fixtures I have bought?",
+        "Usually yes. Share the fixture details so the team can confirm wiring and mounting needs."
+      ]
+    ],
+    "parent": "/services/lighting-work",
+    "issueTitle": "When you need led light installation",
+    "issues": [
+      "Replacing older fittings with LED",
+      "Rooms needing brighter, cleaner light",
+      "Unbalanced colour temperatures between rooms"
+    ],
+    "scope": [
+      "Fixture selection guidance",
+      "Wiring and mounting",
+      "Testing and dimming checks"
+    ],
+    "related": [
+      "/services/chandelier-installation",
+      "/services/spotlights",
+      "/services/cove-lighting",
+      "/services/outdoor-lighting"
+    ]
+  },
+  "chandelier-installation": {
+    "title": "Chandelier Installation in Dubai",
+    "label": "Chandelier Installation",
+    "intro": "Chandeliers are heavy and delicate, so installation needs secure ceiling fixings, careful assembly and safe electrical connections.",
+    "steps": [
+      "Share the rooms and the mood you want",
+      "Fixtures, positions and controls are planned",
+      "Wiring and installation are carried out",
+      "Lighting is tested and adjusted"
+    ],
+    "benefits": [
+      "Design-aware installation",
+      "Indoor, outdoor and smart lighting capability",
+      "Safe wiring and driver compatibility checks"
+    ],
+    "faq": [
+      [
+        "Can you install in a double-height area?",
+        "Yes, with suitable access equipment arranged for the job."
+      ],
+      [
+        "Can you work with fixtures I have bought?",
+        "Usually yes. Share the fixture details so the team can confirm wiring and mounting needs."
+      ]
+    ],
+    "parent": "/services/lighting-work",
+    "issueTitle": "When you need chandelier installation",
+    "issues": [
+      "Large or heavy fixtures",
+      "High ceilings and double-height spaces",
+      "Replacing an old chandelier"
+    ],
+    "scope": [
+      "Checking the ceiling fixing point",
+      "Assembly and hanging",
+      "Wiring and testing"
+    ],
+    "related": [
+      "/services/spotlights",
+      "/services/cove-lighting",
+      "/services/outdoor-lighting",
+      "/services/decorative-lighting"
+    ]
+  },
+  "spotlights": {
+    "title": "Spotlight Installation in Dubai",
+    "label": "Spotlight Installation",
+    "intro": "Spotlights provide focused and flexible light in ceilings. Positioning and spacing determine whether a room feels bright or patchy.",
+    "steps": [
+      "Share the rooms and the mood you want",
+      "Fixtures, positions and controls are planned",
+      "Wiring and installation are carried out",
+      "Lighting is tested and adjusted"
+    ],
+    "benefits": [
+      "Design-aware installation",
+      "Indoor, outdoor and smart lighting capability",
+      "Safe wiring and driver compatibility checks"
+    ],
+    "faq": [
+      [
+        "How many spotlights does a room need?",
+        "It depends on size, ceiling height and purpose. The team can suggest a layout."
+      ],
+      [
+        "Can you work with fixtures I have bought?",
+        "Usually yes. Share the fixture details so the team can confirm wiring and mounting needs."
+      ]
+    ],
+    "parent": "/services/lighting-work",
+    "issueTitle": "When you need spotlight installation",
+    "issues": [
+      "Dark corners and shadows",
+      "New gypsum ceilings",
+      "Highlighting artwork or features"
+    ],
+    "scope": [
+      "Layout planning and cutting",
+      "Wiring and fitting",
+      "Aiming and testing"
+    ],
+    "related": [
+      "/services/cove-lighting",
+      "/services/outdoor-lighting",
+      "/services/decorative-lighting",
+      "/services/smart-lighting"
+    ]
+  },
+  "cove-lighting": {
+    "title": "LED Cove Lighting Installation in Dubai",
+    "label": "LED Cove Lighting Installation",
+    "intro": "This service installs LED strips and drivers inside cove channels for smooth, glare-free indirect light.",
+    "steps": [
+      "Share the rooms and the mood you want",
+      "Fixtures, positions and controls are planned",
+      "Wiring and installation are carried out",
+      "Lighting is tested and adjusted"
+    ],
+    "benefits": [
+      "Design-aware installation",
+      "Indoor, outdoor and smart lighting capability",
+      "Safe wiring and driver compatibility checks"
+    ],
+    "faq": [
+      [
+        "Can cove lights be dimmed?",
+        "Yes, with a compatible driver and dimmer."
+      ],
+      [
+        "Can you work with fixtures I have bought?",
+        "Usually yes. Share the fixture details so the team can confirm wiring and mounting needs."
+      ]
+    ],
+    "parent": "/services/lighting-work",
+    "issueTitle": "When you need led cove lighting installation",
+    "issues": [
+      "Dotted or uneven light lines",
+      "Needing dimmable or colour-changing light",
+      "Replacing failed strips"
+    ],
+    "scope": [
+      "Strip and driver selection",
+      "Neat installation inside the channel",
+      "Testing for even light"
+    ],
+    "related": [
+      "/services/outdoor-lighting",
+      "/services/decorative-lighting",
+      "/services/smart-lighting",
+      "/services/light-repair"
+    ]
+  },
+  "outdoor-lighting": {
+    "title": "Outdoor Lighting Installation in Dubai",
+    "label": "Outdoor Lighting Installation",
+    "intro": "Outdoor lighting for gardens, facades, entrances and boundary walls must handle heat, dust and moisture, so weather-rated fittings and sealed connections matter.",
+    "steps": [
+      "Share the rooms and the mood you want",
+      "Fixtures, positions and controls are planned",
+      "Wiring and installation are carried out",
+      "Lighting is tested and adjusted"
+    ],
+    "benefits": [
+      "Design-aware installation",
+      "Indoor, outdoor and smart lighting capability",
+      "Safe wiring and driver compatibility checks"
+    ],
+    "faq": [
+      [
+        "What makes a fitting suitable for outdoors?",
+        "Its protection rating against dust and water. The team chooses suitable fittings for your location."
+      ],
+      [
+        "Can you work with fixtures I have bought?",
+        "Usually yes. Share the fixture details so the team can confirm wiring and mounting needs."
+      ]
+    ],
+    "parent": "/services/lighting-work",
+    "issueTitle": "When you need outdoor lighting installation",
+    "issues": [
+      "Dark paths and entrances",
+      "Highlighting gardens and facades",
+      "Security lighting"
+    ],
+    "scope": [
+      "Weather-rated fittings and cabling",
+      "Sealed connections and supports",
+      "Timer or sensor controls as required"
+    ],
+    "related": [
+      "/services/decorative-lighting",
+      "/services/smart-lighting",
+      "/services/light-repair",
+      "/services/led-light-installation"
+    ]
+  },
+  "decorative-lighting": {
+    "title": "Decorative Lighting Installation in Dubai",
+    "label": "Decorative Lighting Installation",
+    "intro": "Decorative lighting such as pendants, wall lights and feature lamps adds character. Positioning and wiring need to look intentional.",
+    "steps": [
+      "Share the rooms and the mood you want",
+      "Fixtures, positions and controls are planned",
+      "Wiring and installation are carried out",
+      "Lighting is tested and adjusted"
+    ],
+    "benefits": [
+      "Design-aware installation",
+      "Indoor, outdoor and smart lighting capability",
+      "Safe wiring and driver compatibility checks"
+    ],
+    "faq": [
+      [
+        "Can you wire a fixture where there is no outlet?",
+        "A new lighting point can often be added. The technician will check the route first."
+      ],
+      [
+        "Can you work with fixtures I have bought?",
+        "Usually yes. Share the fixture details so the team can confirm wiring and mounting needs."
+      ]
+    ],
+    "parent": "/services/lighting-work",
+    "issueTitle": "When you need decorative lighting installation",
+    "issues": [
+      "Dining and entrance feature lights",
+      "Wall washers and sconces",
+      "Plain rooms that need ambience"
+    ],
+    "scope": [
+      "Height and position planning",
+      "Mounting and wiring",
+      "Alignment and testing"
+    ],
+    "related": [
+      "/services/smart-lighting",
+      "/services/light-repair",
+      "/services/led-light-installation",
+      "/services/chandelier-installation"
+    ]
+  },
+  "smart-lighting": {
+    "title": "Smart Lighting Installation in Dubai",
+    "label": "Smart Lighting Installation",
+    "intro": "Smart lighting lets you control scenes, schedules and dimming from a phone, wall panel or voice assistant.",
+    "steps": [
+      "Share the rooms and the mood you want",
+      "Fixtures, positions and controls are planned",
+      "Wiring and installation are carried out",
+      "Lighting is tested and adjusted"
+    ],
+    "benefits": [
+      "Design-aware installation",
+      "Indoor, outdoor and smart lighting capability",
+      "Safe wiring and driver compatibility checks"
+    ],
+    "faq": [
+      [
+        "Do I need Wi-Fi?",
+        "Many systems use Wi-Fi or a hub. The team will explain what your chosen system needs."
+      ],
+      [
+        "Can you work with fixtures I have bought?",
+        "Usually yes. Share the fixture details so the team can confirm wiring and mounting needs."
+      ]
+    ],
+    "parent": "/services/lighting-work",
+    "issueTitle": "When you need smart lighting installation",
+    "issues": [
+      "Wanting scenes and scheduling",
+      "Controlling lights from one place",
+      "Retrofitting smart switches"
+    ],
+    "scope": [
+      "Compatible switch and bulb selection",
+      "Installation and pairing",
+      "Scene set-up and walkthrough"
+    ],
+    "related": [
+      "/services/light-repair",
+      "/services/led-light-installation",
+      "/services/chandelier-installation",
+      "/services/spotlights"
+    ]
+  },
+  "light-repair": {
+    "title": "Light Repair in Dubai",
+    "label": "Light Repair",
+    "intro": "Light repair deals with fixtures that flicker, buzz or fail, whether the issue is the lamp, driver, switch or wiring.",
+    "steps": [
+      "Share the rooms and the mood you want",
+      "Fixtures, positions and controls are planned",
+      "Wiring and installation are carried out",
+      "Lighting is tested and adjusted"
+    ],
+    "benefits": [
+      "Design-aware installation",
+      "Indoor, outdoor and smart lighting capability",
+      "Safe wiring and driver compatibility checks"
+    ],
+    "faq": [
+      [
+        "Why do my LEDs flicker?",
+        "Common causes include dimmer incompatibility, failing drivers or loose connections."
+      ],
+      [
+        "Can you work with fixtures I have bought?",
+        "Usually yes. Share the fixture details so the team can confirm wiring and mounting needs."
+      ]
+    ],
+    "parent": "/services/lighting-work",
+    "issueTitle": "When you need light repair",
+    "issues": [
+      "Flickering or buzzing lights",
+      "Fixtures that stopped working",
+      "Switches that do not respond"
+    ],
+    "scope": [
+      "Diagnosis of lamp, driver or wiring",
+      "Repair or replacement of parts",
+      "Safe testing"
+    ],
+    "related": [
+      "/services/led-light-installation",
+      "/services/chandelier-installation",
+      "/services/spotlights",
+      "/services/cove-lighting"
+    ]
+  },
+  "home-general-maintenance": {
+    "title": "Home General Maintenance in Dubai & the UAE",
+    "label": "Home General Maintenance",
+    "intro": "Routine maintenance and general repairs",
+    "steps": [
+      "Tell us about the items needing attention",
+      "A technician reviews the property or the list",
+      "Repairs are completed across trades where possible",
+      "Remaining items are noted for follow-up"
+    ],
+    "benefits": [
+      "One team for many small trades",
+      "Options for landlords and managers",
+      "Early attention to small issues"
+    ],
+    "faq": [
+      [
+        "Can you look after rental properties?",
+        "Yes. Preventive maintenance and property upkeep suit landlords and managers. Contact the team to discuss your portfolio."
+      ],
+      [
+        "What if the job needs a specialist trade?",
+        "Home Rescue has dedicated teams for AC, plumbing, electrical, painting and more, so larger items can be passed on within the same company."
+      ]
+    ],
+    "overview": [
+      "General maintenance keeps properties in good order: preventive visits, door and window repair, minor plumbing and electrical fixes, wall repair, sealant work and fixture replacement.",
+      "Dubai landlords, tenants and property managers deal with frequent turnovers and heavy use of AC, plumbing and fittings. Home Rescue provides general and preventive maintenance across Dubai."
+    ],
+    "related": [
+      "/services/wooden-work",
+      "/services/tile-wooden",
+      "/services/renovation-remodeling"
+    ]
+  },
+  "preventive-maintenance": {
+    "title": "Preventive Maintenance Services in Dubai",
+    "label": "Preventive Maintenance Services",
+    "intro": "Preventive maintenance inspects key systems on a schedule to catch small issues early. It suits landlords, property managers and homeowners.",
+    "steps": [
+      "Tell us about the items needing attention",
+      "A technician reviews the property or the list",
+      "Repairs are completed across trades where possible",
+      "Remaining items are noted for follow-up"
+    ],
+    "benefits": [
+      "One team for many small trades",
+      "Options for landlords and managers",
+      "Early attention to small issues"
+    ],
+    "faq": [
+      [
+        "Can I schedule regular visits?",
+        "Contact the team to discuss visit frequency and scope for your property."
+      ],
+      [
+        "Can you look after rental properties?",
+        "Yes. Preventive maintenance and property upkeep suit landlords and managers. Contact the team to discuss your portfolio."
+      ]
+    ],
+    "parent": "/services/home-general-maintenance",
+    "issueTitle": "When you need preventive maintenance services",
+    "issues": [
+      "Several properties to look after",
+      "Repeated small failures",
+      "Wanting predictable upkeep"
+    ],
+    "scope": [
+      "Scheduled inspection visits",
+      "Minor adjustments and fixes during visits",
+      "Report of items needing further work"
+    ],
+    "related": [
+      "/services/door-window-repair",
+      "/services/minor-plumbing",
+      "/services/minor-electrical",
+      "/services/wall-repair"
+    ]
+  },
+  "door-window-repair": {
+    "title": "Door & Window Repair in Dubai",
+    "label": "Door & Window Repair",
+    "intro": "Door and window repair restores smooth movement, proper sealing and secure closing, from hinges and rollers to handles and seals.",
+    "steps": [
+      "Tell us about the items needing attention",
+      "A technician reviews the property or the list",
+      "Repairs are completed across trades where possible",
+      "Remaining items are noted for follow-up"
+    ],
+    "benefits": [
+      "One team for many small trades",
+      "Options for landlords and managers",
+      "Early attention to small issues"
+    ],
+    "faq": [
+      [
+        "Can sliding doors be repaired?",
+        "Often yes, by replacing rollers or adjusting tracks."
+      ],
+      [
+        "Can you look after rental properties?",
+        "Yes. Preventive maintenance and property upkeep suit landlords and managers. Contact the team to discuss your portfolio."
+      ]
+    ],
+    "parent": "/services/home-general-maintenance",
+    "issueTitle": "When you need door & window repair",
+    "issues": [
+      "Doors that drag or will not latch",
+      "Windows that rattle or leak air",
+      "Broken handles or rollers"
+    ],
+    "scope": [
+      "Hinge, roller and handle repair",
+      "Alignment adjustment",
+      "Seal or gasket replacement"
+    ],
+    "related": [
+      "/services/minor-plumbing",
+      "/services/minor-electrical",
+      "/services/wall-repair",
+      "/services/silicone-sealant"
+    ]
+  },
+  "minor-plumbing": {
+    "title": "Minor Plumbing Repairs in Dubai",
+    "label": "Minor Plumbing Repairs",
+    "intro": "Small plumbing jobs such as dripping taps, loose fittings and running cisterns can waste water and cause damage if ignored.",
+    "steps": [
+      "Tell us about the items needing attention",
+      "A technician reviews the property or the list",
+      "Repairs are completed across trades where possible",
+      "Remaining items are noted for follow-up"
+    ],
+    "benefits": [
+      "One team for many small trades",
+      "Options for landlords and managers",
+      "Early attention to small issues"
+    ],
+    "faq": [
+      [
+        "Is there a minimum job size?",
+        "Discuss the work with the team. Small repairs are part of this service."
+      ],
+      [
+        "Can you look after rental properties?",
+        "Yes. Preventive maintenance and property upkeep suit landlords and managers. Contact the team to discuss your portfolio."
+      ]
+    ],
+    "parent": "/services/home-general-maintenance",
+    "issueTitle": "When you need minor plumbing repairs",
+    "issues": [
+      "Dripping taps",
+      "Running toilet cisterns",
+      "Loose or leaking hose connections"
+    ],
+    "scope": [
+      "Tap and washer replacement",
+      "Cistern mechanism repair",
+      "Hose and connector replacement"
+    ],
+    "related": [
+      "/services/minor-electrical",
+      "/services/wall-repair",
+      "/services/silicone-sealant",
+      "/services/fixture-replacement"
+    ]
+  },
+  "minor-electrical": {
+    "title": "Minor Electrical Repairs in Dubai",
+    "label": "Minor Electrical Repairs",
+    "intro": "Minor electrical repairs include replacing sockets, switches and fittings and fixing small faults, carried out safely.",
+    "steps": [
+      "Tell us about the items needing attention",
+      "A technician reviews the property or the list",
+      "Repairs are completed across trades where possible",
+      "Remaining items are noted for follow-up"
+    ],
+    "benefits": [
+      "One team for many small trades",
+      "Options for landlords and managers",
+      "Early attention to small issues"
+    ],
+    "faq": [
+      [
+        "Can you fix an outlet that sparks?",
+        "Stop using it and contact the team so it can be inspected promptly."
+      ],
+      [
+        "Can you look after rental properties?",
+        "Yes. Preventive maintenance and property upkeep suit landlords and managers. Contact the team to discuss your portfolio."
+      ]
+    ],
+    "parent": "/services/home-general-maintenance",
+    "issueTitle": "When you need minor electrical repairs",
+    "issues": [
+      "Cracked sockets and switches",
+      "Light fittings to replace",
+      "Occasional power loss on one outlet"
+    ],
+    "scope": [
+      "Socket and switch replacement",
+      "Fitting replacement",
+      "Basic fault checks"
+    ],
+    "related": [
+      "/services/wall-repair",
+      "/services/silicone-sealant",
+      "/services/fixture-replacement",
+      "/services/property-upkeep"
+    ]
+  },
+  "wall-repair": {
+    "title": "Wall Repair in Dubai",
+    "label": "Wall Repair",
+    "intro": "Wall repair removes dents, cracks and holes and restores a smooth surface ready for repainting.",
+    "steps": [
+      "Tell us about the items needing attention",
+      "A technician reviews the property or the list",
+      "Repairs are completed across trades where possible",
+      "Remaining items are noted for follow-up"
+    ],
+    "benefits": [
+      "One team for many small trades",
+      "Options for landlords and managers",
+      "Early attention to small issues"
+    ],
+    "faq": [
+      [
+        "Will the repair be visible after painting?",
+        "A well-prepared repair should blend in, especially when the whole wall is repainted."
+      ],
+      [
+        "Can you look after rental properties?",
+        "Yes. Preventive maintenance and property upkeep suit landlords and managers. Contact the team to discuss your portfolio."
+      ]
+    ],
+    "parent": "/services/home-general-maintenance",
+    "issueTitle": "When you need wall repair",
+    "issues": [
+      "Holes from removed shelves or TVs",
+      "Cracks and flaking plaster",
+      "Damage from moving furniture"
+    ],
+    "scope": [
+      "Filling and plastering",
+      "Sanding and priming",
+      "Paint touch-up or repainting as scoped"
+    ],
+    "related": [
+      "/services/silicone-sealant",
+      "/services/fixture-replacement",
+      "/services/property-upkeep",
+      "/services/preventive-maintenance"
+    ]
+  },
+  "silicone-sealant": {
+    "title": "Silicone Sealant Replacement in Dubai",
+    "label": "Silicone Sealant Replacement",
+    "intro": "Old sealant around showers, basins, kitchen worktops and windows cracks and traps mould. Replacing it keeps water out and the finish tidy.",
+    "steps": [
+      "Tell us about the items needing attention",
+      "A technician reviews the property or the list",
+      "Repairs are completed across trades where possible",
+      "Remaining items are noted for follow-up"
+    ],
+    "benefits": [
+      "One team for many small trades",
+      "Options for landlords and managers",
+      "Early attention to small issues"
+    ],
+    "faq": [
+      [
+        "How long before I can use the shower?",
+        "Sealant needs curing time. The technician will tell you what the product requires."
+      ],
+      [
+        "Can you look after rental properties?",
+        "Yes. Preventive maintenance and property upkeep suit landlords and managers. Contact the team to discuss your portfolio."
+      ]
+    ],
+    "parent": "/services/home-general-maintenance",
+    "issueTitle": "When you need silicone sealant replacement",
+    "issues": [
+      "Black mould lines",
+      "Peeling or cracked sealant",
+      "Water seeping behind fittings"
+    ],
+    "scope": [
+      "Removal of old sealant",
+      "Cleaning and drying of the joint",
+      "Fresh sealant in a neat bead"
+    ],
+    "related": [
+      "/services/fixture-replacement",
+      "/services/property-upkeep",
+      "/services/preventive-maintenance",
+      "/services/door-window-repair"
+    ]
+  },
+  "fixture-replacement": {
+    "title": "Fixture Replacement in Dubai",
+    "label": "Fixture Replacement",
+    "intro": "Fixture replacement swaps worn taps, handles, lights, shower heads and other fittings with new ones, restoring function and appearance.",
+    "steps": [
+      "Tell us about the items needing attention",
+      "A technician reviews the property or the list",
+      "Repairs are completed across trades where possible",
+      "Remaining items are noted for follow-up"
+    ],
+    "benefits": [
+      "One team for many small trades",
+      "Options for landlords and managers",
+      "Early attention to small issues"
+    ],
+    "faq": [
+      [
+        "Can you supply fixtures?",
+        "Discuss supply options with the team when you describe the job."
+      ],
+      [
+        "Can you look after rental properties?",
+        "Yes. Preventive maintenance and property upkeep suit landlords and managers. Contact the team to discuss your portfolio."
+      ]
+    ],
+    "parent": "/services/home-general-maintenance",
+    "issueTitle": "When you need fixture replacement",
+    "issues": [
+      "Outdated or damaged fittings",
+      "Upgrading before a tenancy or sale",
+      "Matching a new look"
+    ],
+    "scope": [
+      "Removal of the old fixture",
+      "Fitting and connection of the new one",
+      "Tidy finish and testing"
+    ],
+    "related": [
+      "/services/property-upkeep",
+      "/services/preventive-maintenance",
+      "/services/door-window-repair",
+      "/services/minor-plumbing"
+    ]
+  },
+  "property-upkeep": {
+    "title": "Property Upkeep in Dubai",
+    "label": "Property Upkeep",
+    "intro": "Property upkeep brings together the small tasks that keep a home or building in good condition: checks, minor repairs and coordination of trades.",
+    "steps": [
+      "Tell us about the items needing attention",
+      "A technician reviews the property or the list",
+      "Repairs are completed across trades where possible",
+      "Remaining items are noted for follow-up"
+    ],
+    "benefits": [
+      "One team for many small trades",
+      "Options for landlords and managers",
+      "Early attention to small issues"
+    ],
+    "faq": [
+      [
+        "Can one visit cover several trades?",
+        "Many tasks can be combined into one visit, depending on the work."
+      ],
+      [
+        "Can you look after rental properties?",
+        "Yes. Preventive maintenance and property upkeep suit landlords and managers. Contact the team to discuss your portfolio."
+      ]
+    ],
+    "parent": "/services/home-general-maintenance",
+    "issueTitle": "When you need property upkeep",
+    "issues": [
+      "Landlords managing several units",
+      "Villas with a long list of small jobs",
+      "Properties being prepared for handover"
+    ],
+    "scope": [
+      "Walkthrough and task list",
+      "Completion of listed repairs",
+      "Follow-up on larger items"
+    ],
+    "related": [
+      "/services/preventive-maintenance",
+      "/services/door-window-repair",
+      "/services/minor-plumbing",
+      "/services/minor-electrical"
+    ]
+  },
+  "renovation-remodeling": {
+    "title": "Renovation & Remodeling in Dubai & the UAE",
+    "label": "Renovation & Remodeling",
+    "intro": "Washrooms, kitchens and full villa renovation",
+    "steps": [
+      "Walk through the property and define your goals",
+      "Scope and sequence of trades are agreed",
+      "Work proceeds in coordinated phases",
+      "Final snag check before handover"
+    ],
+    "benefits": [
+      "Coordinated trades under one company",
+      "Phased options to suit occupied homes",
+      "Wide in-house service range"
+    ],
+    "faq": [
+      [
+        "Do you manage all trades?",
+        "Home Rescue offers plumbing, electrical, painting, ceilings, joinery and tiling and coordinates them in a renovation."
+      ],
+      [
+        "Can I stay in the property during renovation?",
+        "It depends on scope. Phasing can help; discuss your situation with the team."
+      ]
+    ],
+    "overview": [
+      "Renovation brings several trades together. Home Rescue manages washroom remodeling, kitchen redesign and villa renovation projects with coordinated plumbing, electrical, carpentry, tiling and painting.",
+      "Many Dubai villas and apartments are being refreshed for new owners or tenants. Home Rescue coordinates kitchens, washrooms and complete villa renovations across Dubai."
+    ],
+    "related": [
+      "/services/paint-work",
+      "/services/ac-maintenance",
+      "/services/plumbing-services"
+    ]
+  },
+  "washroom-remodeling": {
+    "title": "Washroom Remodeling in Dubai",
+    "label": "Washroom Remodeling",
+    "intro": "Washroom remodeling updates layout, tiling, plumbing, lighting and fittings in one coordinated project.",
+    "steps": [
+      "Walk through the property and define your goals",
+      "Scope and sequence of trades are agreed",
+      "Work proceeds in coordinated phases",
+      "Final snag check before handover"
+    ],
+    "benefits": [
+      "Coordinated trades under one company",
+      "Phased options to suit occupied homes",
+      "Wide in-house service range"
+    ],
+    "faq": [
+      [
+        "How is the work organised?",
+        "Trades are coordinated by the team so the sequence from strip-out to finishing makes sense."
+      ],
+      [
+        "Do you manage all trades?",
+        "Home Rescue offers plumbing, electrical, painting, ceilings, joinery and tiling and coordinates them in a renovation."
+      ]
+    ],
+    "parent": "/services/renovation-remodeling",
+    "issueTitle": "When you need washroom remodeling",
+    "issues": [
+      "Dated or damaged washrooms",
+      "Leaks and damp in wet areas",
+      "Wanting a different layout"
+    ],
+    "scope": [
+      "Scope and layout planning",
+      "Plumbing, tiling, electrical and finishing",
+      "Fixture installation and final snag check"
+    ],
+    "related": [
+      "/services/kitchen-redesign",
+      "/services/villa-renovation"
+    ]
+  },
+  "kitchen-redesign": {
+    "title": "Kitchen Redesign in Dubai",
+    "label": "Kitchen Redesign",
+    "intro": "Kitchen redesign rethinks layout, storage, surfaces and services so the kitchen works better and looks current.",
+    "steps": [
+      "Walk through the property and define your goals",
+      "Scope and sequence of trades are agreed",
+      "Work proceeds in coordinated phases",
+      "Final snag check before handover"
+    ],
+    "benefits": [
+      "Coordinated trades under one company",
+      "Phased options to suit occupied homes",
+      "Wide in-house service range"
+    ],
+    "faq": [
+      [
+        "Can the kitchen be redesigned without moving plumbing?",
+        "Often yes. The team can plan around existing service positions."
+      ],
+      [
+        "Do you manage all trades?",
+        "Home Rescue offers plumbing, electrical, painting, ceilings, joinery and tiling and coordinates them in a renovation."
+      ]
+    ],
+    "parent": "/services/renovation-remodeling",
+    "issueTitle": "When you need kitchen redesign",
+    "issues": [
+      "Cramped or inefficient layouts",
+      "Worn cabinets and worktops",
+      "Needing space for modern appliances"
+    ],
+    "scope": [
+      "Layout and finishes planning",
+      "Carpentry, plumbing, electrical and surfaces",
+      "Installation and finishing"
+    ],
+    "related": [
+      "/services/villa-renovation",
+      "/services/washroom-remodeling"
+    ]
+  },
+  "villa-renovation": {
+    "title": "Villa Renovation in Dubai",
+    "label": "Villa Renovation",
+    "intro": "Villa renovation combines painting, ceilings, flooring, joinery, plumbing and electrical work into one managed programme.",
+    "steps": [
+      "Walk through the property and define your goals",
+      "Scope and sequence of trades are agreed",
+      "Work proceeds in coordinated phases",
+      "Final snag check before handover"
+    ],
+    "benefits": [
+      "Coordinated trades under one company",
+      "Phased options to suit occupied homes",
+      "Wide in-house service range"
+    ],
+    "faq": [
+      [
+        "Can the work be done in phases?",
+        "Yes. Many owners phase work by area. Discuss priorities with the team."
+      ],
+      [
+        "Do you manage all trades?",
+        "Home Rescue offers plumbing, electrical, painting, ceilings, joinery and tiling and coordinates them in a renovation."
+      ]
+    ],
+    "parent": "/services/renovation-remodeling",
+    "issueTitle": "When you need villa renovation",
+    "issues": [
+      "Ageing villas needing a full refresh",
+      "Pre-move-in upgrades",
+      "Updating layout and finishes"
+    ],
+    "scope": [
+      "Walk-through and scope definition",
+      "Phased programme across trades",
+      "Quality checks before handover"
+    ],
+    "related": [
+      "/services/washroom-remodeling",
+      "/services/kitchen-redesign"
+    ]
+  },
+  "wooden-work": {
+    "title": "Wooden Work in Dubai & the UAE",
+    "label": "Wooden Work",
+    "intro": "Custom carpentry and joinery",
+    "steps": [
+      "Discuss the piece, the room and your preferences",
+      "Measurements and design are agreed",
+      "Pieces are fabricated and finished",
+      "Installation, adjustment and final checks"
+    ],
+    "benefits": [
+      "Made to fit your room",
+      "Coordination with other fit-out trades",
+      "Wide range from kitchens to outdoor furniture"
+    ],
+    "faq": [
+      [
+        "Is everything made to measure?",
+        "Wooden work is planned to the dimensions of your space. Discuss options with the team."
+      ],
+      [
+        "Can joinery be coordinated with other works?",
+        "Yes. Electrical, plumbing and ceiling works can be coordinated with carpentry."
+      ]
+    ],
+    "overview": [
+      "Custom carpentry and joinery for homes and commercial interiors: kitchens, wardrobes, walk-in closets, dressing rooms, furniture, entertainment units and outdoor pieces.",
+      "Villas and apartments in Dubai often need storage and joinery tailored to non-standard rooms. Home Rescue designs and builds wooden work for homes and commercial interiors across Dubai."
+    ],
+    "related": [
+      "/services/tile-wooden",
+      "/services/renovation-remodeling",
+      "/services/paint-work"
+    ]
+  },
+  "kitchen-carpentry": {
+    "title": "Kitchen Carpentry in Dubai",
+    "label": "Kitchen Carpentry",
+    "intro": "Kitchen carpentry covers cabinets, panels, shelving and worktop supports built or adapted to your space, with attention to moisture and daily use.",
+    "steps": [
+      "Discuss the piece, the room and your preferences",
+      "Measurements and design are agreed",
+      "Pieces are fabricated and finished",
+      "Installation, adjustment and final checks"
+    ],
+    "benefits": [
+      "Made to fit your room",
+      "Coordination with other fit-out trades",
+      "Wide range from kitchens to outdoor furniture"
+    ],
+    "faq": [
+      [
+        "Can existing cabinets be modified?",
+        "Often yes, depending on condition and material. The team will inspect them first."
+      ],
+      [
+        "Is everything made to measure?",
+        "Wooden work is planned to the dimensions of your space. Discuss options with the team."
+      ]
+    ],
+    "parent": "/services/wooden-work",
+    "issueTitle": "When you need kitchen carpentry",
+    "issues": [
+      "Kitchens with awkward corners or gaps",
+      "Damaged or swollen cabinet doors",
+      "Adding storage to an existing layout"
+    ],
+    "scope": [
+      "Measuring and cabinet planning",
+      "Fabrication and fitting of carpentry elements",
+      "Hardware fitting and alignment"
+    ],
+    "related": [
+      "/wooden-work/bespoke-kitchen",
+      "/wooden-work/wardrobes-cupboards",
+      "/wooden-work/walk-in-closets",
+      "/wooden-work/dressing-rooms"
+    ]
+  },
+  "bespoke-kitchen": {
+    "title": "Bespoke Kitchen in Dubai",
+    "label": "Bespoke Kitchen",
+    "intro": "A bespoke kitchen is designed around the way you cook and the room you have, from layout and materials to handles and storage details.",
+    "steps": [
+      "Discuss the piece, the room and your preferences",
+      "Measurements and design are agreed",
+      "Pieces are fabricated and finished",
+      "Installation, adjustment and final checks"
+    ],
+    "benefits": [
+      "Made to fit your room",
+      "Coordination with other fit-out trades",
+      "Wide range from kitchens to outdoor furniture"
+    ],
+    "faq": [
+      [
+        "Can I choose my own finishes?",
+        "Yes. Finish options are discussed during the design stage."
+      ],
+      [
+        "Is everything made to measure?",
+        "Wooden work is planned to the dimensions of your space. Discuss options with the team."
+      ]
+    ],
+    "parent": "/services/wooden-work",
+    "issueTitle": "When you need bespoke kitchen",
+    "issues": [
+      "Standard kitchens that do not fit the space",
+      "Wanting a specific style or finish",
+      "Full kitchen refurbishment"
+    ],
+    "scope": [
+      "Design discussion and measured layout",
+      "Custom fabrication and installation",
+      "Coordination with plumbing, electrical and appliances"
+    ],
+    "related": [
+      "/wooden-work/wardrobes-cupboards",
+      "/wooden-work/walk-in-closets",
+      "/wooden-work/dressing-rooms",
+      "/wooden-work/custom-furniture"
+    ]
+  },
+  "wardrobes-cupboards": {
+    "title": "Wardrobes & Cupboards in Dubai",
+    "label": "Wardrobes & Cupboards",
+    "intro": "Built-in wardrobes and cupboards make full use of wall and ceiling height, with internal layouts designed for how you store clothes and belongings.",
+    "steps": [
+      "Discuss the piece, the room and your preferences",
+      "Measurements and design are agreed",
+      "Pieces are fabricated and finished",
+      "Installation, adjustment and final checks"
+    ],
+    "benefits": [
+      "Made to fit your room",
+      "Coordination with other fit-out trades",
+      "Wide range from kitchens to outdoor furniture"
+    ],
+    "faq": [
+      [
+        "Can wardrobes go floor to ceiling?",
+        "Yes, built-in designs commonly run the full height of the room."
+      ],
+      [
+        "Is everything made to measure?",
+        "Wooden work is planned to the dimensions of your space. Discuss options with the team."
+      ]
+    ],
+    "parent": "/services/wooden-work",
+    "issueTitle": "When you need wardrobes & cupboards",
+    "issues": [
+      "Bedrooms with little storage",
+      "Awkward alcoves and sloping walls",
+      "Replacing ageing wardrobes"
+    ],
+    "scope": [
+      "Internal layout planning",
+      "Fabrication and installation",
+      "Doors, hinges and handles fitted and adjusted"
+    ],
+    "related": [
+      "/wooden-work/walk-in-closets",
+      "/wooden-work/dressing-rooms",
+      "/wooden-work/custom-furniture",
+      "/wooden-work/bedroom-furniture"
+    ]
+  },
+  "walk-in-closets": {
+    "title": "Walk-in Closets in Dubai",
+    "label": "Walk-in Closets",
+    "intro": "Walk-in closets turn a spare room or dressing area into organised storage with hanging space, shelves, drawers and accessories.",
+    "steps": [
+      "Discuss the piece, the room and your preferences",
+      "Measurements and design are agreed",
+      "Pieces are fabricated and finished",
+      "Installation, adjustment and final checks"
+    ],
+    "benefits": [
+      "Made to fit your room",
+      "Coordination with other fit-out trades",
+      "Wide range from kitchens to outdoor furniture"
+    ],
+    "faq": [
+      [
+        "How much space is needed?",
+        "Even compact rooms can work. The team will propose a layout once the room is measured."
+      ],
+      [
+        "Is everything made to measure?",
+        "Wooden work is planned to the dimensions of your space. Discuss options with the team."
+      ]
+    ],
+    "parent": "/services/wooden-work",
+    "issueTitle": "When you need walk-in closets",
+    "issues": [
+      "Large wardrobe collections",
+      "Converting a small room",
+      "Wanting an organised dressing space"
+    ],
+    "scope": [
+      "Space planning and storage layout",
+      "Custom units and lighting provision",
+      "Installation and finishing"
+    ],
+    "related": [
+      "/wooden-work/dressing-rooms",
+      "/wooden-work/custom-furniture",
+      "/wooden-work/bedroom-furniture",
+      "/wooden-work/tv-entertainment-units"
+    ]
+  },
+  "dressing-rooms": {
+    "title": "Dressing Rooms in Dubai",
+    "label": "Dressing Rooms",
+    "intro": "Dressing rooms combine storage, mirrors, seating and lighting into a comfortable space for getting ready.",
+    "steps": [
+      "Discuss the piece, the room and your preferences",
+      "Measurements and design are agreed",
+      "Pieces are fabricated and finished",
+      "Installation, adjustment and final checks"
+    ],
+    "benefits": [
+      "Made to fit your room",
+      "Coordination with other fit-out trades",
+      "Wide range from kitchens to outdoor furniture"
+    ],
+    "faq": [
+      [
+        "Can the dressing room include a vanity?",
+        "Yes, vanity units and mirrors are commonly included."
+      ],
+      [
+        "Is everything made to measure?",
+        "Wooden work is planned to the dimensions of your space. Discuss options with the team."
+      ]
+    ],
+    "parent": "/services/wooden-work",
+    "issueTitle": "When you need dressing rooms",
+    "issues": [
+      "Bedrooms with an en-suite dressing area",
+      "Wanting vanity and mirror space",
+      "Better lighting for dressing"
+    ],
+    "scope": [
+      "Layout with storage and vanity",
+      "Custom joinery and mirror fitting",
+      "Integrated lighting where required"
+    ],
+    "related": [
+      "/wooden-work/custom-furniture",
+      "/wooden-work/bedroom-furniture",
+      "/wooden-work/tv-entertainment-units",
+      "/wooden-work/outdoor-furniture"
+    ]
+  },
+  "custom-furniture": {
+    "title": "Custom Furniture in Dubai",
+    "label": "Custom Furniture",
+    "intro": "Custom furniture is made to fit your dimensions and taste, from dining tables and consoles to shelving and office desks.",
+    "steps": [
+      "Discuss the piece, the room and your preferences",
+      "Measurements and design are agreed",
+      "Pieces are fabricated and finished",
+      "Installation, adjustment and final checks"
+    ],
+    "benefits": [
+      "Made to fit your room",
+      "Coordination with other fit-out trades",
+      "Wide range from kitchens to outdoor furniture"
+    ],
+    "faq": [
+      [
+        "Can you build from a picture?",
+        "Share reference pictures and sizes, and the team will discuss what is possible."
+      ],
+      [
+        "Is everything made to measure?",
+        "Wooden work is planned to the dimensions of your space. Discuss options with the team."
+      ]
+    ],
+    "parent": "/services/wooden-work",
+    "issueTitle": "When you need custom furniture",
+    "issues": [
+      "Standard furniture that does not fit",
+      "Wanting a particular wood or finish",
+      "Matching existing joinery"
+    ],
+    "scope": [
+      "Design and dimension agreement",
+      "Workshop fabrication",
+      "Delivery, installation and finishing"
+    ],
+    "related": [
+      "/wooden-work/bedroom-furniture",
+      "/wooden-work/tv-entertainment-units",
+      "/wooden-work/outdoor-furniture",
+      "/wooden-work/kitchen-carpentry"
+    ]
+  },
+  "bedroom-furniture": {
+    "title": "Bedroom Furniture in Dubai",
+    "label": "Bedroom Furniture",
+    "intro": "Bedroom furniture includes beds, headboards, side tables and storage designed to work together in the room.",
+    "steps": [
+      "Discuss the piece, the room and your preferences",
+      "Measurements and design are agreed",
+      "Pieces are fabricated and finished",
+      "Installation, adjustment and final checks"
+    ],
+    "benefits": [
+      "Made to fit your room",
+      "Coordination with other fit-out trades",
+      "Wide range from kitchens to outdoor furniture"
+    ],
+    "faq": [
+      [
+        "Can you build a bed to a custom size?",
+        "Yes. Custom sizes can be planned with the team."
+      ],
+      [
+        "Is everything made to measure?",
+        "Wooden work is planned to the dimensions of your space. Discuss options with the team."
+      ]
+    ],
+    "parent": "/services/wooden-work",
+    "issueTitle": "When you need bedroom furniture",
+    "issues": [
+      "Matching sets in specific sizes",
+      "Headboards and wall panels",
+      "Making the most of a smaller bedroom"
+    ],
+    "scope": [
+      "Design and sizing",
+      "Fabrication and finishing",
+      "Installation in the room"
+    ],
+    "related": [
+      "/wooden-work/tv-entertainment-units",
+      "/wooden-work/outdoor-furniture",
+      "/wooden-work/kitchen-carpentry",
+      "/wooden-work/bespoke-kitchen"
+    ]
+  },
+  "tv-entertainment-units": {
+    "title": "TV & Entertainment Units in Dubai",
+    "label": "TV & Entertainment Units",
+    "intro": "TV and entertainment units combine display, storage, cable management and sometimes lighting into one feature wall or unit.",
+    "steps": [
+      "Discuss the piece, the room and your preferences",
+      "Measurements and design are agreed",
+      "Pieces are fabricated and finished",
+      "Installation, adjustment and final checks"
+    ],
+    "benefits": [
+      "Made to fit your room",
+      "Coordination with other fit-out trades",
+      "Wide range from kitchens to outdoor furniture"
+    ],
+    "faq": [
+      [
+        "Can the unit hold a wall-mounted TV?",
+        "Yes. Mounting and cable routes are planned with the unit."
+      ],
+      [
+        "Is everything made to measure?",
+        "Wooden work is planned to the dimensions of your space. Discuss options with the team."
+      ]
+    ],
+    "parent": "/services/wooden-work",
+    "issueTitle": "When you need tv & entertainment units",
+    "issues": [
+      "Messy cables and devices",
+      "Feature wall behind the TV",
+      "Storage for media equipment"
+    ],
+    "scope": [
+      "Layout around TV and devices",
+      "Fabrication and installation",
+      "Cable routes and ventilation planned"
+    ],
+    "related": [
+      "/wooden-work/outdoor-furniture",
+      "/wooden-work/kitchen-carpentry",
+      "/wooden-work/bespoke-kitchen",
+      "/wooden-work/wardrobes-cupboards"
+    ]
+  },
+  "outdoor-furniture": {
+    "title": "Outdoor Furniture in Dubai",
+    "label": "Outdoor Furniture",
+    "intro": "Outdoor furniture for terraces, gardens and balconies needs materials and finishes that cope with sun, dust and humidity.",
+    "steps": [
+      "Discuss the piece, the room and your preferences",
+      "Measurements and design are agreed",
+      "Pieces are fabricated and finished",
+      "Installation, adjustment and final checks"
+    ],
+    "benefits": [
+      "Made to fit your room",
+      "Coordination with other fit-out trades",
+      "Wide range from kitchens to outdoor furniture"
+    ],
+    "faq": [
+      [
+        "Is wood suitable outdoors in the UAE?",
+        "With the right wood and protective finish it can be. The team will advise on suitable options."
+      ],
+      [
+        "Is everything made to measure?",
+        "Wooden work is planned to the dimensions of your space. Discuss options with the team."
+      ]
+    ],
+    "parent": "/services/wooden-work",
+    "issueTitle": "When you need outdoor furniture",
+    "issues": [
+      "Terraces and gardens without seating",
+      "Furniture damaged by weather",
+      "Built-in benches and planters"
+    ],
+    "scope": [
+      "Material and finish selection for outdoor use",
+      "Fabrication and installation",
+      "Protective finishing"
+    ],
+    "related": [
+      "/wooden-work/kitchen-carpentry",
+      "/wooden-work/bespoke-kitchen",
+      "/wooden-work/wardrobes-cupboards",
+      "/wooden-work/walk-in-closets"
+    ]
+  }
+}

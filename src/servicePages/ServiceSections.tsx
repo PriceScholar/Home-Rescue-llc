@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom';
 import { CircleHelp } from 'lucide-react';
 import { trackWhatsAppConversion } from '../utils/trackConversion';
 import './service.css';
+import { CategorySteps, Overview, MoreQuestions, RelatedServices, CategoryQuestions, copyForPath, type ServiceCopy } from './ServiceAdditions';
 
 type Block = { title: string; text: string };
 type Related = { path: string; label: string };
@@ -77,23 +78,28 @@ function Pricing({ page }: { page: ServicePage }) {
 
 const stepTitles = ['Inspect & confirm', 'Agree the scope', 'Work on site', 'Check & hand over'];
 
-export function ServiceSections({ page }: { page: ServicePage }) {
+export function ServiceSections({ page, copy }: { page: ServicePage; copy?: ServiceCopy }) {
   const { detail, directory } = page;
   return <>
+    {copy && <Overview copy={copy} previous={page.intro} />}
     {directory && <section className="service-directory">
-      <p className="eyebrow">Explore services</p>
-      <h2>{directory.title}</h2>
+      <p className="eyebrow">{copy ? directory.items.length + ' sub-services' : 'Explore services'}</p>
+      <h2>{copy ? 'Services in this category' : directory.title}</h2>
       <div className="tiles">
         {directory.items.map(item => (
           <Link key={item.path} to={item.path}>
             <img loading="lazy" src={item.image} alt="" width={520} height={650} onError={e => fallbackImage(e, page.image)} />
-            {item.label}
+             {copy && copyForPath(item.path) ? <>
+              {copyForPath(item.path).label} →
+              <span className="tile-copy">{copyForPath(item.path).intro}</span>
+            </> : item.label}
           </Link>
         ))}
       </div>
       <h3>{directory.question}</h3>
       <p>{directory.answer}</p>
     </section>}
+    {directory && copy && <CategorySteps copy={copy} />}
     {detail && <>
       <section className="py-10 md:py-14 px-6 md:px-8 bg-brand-cream/10">
         <div className="max-w-7xl mx-auto">
@@ -121,15 +127,21 @@ export function ServiceSections({ page }: { page: ServicePage }) {
         </div>
       </section>
       <section id="paint-steps">
-        <h2>Our Service Process</h2>
+        <h2>{copy ? 'Our approach' : 'Our Service Process'}</h2>
         <div className="wpgrid">
           {detail.steps.map((step, i) => <article key={stepTitles[i]}>
-            <b>0{i + 1}</b><h3>{stepTitles[i]}</h3><p>{step}</p>
+            <b>0{i + 1}</b><h3>{stepTitles[i]}</h3>
+            {copy && copy.steps[i] !== step && <p className="svc-step">{copy.steps[i]}</p>}
+            <p>{step}</p>
           </article>)}
         </div>
       </section>
     </>}
     <Pricing page={page} />
+    {directory && copy && <>
+      <RelatedServices copy={copy} />
+      <CategoryQuestions copy={copy} />
+    </>}
     <section className="py-10 md:py-14 px-4 md:px-8 bg-white">
       <div className="text-center text-brand-navy">
         <h2 className="text-4xl md:text-5xl font-serif font-bold">{page.quoteTitle}</h2>
@@ -143,16 +155,18 @@ export function ServiceSections({ page }: { page: ServicePage }) {
       <div className="max-w-4xl mx-auto">
         <div className="text-center mb-6 md:mb-10 space-y-4">
           <CircleHelp className="w-12 h-12 md:w-16 md:h-16 text-brand-gold mx-auto opacity-30" />
-          <h2 className="text-3xl md:text-5xl font-serif text-brand-navy font-bold">Frequently Asked</h2>
+          <h2 className="text-3xl md:text-5xl font-serif text-brand-navy font-bold">{copy ? 'Frequently asked questions' : 'Frequently Asked'}</h2>
         </div>
         <div className="space-y-4 md:space-y-6">
           {detail.faq.map(item => <details key={page.title + item.title} className="service-faq bg-white rounded-2xl border border-gray-100 px-5 py-4">
             <summary className="font-bold text-brand-navy">{item.title}</summary>
             <p className="pt-3 text-gray-600 leading-relaxed">{item.text}</p>
           </details>)}
+          {copy && <MoreQuestions copy={copy} title={page.title} previous={page.intro} />}
         </div>
       </div>
     </section>}
+    {detail && copy && <RelatedServices copy={copy} />}
   </>;
 }
 
