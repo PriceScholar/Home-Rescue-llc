@@ -25,7 +25,7 @@ import { useLanguage } from './context/LanguageContext';
 import { useBooking } from './components/BookingModal';
 import { trackWhatsAppConversion, trackPhoneConversion } from './utils/trackConversion';
 import { AcCleaningLanding } from './components/AcCleaningLanding';
-import { servicePages, ServiceSections, ServiceEnquiry, CustomerReviews, messageUrl, fallbackImage } from './servicePages/ServiceSections';
+import { servicePages, serviceImage, ServiceSections, ServiceEnquiry, CustomerReviews, messageUrl, fallbackImage } from './servicePages/ServiceSections';
 import { serviceCopy, copyForPath } from './servicePages/ServiceAdditions';
 import { ServiceFooter } from './servicePages/ServiceFooter';
 import AcBrandsSection from './components/AcBrandsSection';
@@ -313,7 +313,7 @@ const ServiceDetail: React.FC<ServiceDetailProps> = ({ serviceIdOverride }) => {
               )}
             >
               <img 
-                key={effectiveId} src={page.image} 
+                key={effectiveId} src={serviceImage(effectiveId, page.image)} 
                 alt={`${data.title} - Resqhome Dubai Technical Services`}
                 width={1122}
                 height={1402}
@@ -408,7 +408,7 @@ const ServiceDetail: React.FC<ServiceDetailProps> = ({ serviceIdOverride }) => {
         </div>
       </section>
 
-      <ServiceSections page={page} copy={copy} />
+      <ServiceSections page={page} copy={copy} current={effectiveId} />
       <VerifiedProjects servicePage />
       {/* Final CTA */}
       <section className="py-12 md:py-12 px-6 md:px-8">
@@ -427,7 +427,7 @@ const ServiceDetail: React.FC<ServiceDetailProps> = ({ serviceIdOverride }) => {
                 <Phone className="w-5 h-5 md:w-6 md:h-6" /> Call Direct
               </a>
             </div>
-            <ServiceEnquiry page={page} />
+            <ServiceEnquiry page={page} current={effectiveId} />
           </div>
         </div>
       </section>

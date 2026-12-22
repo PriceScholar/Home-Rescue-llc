@@ -22,14 +22,26 @@ export const serviceCopy: Record<string, ServiceCopy> = content;
 export const emirates = ['Dubai', 'Abu Dhabi', 'Sharjah', 'Ajman', 'Ras Al Khaimah', 'Fujairah', 'Umm Al Quwain'];
 export const copyForPath = (path: string) => serviceCopy[path.slice(path.lastIndexOf('/') + 1)];
 // Consolidate overlapping cards only. All detail routes and their content stay available.
-const directoryAliases = new Set([
-  'drain-unblock', // drain-unblocking
-  'cctv-drain', // cctv-drain-check
-  'interlock-stones', // interlock
-  'pergola-design', // pergola
-  'gazebo-construction', // gazebo
-]);
-export const showDirectoryCard = (path: string) => !directoryAliases.has(path.slice(path.lastIndexOf('/') + 1));
+const directoryAliases: Record<string, string> = {
+  'drain-unblock': 'drain-unblocking',
+  'cctv-drain': 'cctv-drain-check',
+  'interlock-stones': 'interlock',
+  'pergola-design': 'pergola',
+  'gazebo-construction': 'gazebo',
+};
+const slugOf = (path: string) => path.slice(path.lastIndexOf('/') + 1);
+export const showDirectoryCard = (path: string) => !Object.hasOwn(directoryAliases, slugOf(path));
+
+export function distinctRelated<T>(items: T[], current: string, pathOf: (item: T) => string) {
+  const key = (path: string) => directoryAliases[slugOf(path)] ?? slugOf(path);
+  const seen = new Set([key(current)]);
+  return items.filter(item => {
+    const id = key(pathOf(item));
+    if (seen.has(id)) return false;
+    seen.add(id);
+    return true;
+  });
+}
 
 const detailsByCategory = Object.entries(serviceCopy).reduce<Record<string, number>>((counts, [slug, item]) => {
   if (item.parent && showDirectoryCard(slug)) counts[item.parent] = (counts[item.parent] || 0) + 1;
@@ -127,7 +139,7 @@ export function MoreQuestions({copy, previous, title}: Props & {previous: string
   </React.Fragment>;
 }
 
-export function RelatedServices({copy}: Props) {
+export function RelatedServices({copy, current = ''}: Props & {current?: string}) {
   if (!copy.parent) return (
     <section className="svc-add">
       <div className="svc-wrap">
@@ -152,7 +164,7 @@ export function RelatedServices({copy}: Props) {
         <div className="pair">
           <article className="box">
             <h3>Related services</h3>
-            <div className="linklist">{copy.related.map(path => <Link key={path} to={path}>{copyForPath(path).label}</Link>)}</div>
+            <div className="linklist">{distinctRelated(copy.related, current, path => path).map(path => <Link key={path} to={path}>{copyForPath(path).label}</Link>)}</div>
             <Link className="parent" to={copy.parent}>{category} →</Link>
           </article>
           <article className="box">

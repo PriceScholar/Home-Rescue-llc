@@ -4,16 +4,16 @@ import { Link } from 'react-router-dom';
 import { CircleHelp } from 'lucide-react';
 import { trackWhatsAppConversion } from '../utils/trackConversion';
 import './service.css';
-import { CategorySteps, Overview, MoreQuestions, RelatedServices, CategoryQuestions, copyForPath, showDirectoryCard, type ServiceCopy } from './ServiceAdditions';
+import { CategorySteps, Overview, MoreQuestions, RelatedServices, CategoryQuestions, copyForPath, showDirectoryCard, distinctRelated, type ServiceCopy } from './ServiceAdditions';
 
-// Only directory thumbnails use these images. Keep detail and hero images separate.
+// Share dedicated service images between cards and their matching detail pages.
 const directoryImages = import.meta.glob<string>('./cards/*.webp', {
   eager: true, import: 'default', query: '?url',
 });
 
-function directoryImage(item: Related & { image: string }) {
-  const slug = item.path.slice(item.path.lastIndexOf('/') + 1);
-  return directoryImages[`./cards/${slug}.webp`] ?? item.image;
+export function serviceImage(path: string, original: string) {
+  const slug = path.slice(path.lastIndexOf('/') + 1);
+  return directoryImages[`./cards/${slug}.webp`] ?? original;
 }
 
 type Block = { title: string; text: string };
@@ -88,7 +88,7 @@ function Pricing({ page }: { page: ServicePage }) {
 
 const stepTitles = ['Inspect & confirm', 'Agree the scope', 'Work on site', 'Check & hand over'];
 
-export function ServiceSections({ page, copy }: { page: ServicePage; copy?: ServiceCopy }) {
+export function ServiceSections({ page, copy, current }: { page: ServicePage; copy?: ServiceCopy; current: string }) {
   const { detail, directory } = page;
   const cards = directory?.items.filter(item => showDirectoryCard(item.path)) ?? [];
   return <>
@@ -99,7 +99,7 @@ export function ServiceSections({ page, copy }: { page: ServicePage; copy?: Serv
       <div className="tiles">
         {cards.map(item => (
           <Link key={item.path} to={item.path}>
-            <img loading="lazy" src={directoryImage(item)} alt="" width={520} height={650} onError={e => fallbackImage(e, page.image)} />
+            <img loading="lazy" src={serviceImage(item.path, item.image)} alt="" width={520} height={650} onError={e => fallbackImage(e, page.image)} />
              {copy && copyForPath(item.path) ? <>
               {copyForPath(item.path).label} →
               <span className="tile-copy">{copyForPath(item.path).intro}</span>
@@ -177,18 +177,18 @@ export function ServiceSections({ page, copy }: { page: ServicePage; copy?: Serv
         </div>
       </div>
     </section>}
-    {detail && copy && <RelatedServices copy={copy} />}
+    {detail && copy && <RelatedServices copy={copy} current={current} />}
   </>;
 }
 
-export function ServiceEnquiry({page}: {page: ServicePage}) {
+export function ServiceEnquiry({page, current}: {page: ServicePage; current: string}) {
   return <>
     <p className="text-lg text-white/80">{page.cta}</p>
     <a className="inline-flex bg-brand-green text-white px-6 py-3 rounded-full font-bold" href={messageUrl(page.whatsapp)}
       target="_blank" rel="noopener noreferrer" onClick={() => trackWhatsAppConversion('Quote - ' + page.title)}>Request a quote on WhatsApp</a>
     {page.detail && <p className="mt-5">Related services{' '}
-      {page.detail.related.map((link,i) => <React.Fragment key={link.path}>
-        {i === 1 && ' · '}<Link to={link.path} className={i===2?'block mx-auto my-4 underline':'underline'}>{link.label}</Link>
+      {distinctRelated(page.detail.related, current, link => link.path).map((link,i,links) => <React.Fragment key={link.path}>
+        {i > 0 && i < links.length - 1 && ' · '}<Link to={link.path} className={i === links.length - 1?'block mx-auto my-4 underline':'underline'}>{link.label}</Link>
       </React.Fragment>)}
     </p>}
   </>;
