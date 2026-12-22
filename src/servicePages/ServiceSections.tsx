@@ -4,7 +4,17 @@ import { Link } from 'react-router-dom';
 import { CircleHelp } from 'lucide-react';
 import { trackWhatsAppConversion } from '../utils/trackConversion';
 import './service.css';
-import { CategorySteps, Overview, MoreQuestions, RelatedServices, CategoryQuestions, copyForPath, type ServiceCopy } from './ServiceAdditions';
+import { CategorySteps, Overview, MoreQuestions, RelatedServices, CategoryQuestions, copyForPath, showDirectoryCard, type ServiceCopy } from './ServiceAdditions';
+
+// Only directory thumbnails use these images. Keep detail and hero images separate.
+const directoryImages = import.meta.glob<string>('./cards/*.webp', {
+  eager: true, import: 'default', query: '?url',
+});
+
+function directoryImage(item: Related & { image: string }) {
+  const slug = item.path.slice(item.path.lastIndexOf('/') + 1);
+  return directoryImages[`./cards/${slug}.webp`] ?? item.image;
+}
 
 type Block = { title: string; text: string };
 type Related = { path: string; label: string };
@@ -80,15 +90,16 @@ const stepTitles = ['Inspect & confirm', 'Agree the scope', 'Work on site', 'Che
 
 export function ServiceSections({ page, copy }: { page: ServicePage; copy?: ServiceCopy }) {
   const { detail, directory } = page;
+  const cards = directory?.items.filter(item => showDirectoryCard(item.path)) ?? [];
   return <>
     {copy && <Overview copy={copy} previous={page.intro} />}
     {directory && <section className="service-directory">
-      <p className="eyebrow">{copy ? directory.items.length + ' sub-services' : 'Explore services'}</p>
+      <p className="eyebrow">{copy ? cards.length + ' sub-services' : 'Explore services'}</p>
       <h2>{copy ? 'Services in this category' : directory.title}</h2>
       <div className="tiles">
-        {directory.items.map(item => (
+        {cards.map(item => (
           <Link key={item.path} to={item.path}>
-            <img loading="lazy" src={item.image} alt="" width={520} height={650} onError={e => fallbackImage(e, page.image)} />
+            <img loading="lazy" src={directoryImage(item)} alt="" width={520} height={650} onError={e => fallbackImage(e, page.image)} />
              {copy && copyForPath(item.path) ? <>
               {copyForPath(item.path).label} →
               <span className="tile-copy">{copyForPath(item.path).intro}</span>

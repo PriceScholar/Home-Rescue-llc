@@ -21,8 +21,18 @@ export type ServiceCopy = {
 export const serviceCopy: Record<string, ServiceCopy> = content;
 export const emirates = ['Dubai', 'Abu Dhabi', 'Sharjah', 'Ajman', 'Ras Al Khaimah', 'Fujairah', 'Umm Al Quwain'];
 export const copyForPath = (path: string) => serviceCopy[path.slice(path.lastIndexOf('/') + 1)];
-const detailsByCategory = Object.values(serviceCopy).reduce<Record<string, number>>((counts, item) => {
-  if (item.parent) counts[item.parent] = (counts[item.parent] || 0) + 1;
+// Consolidate overlapping cards only. All detail routes and their content stay available.
+const directoryAliases = new Set([
+  'drain-unblock', // drain-unblocking
+  'cctv-drain', // cctv-drain-check
+  'interlock-stones', // interlock
+  'pergola-design', // pergola
+  'gazebo-construction', // gazebo
+]);
+export const showDirectoryCard = (path: string) => !directoryAliases.has(path.slice(path.lastIndexOf('/') + 1));
+
+const detailsByCategory = Object.entries(serviceCopy).reduce<Record<string, number>>((counts, [slug, item]) => {
+  if (item.parent && showDirectoryCard(slug)) counts[item.parent] = (counts[item.parent] || 0) + 1;
   return counts;
 }, {});
 
